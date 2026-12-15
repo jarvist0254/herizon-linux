@@ -1,0 +1,25 @@
+.history-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin: 14px 0 6px; border-bottom: 1px solid var(--rule); }
+.history-tabs button { min-height: 31px; border: 0; border-bottom: 2px solid transparent; background: transparent; color: var(--muted); font-size: 11px; cursor: pointer; }
+.history-tabs button[aria-pressed="true"] { border-bottom-color: var(--mineral); color: var(--frost); }
+.history-scroll { min-height: 0; margin: 0 -6px; padding: 4px 6px 24px; overflow-y: auto; }
+.history-state { margin: 24px 8px; color: var(--muted); font-size: 12px; line-height: 1.5; }
+.history-state button { padding: 5px 10px; border: 1px solid var(--rule); border-radius: 5px; background: var(--elevated); cursor: pointer; }
+.history-group { margin-top: 18px; }
+.history-group h2 { margin: 0 7px 6px; color: #728093; font-size: 10px; font-weight: 650; letter-spacing: .08em; text-transform: uppercase; }
+.history-group ul { margin: 0; padding: 0; list-style: none; }
+.history-group li { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 28px; align-items: center; min-height: 34px; border-radius: 5px; }
+.history-group li:hover, .history-group li:focus-within, .history-group li.menu-open { background: var(--elevated); }
+.conversation-button { min-width: 0; height: 34px; padding: 0 5px 0 8px; overflow: hidden; border: 0; background: transparent; color: var(--muted); text-align: left; text-overflow: ellipsis; white-space: nowrap; cursor: pointer; }
+.conversation-button > span:first-child { overflow: hidden; text-overflow: ellipsis; }
+.conversation-button[aria-current="page"] { color: var(--frost); }
+.conversation-button[aria-current="page"]::before { position: absolute; left: 0; top: 9px; width: 2px; height: 16px; background: var(--mineral); content: ""; }
+.pin-mark { float: right; color: var(--mineral); }
+.row-actions { visibility: hidden; width: 26px; height: 26px; padding: 0; border: 0; background: transparent; color: var(--muted); font-size: 10px; cursor: pointer; }
+li:hover > .row-actions, li:focus-within > .row-actions, .row-actions[aria-expanded="true"] { visibility: visible; }
+.conversation-menu { position: absolute; z-index: 5; top: 30px; right: 0; display: grid; width: 168px; padding: 5px; border: 1px solid var(--rule); border-radius: 6px; background: #171E28; box-shadow: 0 12px 30px rgb(0 0 0 / 35%); }
+.conversation-menu button { min-height: 30px; padding: 0 8px; border: 0; border-radius: 4px; background: transparent; color: var(--muted); text-align: left; cursor: pointer; }
+.conversation-menu button:hover { background: var(--elevated); color: var(--frost); }
+.rename-input { min-width: 0; height: 30px; margin-left: 3px; padding: 0 6px; border: 1px solid var(--mineral); border-radius: 4px; background: var(--ink); color: var(--frost); }
+.load-more { width: 100%; margin-top: 14px; min-height: 32px; border: 1px solid var(--rule); border-radius: 5px; background: transparent; color: var(--muted); cursor: pointer; }
+.load-more:disabled { cursor: wait; opacity: .7; }
+.sidebar-notice { margin: 6px 8px; color: var(--muted); font-size: 10px; }

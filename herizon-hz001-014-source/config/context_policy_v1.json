@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "tokenizer_registry": "results/optimization_20260905/tokenizers/receipt.json",
+  "tokenizer_registry_sha256": "4c9e66da0aad04742d8c6019fd4aa56d6efc059c0ba96a4750bdfdf7e0b818c3",
+  "operating_profiles": [],
+  "note": "Counters enabled independently of context promotion. No larger operating profile promoted yet. Historical recipes remain unchanged."
+}

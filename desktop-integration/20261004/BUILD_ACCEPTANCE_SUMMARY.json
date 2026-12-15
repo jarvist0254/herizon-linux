@@ -1,0 +1,37 @@
+{
+  "state": "PASS",
+  "container_detected": true,
+  "live_boot": false,
+  "ai": {
+    "trained_models_loaded": 2,
+    "unsafe_intent_refused": true,
+    "cpu_only": true,
+    "autofill_checked": true,
+    "classifier_cases_passed": 12,
+    "cited_answer_checked": true,
+    "assets_verified": true,
+    "trained_outputs_exercised": 14,
+    "state": "PASS"
+  },
+  "desktop_controller": {
+    "actual_head_preview_checked": true,
+    "controller": "Qwen3-0.6B Q8_0",
+    "controller_registry_sha256": "61a71e4147dbeef2bdfb601879e39cfb5678ca4f43fb0fafae99797a1e4a0986",
+    "cpu_only": true,
+    "default_off_checked": true,
+    "desktop_session_boot": "NOT_CHECKED: separate graphical/guest evidence required",
+    "elapsed_seconds": 5.491518293041736,
+    "head_pid": 121,
+    "main_pid": 96,
+    "off_children_stopped": true,
+    "raw_planner": {
+      "fields": [],
+      "query": "How much RAM is free?",
+      "route": "system"
+    },
+    "state": "PASS",
+    "typed_read_checked": true,
+    "xfce4_session_present": false
+  },
+  "boot_qualification": "NOT_CHECKED; container acceptance is not a guest boot"
+}

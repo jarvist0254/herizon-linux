@@ -1,0 +1,2422 @@
+{
+  "schema_version": 1,
+  "suite": "Debian 13 trixie",
+  "architecture": "amd64",
+  "selection_count": 226,
+  "selection_semantics": "Curated direct Debian binary-package selections; dependencies are additional. The original popularity sample is historical context, not a global ranking or package-freshness guarantee.",
+  "popularity_snapshot": {
+    "source": "Debian Popularity Contest by_vote.gz",
+    "url": "https://popcon.debian.org/by_vote.gz",
+    "retrieved_utc": "2026-10-04T10:13:53+00:00",
+    "meaning": "rank and counters are snapshot context for selected package names only; popcon is opt-in and sample-biased. Missing package means no matching snapshot row, not zero use.",
+    "matching_entries": 200
+  },
+  "repositories": [
+    "Debian trixie main",
+    "Debian trixie-security main",
+    "Debian trixie-backports main (selected Nmap and Suricata only)"
+  ],
+  "packs": {
+    "core": "Installed by the base image",
+    "office": "Office and documents",
+    "creative": "Image, drawing, audio, video, and 3D tools",
+    "development": "Compilers, interpreters, debugging, and editors",
+    "internet": "Browsers, mail, remote access, and network clients",
+    "media": "Playback and audio/video utilities",
+    "accessibility": "Assistive tools, speech, and fonts",
+    "system": "System administration and diagnostics",
+    "games": "Games",
+    "science": "Scientific and engineering tools",
+    "cybersecurity": "Security analysis, packet inspection, auditing and forensics"
+  },
+  "entries": [
+    {
+      "name": "firefox-esr",
+      "pack": "core",
+      "core": true,
+      "label": "Firefox Esr",
+      "popularity": {
+        "rank": 821,
+        "installed": 124158,
+        "votes": 55145
+      }
+    },
+    {
+      "name": "mousepad",
+      "pack": "core",
+      "core": true,
+      "label": "Mousepad",
+      "popularity": {
+        "rank": 3032,
+        "installed": 35127,
+        "votes": 5125
+      }
+    },
+    {
+      "name": "thunar",
+      "pack": "core",
+      "core": true,
+      "label": "Thunar",
+      "popularity": {
+        "rank": 1629,
+        "installed": 35269,
+        "votes": 19396
+      }
+    },
+    {
+      "name": "xfce4-terminal",
+      "pack": "core",
+      "core": true,
+      "label": "Xfce4 Terminal",
+      "popularity": {
+        "rank": 2090,
+        "installed": 32638,
+        "votes": 11932
+      }
+    },
+    {
+      "name": "ristretto",
+      "pack": "core",
+      "core": true,
+      "label": "Ristretto",
+      "popularity": {
+        "rank": 3576,
+        "installed": 30440,
+        "votes": 3666
+      }
+    },
+    {
+      "name": "atril",
+      "pack": "core",
+      "core": true,
+      "label": "Atril",
+      "popularity": {
+        "rank": 2233,
+        "installed": 34523,
+        "votes": 10153
+      }
+    },
+    {
+      "name": "evince",
+      "pack": "core",
+      "core": true,
+      "label": "Evince",
+      "popularity": {
+        "rank": 1496,
+        "installed": 82919,
+        "votes": 21897
+      }
+    },
+    {
+      "name": "file-roller",
+      "pack": "core",
+      "core": true,
+      "label": "File Roller",
+      "popularity": {
+        "rank": 1589,
+        "installed": 77936,
+        "votes": 20016
+      }
+    },
+    {
+      "name": "network-manager-gnome",
+      "pack": "core",
+      "core": true,
+      "label": "Network Manager Gnome",
+      "popularity": {
+        "rank": 2196,
+        "installed": 43169,
+        "votes": 10580
+      }
+    },
+    {
+      "name": "pavucontrol",
+      "pack": "core",
+      "core": true,
+      "label": "Pavucontrol",
+      "popularity": {
+        "rank": 2739,
+        "installed": 45035,
+        "votes": 6178
+      }
+    },
+    {
+      "name": "xfce4-screenshooter",
+      "pack": "core",
+      "core": true,
+      "label": "Xfce4 Screenshooter",
+      "popularity": {
+        "rank": 3099,
+        "installed": 30715,
+        "votes": 4992
+      }
+    },
+    {
+      "name": "xfce4-taskmanager",
+      "pack": "core",
+      "core": true,
+      "label": "Xfce4 Taskmanager",
+      "popularity": {
+        "rank": 4029,
+        "installed": 30369,
+        "votes": 2725
+      }
+    },
+    {
+      "name": "xfce4-appfinder",
+      "pack": "core",
+      "core": true,
+      "label": "Xfce4 Appfinder",
+      "popularity": {
+        "rank": 3215,
+        "installed": 32775,
+        "votes": 4722
+      }
+    },
+    {
+      "name": "xfce4-settings",
+      "pack": "core",
+      "core": true,
+      "label": "Xfce4 Settings",
+      "popularity": {
+        "rank": 1737,
+        "installed": 33526,
+        "votes": 17761
+      }
+    },
+    {
+      "name": "xfce4-notifyd",
+      "pack": "core",
+      "core": true,
+      "label": "Xfce4 Notifyd",
+      "popularity": {
+        "rank": 1698,
+        "installed": 33048,
+        "votes": 18210
+      }
+    },
+    {
+      "name": "xfce4-power-manager",
+      "pack": "core",
+      "core": true,
+      "label": "Xfce4 Power Manager",
+      "popularity": {
+        "rank": 1843,
+        "installed": 31044,
+        "votes": 16492
+      }
+    },
+    {
+      "name": "xfce4-session",
+      "pack": "core",
+      "core": true,
+      "label": "Xfce4 Session",
+      "popularity": {
+        "rank": 1797,
+        "installed": 33408,
+        "votes": 17326
+      }
+    },
+    {
+      "name": "xfce4-panel",
+      "pack": "core",
+      "core": true,
+      "label": "Xfce4 Panel",
+      "popularity": {
+        "rank": 1812,
+        "installed": 33109,
+        "votes": 17156
+      }
+    },
+    {
+      "name": "xfdesktop4",
+      "pack": "core",
+      "core": true,
+      "label": "Xfdesktop4",
+      "popularity": {
+        "rank": 1821,
+        "installed": 33441,
+        "votes": 16969
+      }
+    },
+    {
+      "name": "xfwm4",
+      "pack": "core",
+      "core": true,
+      "label": "Xfwm4",
+      "popularity": {
+        "rank": 1661,
+        "installed": 37206,
+        "votes": 18809
+      }
+    },
+    {
+      "name": "xorg",
+      "pack": "core",
+      "core": true,
+      "label": "Xorg",
+      "popularity": {
+        "rank": 222634,
+        "installed": 126740,
+        "votes": 0
+      }
+    },
+    {
+      "name": "xinit",
+      "pack": "core",
+      "core": true,
+      "label": "Xinit",
+      "popularity": {
+        "rank": 2482,
+        "installed": 131675,
+        "votes": 7686
+      }
+    },
+    {
+      "name": "dbus-x11",
+      "pack": "core",
+      "core": true,
+      "label": "Dbus X11",
+      "popularity": {
+        "rank": 2144,
+        "installed": 37783,
+        "votes": 11217
+      }
+    },
+    {
+      "name": "fonts-dejavu-core",
+      "pack": "core",
+      "core": true,
+      "label": "Fonts Dejavu Core",
+      "popularity": {
+        "rank": 147,
+        "installed": 230962,
+        "votes": 162208
+      }
+    },
+    {
+      "name": "fonts-liberation2",
+      "pack": "core",
+      "core": true,
+      "label": "Fonts Liberation2",
+      "popularity": {
+        "rank": 2104,
+        "installed": 45844,
+        "votes": 11793
+      }
+    },
+    {
+      "name": "gnome-keyring",
+      "pack": "core",
+      "core": true,
+      "label": "Gnome Keyring",
+      "popularity": {
+        "rank": 424,
+        "installed": 129897,
+        "votes": 106918
+      }
+    },
+    {
+      "name": "mate-polkit",
+      "pack": "core",
+      "core": true,
+      "label": "Mate Polkit",
+      "popularity": {
+        "rank": 1968,
+        "installed": 31465,
+        "votes": 14185
+      }
+    },
+    {
+      "name": "gvfs",
+      "pack": "core",
+      "core": true,
+      "label": "Gvfs",
+      "popularity": {
+        "rank": 465,
+        "installed": 118939,
+        "votes": 99620
+      }
+    },
+    {
+      "name": "gvfs-backends",
+      "pack": "core",
+      "core": true,
+      "label": "Gvfs Backends",
+      "popularity": {
+        "rank": 614,
+        "installed": 100023,
+        "votes": 79373
+      }
+    },
+    {
+      "name": "gvfs-fuse",
+      "pack": "core",
+      "core": true,
+      "label": "Gvfs Fuse",
+      "popularity": {
+        "rank": 672,
+        "installed": 88686,
+        "votes": 70465
+      }
+    },
+    {
+      "name": "libreoffice-writer",
+      "pack": "office",
+      "core": false,
+      "label": "Libreoffice Writer",
+      "popularity": {
+        "rank": 1225,
+        "installed": 123343,
+        "votes": 30271
+      }
+    },
+    {
+      "name": "libreoffice-calc",
+      "pack": "office",
+      "core": false,
+      "label": "Libreoffice Calc",
+      "popularity": {
+        "rank": 1271,
+        "installed": 122515,
+        "votes": 29131
+      }
+    },
+    {
+      "name": "libreoffice-impress",
+      "pack": "office",
+      "core": false,
+      "label": "Libreoffice Impress",
+      "popularity": {
+        "rank": 1362,
+        "installed": 121890,
+        "votes": 25538
+      }
+    },
+    {
+      "name": "libreoffice-draw",
+      "pack": "office",
+      "core": false,
+      "label": "Libreoffice Draw",
+      "popularity": {
+        "rank": 1358,
+        "installed": 122015,
+        "votes": 25699
+      }
+    },
+    {
+      "name": "libreoffice-math",
+      "pack": "office",
+      "core": false,
+      "label": "Libreoffice Math",
+      "popularity": {
+        "rank": 1401,
+        "installed": 122799,
+        "votes": 24173
+      }
+    },
+    {
+      "name": "libreoffice-gtk3",
+      "pack": "office",
+      "core": false,
+      "label": "Libreoffice Gtk3",
+      "popularity": {
+        "rank": 1551,
+        "installed": 97282,
+        "votes": 20759
+      }
+    },
+    {
+      "name": "libreoffice-help-en-us",
+      "pack": "office",
+      "core": false,
+      "label": "Libreoffice Help En Us",
+      "popularity": {
+        "rank": 156728,
+        "installed": 111621,
+        "votes": 0
+      }
+    },
+    {
+      "name": "hunspell-en-us",
+      "pack": "office",
+      "core": false,
+      "label": "Hunspell En Us",
+      "popularity": {
+        "rank": 675,
+        "installed": 139344,
+        "votes": 69827
+      }
+    },
+    {
+      "name": "hyphen-en-us",
+      "pack": "office",
+      "core": false,
+      "label": "Hyphen En Us",
+      "popularity": {
+        "rank": 12767,
+        "installed": 118215,
+        "votes": 135
+      }
+    },
+    {
+      "name": "mythes-en-us",
+      "pack": "office",
+      "core": false,
+      "label": "Mythes En Us",
+      "popularity": {
+        "rank": 188830,
+        "installed": 117734,
+        "votes": 0
+      }
+    },
+    {
+      "name": "abiword",
+      "pack": "office",
+      "core": false,
+      "label": "Abiword",
+      "popularity": {
+        "rank": 10177,
+        "installed": 1376,
+        "votes": 230
+      }
+    },
+    {
+      "name": "gnumeric",
+      "pack": "office",
+      "core": false,
+      "label": "Gnumeric",
+      "popularity": {
+        "rank": 6427,
+        "installed": 2977,
+        "votes": 805
+      }
+    },
+    {
+      "name": "gimp",
+      "pack": "creative",
+      "core": false,
+      "label": "Gimp",
+      "popularity": {
+        "rank": 2316,
+        "installed": 61669,
+        "votes": 9374
+      }
+    },
+    {
+      "name": "inkscape",
+      "pack": "creative",
+      "core": false,
+      "label": "Inkscape",
+      "popularity": {
+        "rank": 3612,
+        "installed": 22078,
+        "votes": 3578
+      }
+    },
+    {
+      "name": "krita",
+      "pack": "creative",
+      "core": false,
+      "label": "Krita",
+      "popularity": {
+        "rank": 5719,
+        "installed": 5704,
+        "votes": 1117
+      }
+    },
+    {
+      "name": "blender",
+      "pack": "creative",
+      "core": false,
+      "label": "Blender",
+      "popularity": {
+        "rank": 6733,
+        "installed": 5783,
+        "votes": 704
+      }
+    },
+    {
+      "name": "darktable",
+      "pack": "creative",
+      "core": false,
+      "label": "Darktable",
+      "popularity": {
+        "rank": 5815,
+        "installed": 3064,
+        "votes": 1067
+      }
+    },
+    {
+      "name": "shotwell",
+      "pack": "creative",
+      "core": false,
+      "label": "Shotwell",
+      "popularity": {
+        "rank": 3417,
+        "installed": 71872,
+        "votes": 4158
+      }
+    },
+    {
+      "name": "mypaint",
+      "pack": "creative",
+      "core": false,
+      "label": "Mypaint",
+      "popularity": {
+        "rank": 16260,
+        "installed": 804,
+        "votes": 68
+      }
+    },
+    {
+      "name": "audacity",
+      "pack": "creative",
+      "core": false,
+      "label": "Audacity",
+      "popularity": {
+        "rank": 4301,
+        "installed": 15112,
+        "votes": 2344
+      }
+    },
+    {
+      "name": "ardour",
+      "pack": "creative",
+      "core": false,
+      "label": "Ardour",
+      "popularity": {
+        "rank": 9997,
+        "installed": 1829,
+        "votes": 238
+      }
+    },
+    {
+      "name": "kdenlive",
+      "pack": "creative",
+      "core": false,
+      "label": "Kdenlive",
+      "popularity": {
+        "rank": 5959,
+        "installed": 6208,
+        "votes": 993
+      }
+    },
+    {
+      "name": "shotcut",
+      "pack": "creative",
+      "core": false,
+      "label": "Shotcut",
+      "popularity": {
+        "rank": 9275,
+        "installed": 2210,
+        "votes": 297
+      }
+    },
+    {
+      "name": "pitivi",
+      "pack": "creative",
+      "core": false,
+      "label": "Pitivi",
+      "popularity": {
+        "rank": 17854,
+        "installed": 725,
+        "votes": 52
+      }
+    },
+    {
+      "name": "handbrake",
+      "pack": "creative",
+      "core": false,
+      "label": "Handbrake",
+      "popularity": {
+        "rank": 6499,
+        "installed": 5666,
+        "votes": 783
+      }
+    },
+    {
+      "name": "imagemagick",
+      "pack": "creative",
+      "core": false,
+      "label": "Imagemagick",
+      "popularity": {
+        "rank": 4536,
+        "installed": 79392,
+        "votes": 2067
+      }
+    },
+    {
+      "name": "ffmpeg",
+      "pack": "creative",
+      "core": false,
+      "label": "Ffmpeg",
+      "popularity": {
+        "rank": 1961,
+        "installed": 63581,
+        "votes": 14352
+      }
+    },
+    {
+      "name": "obs-studio",
+      "pack": "creative",
+      "core": false,
+      "label": "Obs Studio",
+      "popularity": {
+        "rank": 4978,
+        "installed": 8443,
+        "votes": 1633
+      }
+    },
+    {
+      "name": "simplescreenrecorder",
+      "pack": "creative",
+      "core": false,
+      "label": "Simplescreenrecorder",
+      "popularity": {
+        "rank": 7401,
+        "installed": 3552,
+        "votes": 553
+      }
+    },
+    {
+      "name": "scribus",
+      "pack": "creative",
+      "core": false,
+      "label": "Scribus",
+      "popularity": {
+        "rank": 8551,
+        "installed": 3657,
+        "votes": 374
+      }
+    },
+    {
+      "name": "dia",
+      "pack": "creative",
+      "core": false,
+      "label": "Dia",
+      "popularity": {
+        "rank": 8573,
+        "installed": 4729,
+        "votes": 371
+      }
+    },
+    {
+      "name": "freecad",
+      "pack": "creative",
+      "core": false,
+      "label": "Freecad",
+      "popularity": {
+        "rank": 9755,
+        "installed": 5889,
+        "votes": 256
+      }
+    },
+    {
+      "name": "meshlab",
+      "pack": "creative",
+      "core": false,
+      "label": "Meshlab",
+      "popularity": {
+        "rank": 14347,
+        "installed": 1167,
+        "votes": 100
+      }
+    },
+    {
+      "name": "openscad",
+      "pack": "creative",
+      "core": false,
+      "label": "Openscad",
+      "popularity": {
+        "rank": 8351,
+        "installed": 2583,
+        "votes": 397
+      }
+    },
+    {
+      "name": "fontforge",
+      "pack": "creative",
+      "core": false,
+      "label": "Fontforge",
+      "popularity": {
+        "rank": 11701,
+        "installed": 1542,
+        "votes": 165
+      }
+    },
+    {
+      "name": "font-manager",
+      "pack": "creative",
+      "core": false,
+      "label": "Font Manager",
+      "popularity": {
+        "rank": 6866,
+        "installed": 1908,
+        "votes": 670
+      }
+    },
+    {
+      "name": "gcolor3",
+      "pack": "creative",
+      "core": false,
+      "label": "Gcolor3",
+      "popularity": {
+        "rank": 12228,
+        "installed": 529,
+        "votes": 150
+      }
+    },
+    {
+      "name": "flameshot",
+      "pack": "creative",
+      "core": false,
+      "label": "Flameshot",
+      "popularity": {
+        "rank": 4475,
+        "installed": 5058,
+        "votes": 2138
+      }
+    },
+    {
+      "name": "git",
+      "pack": "development",
+      "core": false,
+      "label": "Git",
+      "popularity": {
+        "rank": 297,
+        "installed": 182125,
+        "votes": 122252
+      }
+    },
+    {
+      "name": "gitk",
+      "pack": "development",
+      "core": false,
+      "label": "Gitk",
+      "popularity": {
+        "rank": 5952,
+        "installed": 7583,
+        "votes": 997
+      }
+    },
+    {
+      "name": "git-gui",
+      "pack": "development",
+      "core": false,
+      "label": "Git Gui",
+      "popularity": {
+        "rank": 9129,
+        "installed": 4796,
+        "votes": 311
+      }
+    },
+    {
+      "name": "build-essential",
+      "pack": "development",
+      "core": false,
+      "label": "Build Essential",
+      "popularity": {
+        "rank": 2812,
+        "installed": 148715,
+        "votes": 5852
+      }
+    },
+    {
+      "name": "gcc",
+      "pack": "development",
+      "core": false,
+      "label": "Gcc",
+      "popularity": {
+        "rank": 935,
+        "installed": 163651,
+        "votes": 44488
+      }
+    },
+    {
+      "name": "g++",
+      "pack": "development",
+      "core": false,
+      "label": "G++",
+      "popularity": {
+        "rank": 1794,
+        "installed": 154232,
+        "votes": 17359
+      }
+    },
+    {
+      "name": "make",
+      "pack": "development",
+      "core": false,
+      "label": "Make",
+      "popularity": {
+        "rank": 985,
+        "installed": 163957,
+        "votes": 41497
+      }
+    },
+    {
+      "name": "cmake",
+      "pack": "development",
+      "core": false,
+      "label": "Cmake",
+      "popularity": {
+        "rank": 2725,
+        "installed": 35967,
+        "votes": 6326
+      }
+    },
+    {
+      "name": "meson",
+      "pack": "development",
+      "core": false,
+      "label": "Meson",
+      "popularity": {
+        "rank": 4923,
+        "installed": 8344,
+        "votes": 1702
+      }
+    },
+    {
+      "name": "ninja-build",
+      "pack": "development",
+      "core": false,
+      "label": "Ninja Build",
+      "popularity": {
+        "rank": 4212,
+        "installed": 15837,
+        "votes": 2460
+      }
+    },
+    {
+      "name": "pkg-config",
+      "pack": "development",
+      "core": false,
+      "label": "Pkg Config",
+      "popularity": {
+        "rank": 5757,
+        "installed": 55943,
+        "votes": 1098
+      }
+    },
+    {
+      "name": "gdb",
+      "pack": "development",
+      "core": false,
+      "label": "Gdb",
+      "popularity": {
+        "rank": 1333,
+        "installed": 47397,
+        "votes": 26700
+      }
+    },
+    {
+      "name": "valgrind",
+      "pack": "development",
+      "core": false,
+      "label": "Valgrind",
+      "popularity": {
+        "rank": 5494,
+        "installed": 9252,
+        "votes": 1245
+      }
+    },
+    {
+      "name": "strace",
+      "pack": "development",
+      "core": false,
+      "label": "Strace",
+      "popularity": {
+        "rank": 3861,
+        "installed": 29275,
+        "votes": 3016
+      }
+    },
+    {
+      "name": "ltrace",
+      "pack": "development",
+      "core": false,
+      "label": "Ltrace",
+      "popularity": {
+        "rank": 10188,
+        "installed": 3239,
+        "votes": 230
+      }
+    },
+    {
+      "name": "python3",
+      "pack": "development",
+      "core": false,
+      "label": "Python3",
+      "popularity": {
+        "rank": 103,
+        "installed": 284453,
+        "votes": 209158
+      }
+    },
+    {
+      "name": "python3-venv",
+      "pack": "development",
+      "core": false,
+      "label": "Python3 Venv",
+      "popularity": {
+        "rank": 4366,
+        "installed": 46189,
+        "votes": 2254
+      }
+    },
+    {
+      "name": "python3-pip",
+      "pack": "development",
+      "core": false,
+      "label": "Python3 Pip",
+      "popularity": {
+        "rank": 2159,
+        "installed": 66708,
+        "votes": 11030
+      }
+    },
+    {
+      "name": "python3-dev",
+      "pack": "development",
+      "core": false,
+      "label": "Python3 Dev",
+      "popularity": {
+        "rank": 3568,
+        "installed": 76229,
+        "votes": 3682
+      }
+    },
+    {
+      "name": "python3-tk",
+      "pack": "development",
+      "core": false,
+      "label": "Python3 Tk",
+      "popularity": {
+        "rank": 2163,
+        "installed": 45201,
+        "votes": 10985
+      }
+    },
+    {
+      "name": "python3-pytest",
+      "pack": "development",
+      "core": false,
+      "label": "Python3 Pytest",
+      "popularity": {
+        "rank": 3886,
+        "installed": 14875,
+        "votes": 2970
+      }
+    },
+    {
+      "name": "python3-pyside6.qtwidgets",
+      "pack": "development",
+      "core": false,
+      "label": "Python3 Pyside6.Qtwidgets",
+      "popularity": {
+        "rank": 8463,
+        "installed": 1765,
+        "votes": 383
+      }
+    },
+    {
+      "name": "nodejs",
+      "pack": "development",
+      "core": false,
+      "label": "Nodejs",
+      "popularity": {
+        "rank": 1818,
+        "installed": 42189,
+        "votes": 17003
+      }
+    },
+    {
+      "name": "npm",
+      "pack": "development",
+      "core": false,
+      "label": "Npm",
+      "popularity": {
+        "rank": 2922,
+        "installed": 19474,
+        "votes": 5431
+      }
+    },
+    {
+      "name": "default-jdk",
+      "pack": "development",
+      "core": false,
+      "label": "Default Jdk",
+      "popularity": {
+        "rank": 18393,
+        "installed": 10615,
+        "votes": 47
+      }
+    },
+    {
+      "name": "rustc",
+      "pack": "development",
+      "core": false,
+      "label": "Rustc",
+      "popularity": {
+        "rank": 5286,
+        "installed": 5766,
+        "votes": 1372
+      }
+    },
+    {
+      "name": "cargo",
+      "pack": "development",
+      "core": false,
+      "label": "Cargo",
+      "popularity": {
+        "rank": 7452,
+        "installed": 5612,
+        "votes": 542
+      }
+    },
+    {
+      "name": "golang-go",
+      "pack": "development",
+      "core": false,
+      "label": "Golang Go",
+      "popularity": {
+        "rank": 5072,
+        "installed": 9868,
+        "votes": 1544
+      }
+    },
+    {
+      "name": "sqlite3",
+      "pack": "development",
+      "core": false,
+      "label": "Sqlite3",
+      "popularity": {
+        "rank": 2687,
+        "installed": 38626,
+        "votes": 6535
+      }
+    },
+    {
+      "name": "sqlitebrowser",
+      "pack": "development",
+      "core": false,
+      "label": "Sqlitebrowser",
+      "popularity": {
+        "rank": 6747,
+        "installed": 5222,
+        "votes": 702
+      }
+    },
+    {
+      "name": "meld",
+      "pack": "development",
+      "core": false,
+      "label": "Meld",
+      "popularity": {
+        "rank": 5106,
+        "installed": 6736,
+        "votes": 1516
+      }
+    },
+    {
+      "name": "geany",
+      "pack": "development",
+      "core": false,
+      "label": "Geany",
+      "popularity": {
+        "rank": 4650,
+        "installed": 6038,
+        "votes": 1958
+      }
+    },
+    {
+      "name": "vim",
+      "pack": "development",
+      "core": false,
+      "label": "Vim",
+      "popularity": {
+        "rank": 1415,
+        "installed": 98586,
+        "votes": 23811
+      }
+    },
+    {
+      "name": "emacs-nox",
+      "pack": "development",
+      "core": false,
+      "label": "Emacs Nox",
+      "popularity": {
+        "rank": 6160,
+        "installed": 3559,
+        "votes": 891
+      }
+    },
+    {
+      "name": "shellcheck",
+      "pack": "development",
+      "core": false,
+      "label": "Shellcheck",
+      "popularity": {
+        "rank": 5912,
+        "installed": 4846,
+        "votes": 1017
+      }
+    },
+    {
+      "name": "chromium",
+      "pack": "internet",
+      "core": false,
+      "label": "Chromium",
+      "popularity": {
+        "rank": 2367,
+        "installed": 29061,
+        "votes": 8819
+      }
+    },
+    {
+      "name": "chromium-l10n",
+      "pack": "internet",
+      "core": false,
+      "label": "Chromium L10N",
+      "popularity": {
+        "rank": 5717,
+        "installed": 4487,
+        "votes": 1117
+      }
+    },
+    {
+      "name": "thunderbird",
+      "pack": "internet",
+      "core": false,
+      "label": "Thunderbird",
+      "popularity": {
+        "rank": 2102,
+        "installed": 29628,
+        "votes": 11841
+      }
+    },
+    {
+      "name": "evolution",
+      "pack": "internet",
+      "core": false,
+      "label": "Evolution",
+      "popularity": {
+        "rank": 2470,
+        "installed": 66970,
+        "votes": 7808
+      }
+    },
+    {
+      "name": "filezilla",
+      "pack": "internet",
+      "core": false,
+      "label": "Filezilla",
+      "popularity": {
+        "rank": 4605,
+        "installed": 10017,
+        "votes": 1992
+      }
+    },
+    {
+      "name": "remmina",
+      "pack": "internet",
+      "core": false,
+      "label": "Remmina",
+      "popularity": {
+        "rank": 3224,
+        "installed": 17205,
+        "votes": 4689
+      }
+    },
+    {
+      "name": "tigervnc-viewer",
+      "pack": "internet",
+      "core": false,
+      "label": "Tigervnc Viewer",
+      "popularity": {
+        "rank": 6909,
+        "installed": 3677,
+        "votes": 664
+      }
+    },
+    {
+      "name": "freerdp3-x11",
+      "pack": "internet",
+      "core": false,
+      "label": "Freerdp3 X11",
+      "popularity": {
+        "rank": 7391,
+        "installed": 1809,
+        "votes": 554
+      }
+    },
+    {
+      "name": "transmission-gtk",
+      "pack": "internet",
+      "core": false,
+      "label": "Transmission Gtk",
+      "popularity": {
+        "rank": 4076,
+        "installed": 41865,
+        "votes": 2649
+      }
+    },
+    {
+      "name": "qbittorrent",
+      "pack": "internet",
+      "core": false,
+      "label": "Qbittorrent",
+      "popularity": {
+        "rank": 4183,
+        "installed": 6662,
+        "votes": 2510
+      }
+    },
+    {
+      "name": "hexchat",
+      "pack": "internet",
+      "core": false,
+      "label": "Hexchat",
+      "popularity": {
+        "rank": 6525,
+        "installed": 14376,
+        "votes": 770
+      }
+    },
+    {
+      "name": "pidgin",
+      "pack": "internet",
+      "core": false,
+      "label": "Pidgin",
+      "popularity": {
+        "rank": 6682,
+        "installed": 12667,
+        "votes": 718
+      }
+    },
+    {
+      "name": "nheko",
+      "pack": "internet",
+      "core": false,
+      "label": "Nheko",
+      "popularity": {
+        "rank": 14512,
+        "installed": 394,
+        "votes": 97
+      }
+    },
+    {
+      "name": "curl",
+      "pack": "internet",
+      "core": false,
+      "label": "Curl",
+      "popularity": {
+        "rank": 651,
+        "installed": 211789,
+        "votes": 73929
+      }
+    },
+    {
+      "name": "wget",
+      "pack": "internet",
+      "core": false,
+      "label": "Wget",
+      "popularity": {
+        "rank": 848,
+        "installed": 286512,
+        "votes": 52467
+      }
+    },
+    {
+      "name": "aria2",
+      "pack": "internet",
+      "core": false,
+      "label": "Aria2",
+      "popularity": {
+        "rank": 5482,
+        "installed": 6430,
+        "votes": 1254
+      }
+    },
+    {
+      "name": "openssh-client",
+      "pack": "internet",
+      "core": false,
+      "label": "Openssh Client",
+      "popularity": {
+        "rank": 112,
+        "installed": 290751,
+        "votes": 198193
+      }
+    },
+    {
+      "name": "wireguard-tools",
+      "pack": "internet",
+      "core": false,
+      "label": "Wireguard Tools",
+      "popularity": {
+        "rank": 2299,
+        "installed": 22419,
+        "votes": 9483
+      }
+    },
+    {
+      "name": "openvpn",
+      "pack": "internet",
+      "core": false,
+      "label": "Openvpn",
+      "popularity": {
+        "rank": 1413,
+        "installed": 25955,
+        "votes": 23825
+      }
+    },
+    {
+      "name": "network-manager-openvpn",
+      "pack": "internet",
+      "core": false,
+      "label": "Network Manager Openvpn",
+      "popularity": {
+        "rank": 3844,
+        "installed": 10656,
+        "votes": 3037
+      }
+    },
+    {
+      "name": "network-manager-openvpn-gnome",
+      "pack": "internet",
+      "core": false,
+      "label": "Network Manager Openvpn Gnome",
+      "popularity": {
+        "rank": 11119,
+        "installed": 8550,
+        "votes": 186
+      }
+    },
+    {
+      "name": "vlc",
+      "pack": "media",
+      "core": false,
+      "label": "Vlc",
+      "popularity": {
+        "rank": 12258,
+        "installed": 44765,
+        "votes": 150
+      }
+    },
+    {
+      "name": "mpv",
+      "pack": "media",
+      "core": false,
+      "label": "Mpv",
+      "popularity": {
+        "rank": 2826,
+        "installed": 21612,
+        "votes": 5788
+      }
+    },
+    {
+      "name": "parole",
+      "pack": "media",
+      "core": false,
+      "label": "Parole",
+      "popularity": {
+        "rank": 4253,
+        "installed": 25864,
+        "votes": 2393
+      }
+    },
+    {
+      "name": "rhythmbox",
+      "pack": "media",
+      "core": false,
+      "label": "Rhythmbox",
+      "popularity": {
+        "rank": 4511,
+        "installed": 41001,
+        "votes": 2098
+      }
+    },
+    {
+      "name": "quodlibet",
+      "pack": "media",
+      "core": false,
+      "label": "Quodlibet",
+      "popularity": {
+        "rank": 4772,
+        "installed": 26193,
+        "votes": 1825
+      }
+    },
+    {
+      "name": "clementine",
+      "pack": "media",
+      "core": false,
+      "label": "Clementine",
+      "popularity": {
+        "rank": 7081,
+        "installed": 2204,
+        "votes": 622
+      }
+    },
+    {
+      "name": "strawberry",
+      "pack": "media",
+      "core": false,
+      "label": "Strawberry",
+      "popularity": {
+        "rank": 8175,
+        "installed": 1259,
+        "votes": 423
+      }
+    },
+    {
+      "name": "playerctl",
+      "pack": "media",
+      "core": false,
+      "label": "Playerctl",
+      "popularity": {
+        "rank": 7344,
+        "installed": 1448,
+        "votes": 564
+      }
+    },
+    {
+      "name": "pulseaudio-utils",
+      "pack": "media",
+      "core": false,
+      "label": "Pulseaudio Utils",
+      "popularity": {
+        "rank": 1080,
+        "installed": 86736,
+        "votes": 35806
+      }
+    },
+    {
+      "name": "pipewire-audio",
+      "pack": "media",
+      "core": false,
+      "label": "Pipewire Audio",
+      "popularity": {
+        "rank": 837,
+        "installed": 69298,
+        "votes": 53879
+      }
+    },
+    {
+      "name": "wireplumber",
+      "pack": "media",
+      "core": false,
+      "label": "Wireplumber",
+      "popularity": {
+        "rank": 519,
+        "installed": 101317,
+        "votes": 90294
+      }
+    },
+    {
+      "name": "brasero",
+      "pack": "media",
+      "core": false,
+      "label": "Brasero",
+      "popularity": {
+        "rank": 6196,
+        "installed": 16433,
+        "votes": 878
+      }
+    },
+    {
+      "name": "asunder",
+      "pack": "media",
+      "core": false,
+      "label": "Asunder",
+      "popularity": {
+        "rank": 10891,
+        "installed": 1578,
+        "votes": 194
+      }
+    },
+    {
+      "name": "sound-juicer",
+      "pack": "media",
+      "core": false,
+      "label": "Sound Juicer",
+      "popularity": {
+        "rank": 7665,
+        "installed": 12985,
+        "votes": 504
+      }
+    },
+    {
+      "name": "cheese",
+      "pack": "media",
+      "core": false,
+      "label": "Cheese",
+      "popularity": {
+        "rank": 4907,
+        "installed": 35673,
+        "votes": 1711
+      }
+    },
+    {
+      "name": "guvcview",
+      "pack": "media",
+      "core": false,
+      "label": "Guvcview",
+      "popularity": {
+        "rank": 7122,
+        "installed": 2666,
+        "votes": 613
+      }
+    },
+    {
+      "name": "handbrake-cli",
+      "pack": "media",
+      "core": false,
+      "label": "Handbrake Cli",
+      "popularity": {
+        "rank": 11268,
+        "installed": 1928,
+        "votes": 180
+      }
+    },
+    {
+      "name": "orca",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Orca",
+      "popularity": {
+        "rank": 2257,
+        "installed": 120814,
+        "votes": 9909
+      }
+    },
+    {
+      "name": "onboard",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Onboard",
+      "popularity": {
+        "rank": 8432,
+        "installed": 1354,
+        "votes": 386
+      }
+    },
+    {
+      "name": "espeak-ng",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Espeak Ng",
+      "popularity": {
+        "rank": 10785,
+        "installed": 1477,
+        "votes": 198
+      }
+    },
+    {
+      "name": "speech-dispatcher",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Speech Dispatcher",
+      "popularity": {
+        "rank": 430,
+        "installed": 123916,
+        "votes": 105819
+      }
+    },
+    {
+      "name": "fonts-noto-core",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Fonts Noto Core",
+      "popularity": {
+        "rank": 869,
+        "installed": 62034,
+        "votes": 50812
+      }
+    },
+    {
+      "name": "fonts-noto-color-emoji",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Fonts Noto Color Emoji",
+      "popularity": {
+        "rank": 992,
+        "installed": 108961,
+        "votes": 40904
+      }
+    },
+    {
+      "name": "fonts-noto-cjk",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Fonts Noto Cjk",
+      "popularity": {
+        "rank": 1703,
+        "installed": 45428,
+        "votes": 18117
+      }
+    },
+    {
+      "name": "fonts-noto-extra",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Fonts Noto Extra",
+      "popularity": {
+        "rank": 1147,
+        "installed": 49625,
+        "votes": 31984
+      }
+    },
+    {
+      "name": "fonts-opendyslexic",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Fonts Opendyslexic",
+      "popularity": {
+        "rank": 21289,
+        "installed": 449,
+        "votes": 31
+      }
+    },
+    {
+      "name": "maliit-keyboard",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Maliit Keyboard",
+      "popularity": {
+        "rank": 10824,
+        "installed": 390,
+        "votes": 197
+      }
+    },
+    {
+      "name": "at-spi2-core",
+      "pack": "accessibility",
+      "core": false,
+      "label": "At Spi2 Core",
+      "popularity": {
+        "rank": 400,
+        "installed": 166655,
+        "votes": 109055
+      }
+    },
+    {
+      "name": "magnus",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Magnus",
+      "popularity": {
+        "rank": 20262,
+        "installed": 171,
+        "votes": 36
+      }
+    },
+    {
+      "name": "yasr",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Yasr",
+      "popularity": {
+        "rank": 46513,
+        "installed": 19,
+        "votes": 4
+      }
+    },
+    {
+      "name": "festival",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Festival",
+      "popularity": {
+        "rank": 9241,
+        "installed": 2532,
+        "votes": 299
+      }
+    },
+    {
+      "name": "festvox-kallpc16k",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Festvox Kallpc16K",
+      "popularity": {
+        "rank": 103585,
+        "installed": 2398,
+        "votes": 0
+      }
+    },
+    {
+      "name": "speechd-up",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Speechd Up",
+      "popularity": {
+        "rank": 33615,
+        "installed": 11,
+        "votes": 9
+      }
+    },
+    {
+      "name": "synaptic",
+      "pack": "system",
+      "core": false,
+      "label": "Synaptic",
+      "popularity": {
+        "rank": 2346,
+        "installed": 78576,
+        "votes": 9030
+      }
+    },
+    {
+      "name": "gdebi",
+      "pack": "system",
+      "core": false,
+      "label": "Gdebi",
+      "popularity": {
+        "rank": 5246,
+        "installed": 17615,
+        "votes": 1409
+      }
+    },
+    {
+      "name": "apt-file",
+      "pack": "system",
+      "core": false,
+      "label": "Apt File",
+      "popularity": {
+        "rank": 3400,
+        "installed": 15516,
+        "votes": 4194
+      }
+    },
+    {
+      "name": "debfoster",
+      "pack": "system",
+      "core": false,
+      "label": "Debfoster",
+      "popularity": {
+        "rank": 13731,
+        "installed": 1681,
+        "votes": 115
+      }
+    },
+    {
+      "name": "ncdu",
+      "pack": "system",
+      "core": false,
+      "label": "Ncdu",
+      "popularity": {
+        "rank": 3762,
+        "installed": 25325,
+        "votes": 3206
+      }
+    },
+    {
+      "name": "baobab",
+      "pack": "system",
+      "core": false,
+      "label": "Baobab",
+      "popularity": {
+        "rank": 3109,
+        "installed": 72282,
+        "votes": 4973
+      }
+    },
+    {
+      "name": "gparted",
+      "pack": "system",
+      "core": false,
+      "label": "Gparted",
+      "popularity": {
+        "rank": 3723,
+        "installed": 24337,
+        "votes": 3330
+      }
+    },
+    {
+      "name": "gnome-disk-utility",
+      "pack": "system",
+      "core": false,
+      "label": "Gnome Disk Utility",
+      "popularity": {
+        "rank": 998,
+        "installed": 83366,
+        "votes": 40303
+      }
+    },
+    {
+      "name": "timeshift",
+      "pack": "system",
+      "core": false,
+      "label": "Timeshift",
+      "popularity": {
+        "rank": 4446,
+        "installed": 3842,
+        "votes": 2172
+      }
+    },
+    {
+      "name": "deja-dup",
+      "pack": "system",
+      "core": false,
+      "label": "Deja Dup",
+      "popularity": {
+        "rank": 2428,
+        "installed": 11871,
+        "votes": 8194
+      }
+    },
+    {
+      "name": "bleachbit",
+      "pack": "system",
+      "core": false,
+      "label": "Bleachbit",
+      "popularity": {
+        "rank": 7789,
+        "installed": 2432,
+        "votes": 478
+      }
+    },
+    {
+      "name": "gufw",
+      "pack": "system",
+      "core": false,
+      "label": "Gufw",
+      "popularity": {
+        "rank": 5025,
+        "installed": 3062,
+        "votes": 1584
+      }
+    },
+    {
+      "name": "ufw",
+      "pack": "system",
+      "core": false,
+      "label": "Ufw",
+      "popularity": {
+        "rank": 1410,
+        "installed": 31630,
+        "votes": 23928
+      }
+    },
+    {
+      "name": "octave-image",
+      "pack": "science",
+      "core": false,
+      "label": "Octave Image",
+      "popularity": {
+        "rank": 76161,
+        "installed": 336,
+        "votes": 1
+      }
+    },
+    {
+      "name": "octave-signal",
+      "pack": "science",
+      "core": false,
+      "label": "Octave Signal",
+      "popularity": {
+        "rank": 192571,
+        "installed": 530,
+        "votes": 0
+      }
+    },
+    {
+      "name": "r-base",
+      "pack": "science",
+      "core": false,
+      "label": "R Base",
+      "popularity": {
+        "rank": 18121,
+        "installed": 4337,
+        "votes": 50
+      }
+    },
+    {
+      "name": "r-cran-ggplot2",
+      "pack": "science",
+      "core": false,
+      "label": "R Cran Ggplot2",
+      "popularity": {
+        "rank": 8534,
+        "installed": 1789,
+        "votes": 376
+      }
+    },
+    {
+      "name": "r-cran-dplyr",
+      "pack": "science",
+      "core": false,
+      "label": "R Cran Dplyr",
+      "popularity": {
+        "rank": 8780,
+        "installed": 1742,
+        "votes": 348
+      }
+    },
+    {
+      "name": "gnuplot",
+      "pack": "science",
+      "core": false,
+      "label": "Gnuplot",
+      "popularity": {
+        "rank": 12269,
+        "installed": 8436,
+        "votes": 149
+      }
+    },
+    {
+      "name": "python3-numpy",
+      "pack": "science",
+      "core": false,
+      "label": "Python3 Numpy",
+      "popularity": {
+        "rank": 1548,
+        "installed": 51175,
+        "votes": 20836
+      }
+    },
+    {
+      "name": "python3-scipy",
+      "pack": "science",
+      "core": false,
+      "label": "Python3 Scipy",
+      "popularity": {
+        "rank": 3754,
+        "installed": 30156,
+        "votes": 3229
+      }
+    },
+    {
+      "name": "python3-matplotlib",
+      "pack": "science",
+      "core": false,
+      "label": "Python3 Matplotlib",
+      "popularity": {
+        "rank": 2145,
+        "installed": 29933,
+        "votes": 11201
+      }
+    },
+    {
+      "name": "python3-sympy",
+      "pack": "science",
+      "core": false,
+      "label": "Python3 Sympy",
+      "popularity": {
+        "rank": 2193,
+        "installed": 29402,
+        "votes": 10601
+      }
+    },
+    {
+      "name": "maxima",
+      "pack": "science",
+      "core": false,
+      "label": "Maxima",
+      "popularity": {
+        "rank": 10883,
+        "installed": 1622,
+        "votes": 195
+      }
+    },
+    {
+      "name": "wxmaxima",
+      "pack": "science",
+      "core": false,
+      "label": "Wxmaxima",
+      "popularity": {
+        "rank": 14047,
+        "installed": 936,
+        "votes": 107
+      }
+    },
+    {
+      "name": "qgis",
+      "pack": "science",
+      "core": false,
+      "label": "Qgis",
+      "popularity": {
+        "rank": 8305,
+        "installed": 1875,
+        "votes": 405
+      }
+    },
+    {
+      "name": "octave",
+      "pack": "science",
+      "core": false,
+      "label": "Octave",
+      "popularity": {
+        "rank": 6949,
+        "installed": 4350,
+        "votes": 654
+      }
+    },
+    {
+      "name": "octave-control",
+      "pack": "science",
+      "core": false,
+      "label": "Octave Control",
+      "popularity": {
+        "rank": 192500,
+        "installed": 666,
+        "votes": 0
+      }
+    },
+    {
+      "name": "aisleriot",
+      "pack": "games",
+      "core": false,
+      "label": "Aisleriot",
+      "popularity": {
+        "rank": 4760,
+        "installed": 38173,
+        "votes": 1839
+      }
+    },
+    {
+      "name": "gnome-mahjongg",
+      "pack": "games",
+      "core": false,
+      "label": "Gnome Mahjongg",
+      "popularity": {
+        "rank": 5718,
+        "installed": 38357,
+        "votes": 1117
+      }
+    },
+    {
+      "name": "gnome-mines",
+      "pack": "games",
+      "core": false,
+      "label": "Gnome Mines",
+      "popularity": {
+        "rank": 6477,
+        "installed": 38022,
+        "votes": 790
+      }
+    },
+    {
+      "name": "gnome-sudoku",
+      "pack": "games",
+      "core": false,
+      "label": "Gnome Sudoku",
+      "popularity": {
+        "rank": 6628,
+        "installed": 38304,
+        "votes": 732
+      }
+    },
+    {
+      "name": "gnome-chess",
+      "pack": "games",
+      "core": false,
+      "label": "Gnome Chess",
+      "popularity": {
+        "rank": 6466,
+        "installed": 38035,
+        "votes": 792
+      }
+    },
+    {
+      "name": "gnome-klotski",
+      "pack": "games",
+      "core": false,
+      "label": "Gnome Klotski",
+      "popularity": {
+        "rank": 7806,
+        "installed": 37326,
+        "votes": 476
+      }
+    },
+    {
+      "name": "gnome-nibbles",
+      "pack": "games",
+      "core": false,
+      "label": "Gnome Nibbles",
+      "popularity": {
+        "rank": 6919,
+        "installed": 37430,
+        "votes": 661
+      }
+    },
+    {
+      "name": "gnome-robots",
+      "pack": "games",
+      "core": false,
+      "label": "Gnome Robots",
+      "popularity": {
+        "rank": 7447,
+        "installed": 37484,
+        "votes": 543
+      }
+    },
+    {
+      "name": "gnome-taquin",
+      "pack": "games",
+      "core": false,
+      "label": "Gnome Taquin",
+      "popularity": {
+        "rank": 7893,
+        "installed": 37006,
+        "votes": 464
+      }
+    },
+    {
+      "name": "gnome-tetravex",
+      "pack": "games",
+      "core": false,
+      "label": "Gnome Tetravex",
+      "popularity": {
+        "rank": 7514,
+        "installed": 37595,
+        "votes": 532
+      }
+    },
+    {
+      "name": "gnome-2048",
+      "pack": "games",
+      "core": false,
+      "label": "Gnome 2048",
+      "popularity": {
+        "rank": 6586,
+        "installed": 34326,
+        "votes": 745
+      }
+    },
+    {
+      "name": "supertuxkart",
+      "pack": "games",
+      "core": false,
+      "label": "Supertuxkart",
+      "popularity": {
+        "rank": 9277,
+        "installed": 2552,
+        "votes": 297
+      }
+    },
+    {
+      "name": "wesnoth",
+      "pack": "games",
+      "core": false,
+      "label": "Wesnoth",
+      "popularity": {
+        "rank": 220884,
+        "installed": 782,
+        "votes": 0
+      }
+    },
+    {
+      "name": "minetest",
+      "pack": "games",
+      "core": false,
+      "label": "Minetest",
+      "popularity": {
+        "rank": 18204,
+        "installed": 1007,
+        "votes": 49
+      }
+    },
+    {
+      "name": "0ad",
+      "pack": "games",
+      "core": false,
+      "label": "0Ad",
+      "popularity": {
+        "rank": 11580,
+        "installed": 1450,
+        "votes": 169
+      }
+    },
+    {
+      "name": "nmap",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "nmap",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "wireshark",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "wireshark",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "tshark",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "tshark",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "tcpdump",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "tcpdump",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "yara",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "yara",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "binwalk",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "binwalk",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "sleuthkit",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "sleuthkit",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "ffuf",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "ffuf",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "gobuster",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "gobuster",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "bind9-dnsutils",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "dnsutils",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "whois",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "whois",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "netcat-openbsd",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "netcat-openbsd",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "lynis",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "lynis",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "auditd",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "auditd",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "fd-find",
+      "pack": "development",
+      "core": false,
+      "label": "fd-find",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "ripgrep",
+      "pack": "development",
+      "core": false,
+      "label": "ripgrep",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "fzf",
+      "pack": "development",
+      "core": false,
+      "label": "fzf",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "bat",
+      "pack": "development",
+      "core": false,
+      "label": "bat",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "neovim",
+      "pack": "development",
+      "core": false,
+      "label": "neovim",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "jq",
+      "pack": "development",
+      "core": false,
+      "label": "jq",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "git-lfs",
+      "pack": "development",
+      "core": false,
+      "label": "git-lfs",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "btop",
+      "pack": "development",
+      "core": false,
+      "label": "btop",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "pipx",
+      "pack": "development",
+      "core": false,
+      "label": "pipx",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "just",
+      "pack": "development",
+      "core": false,
+      "label": "just",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "zoxide",
+      "pack": "development",
+      "core": false,
+      "label": "zoxide",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "suricata",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "suricata",
+      "selected_for": "2026-10-05 security/developer refresh"
+    }
+  ],
+  "maintenance": {
+    "base": "Debian trixie and trixie-security refreshed at build",
+    "backports": "Explicitly selected maintained trixie-backports only",
+    "publisher_tools": "uv, Ruff, Nuclei and Trivy in versioned Herizon tool packages",
+    "version_evidence": "packages.tsv, app-pack-versions.tsv and upstream-releases.json accompany each candidate"
+  }
+}

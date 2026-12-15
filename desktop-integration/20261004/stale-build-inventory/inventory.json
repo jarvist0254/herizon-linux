@@ -1,0 +1,324 @@
+{
+  "schema": "herizon-stale-build-inventory-v1",
+  "observed_at_utc": "2026-10-04T12:38:21Z",
+  "scope": "Read-only inventory. No unregister, VM start/stop, file deletion, move, or archive was performed.",
+  "vboxmanage_path": "C:\\Program Files\\Oracle\\VirtualBox\\VBoxManage.exe",
+  "vboxmanage_version": "7.2.20",
+  "vm_state_evidence": {
+    "source": "VBoxManage showvminfo <UUID> --machinereadable",
+    "fields": [
+      "name",
+      "UUID",
+      "VMState",
+      "VMStateChangeTime",
+      "CfgFile"
+    ],
+    "identified_project_vm_count": 8,
+    "all_states_poweroff": true
+  },
+  "inaccessible_registry_scan": {
+    "source": "C:\\Users\\user\\.VirtualBox\\VirtualBox.xml",
+    "fields_read": [
+      "MachineEntry uuid",
+      "name",
+      "src config path"
+    ],
+    "entries_seen_as_inaccessible_by_list_vms": 3,
+    "project_config_path_matches": 0,
+    "handling": "No showvminfo or media details were queried for entries whose config paths are outside the Herizon project roots."
+  },
+  "newest_known_iso": {
+    "version": "1.1.0-dev",
+    "path": "E:\\JE_Horizon\\herizon-linux\\desktop-integration\\20261004\\iso-r2\\herizon-os-1.1.0-dev-amd64.iso",
+    "output_directory": "E:\\JE_Horizon\\herizon-linux\\desktop-integration\\20261004\\iso-r2",
+    "receipt_path": "E:\\JE_Horizon\\herizon-linux\\desktop-integration\\20261004\\iso-r2\\build-receipt.json",
+    "sha256": "24eea7eaf799dbc7823588c41277a747fb0884b6af0d2e84f1e831ebb0af5340",
+    "built_at": "2026-10-04T12:26:38.878820+00:00",
+    "registered_vm_refs": [],
+    "note": "Newest known ISO at inventory time. Root reports a later r3 qualification-code build is in progress and will replace this build; that output was not available/inspected here."
+  },
+  "iso_artifacts": [
+    {
+      "version": "Herizon OS 1.0 Live Developer Beta",
+      "artifact": "herizon-os-1.0-amd64.iso",
+      "output_directory": "E:\\JE_Horizon\\herizon-linux\\vm-lab",
+      "artifact_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\herizon-os-1.0-amd64.iso",
+      "receipt_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\herizon-os-1.0-build-receipt.json",
+      "built_at": "2026-10-03T23:01:39Z",
+      "size_bytes": 289406976,
+      "receipt_sha256": "fe6b3a02608064e38558429d3e11a9676ec82f67abcbc050f55db5dc382453d0",
+      "observed_sha256": "fe6b3a02608064e38558429d3e11a9676ec82f67abcbc050f55db5dc382453d0",
+      "receipt_hash_matches_artifact": true,
+      "registered_vm_refs": [
+        "herizon-live-vm"
+      ],
+      "boot_verification": "NOT_REPORTED_IN_RECEIPT",
+      "production_qualification": "NOT_REPORTED_IN_RECEIPT"
+    },
+    {
+      "version": "1.0.1-dev",
+      "artifact": "herizon-os-1.0.1-dev-amd64.iso",
+      "output_directory": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\offline-20261003",
+      "artifact_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\offline-20261003\\herizon-os-1.0.1-dev-amd64.iso",
+      "receipt_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\offline-20261003\\build-receipt.json",
+      "built_at": "2026-10-04T00:41:21.805644+00:00",
+      "size_bytes": 283115520,
+      "receipt_sha256": "66dacef12a037149344f07b5348889e47f49d1ef938e954a5e5897692ed77e3d",
+      "observed_sha256": "66dacef12a037149344f07b5348889e47f49d1ef938e954a5e5897692ed77e3d",
+      "receipt_hash_matches_artifact": true,
+      "registered_vm_refs": [],
+      "boot_verification": "NOT_CHECKED: consult separate VM guest evidence",
+      "production_qualification": "NOT_CHECKED"
+    },
+    {
+      "version": "1.0.1-dev",
+      "artifact": "herizon-os-1.0.1-dev-amd64.iso",
+      "output_directory": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\offline-20261003-r2",
+      "artifact_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\offline-20261003-r2\\herizon-os-1.0.1-dev-amd64.iso",
+      "receipt_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\offline-20261003-r2\\build-receipt.json",
+      "built_at": "2026-10-04T00:46:20.837902+00:00",
+      "size_bytes": 283115520,
+      "receipt_sha256": "a7c63adde8582cca63613069aa3a1ef330df5b4ec58d6169cc4f72726a0111f4",
+      "observed_sha256": "a7c63adde8582cca63613069aa3a1ef330df5b4ec58d6169cc4f72726a0111f4",
+      "receipt_hash_matches_artifact": true,
+      "registered_vm_refs": [],
+      "boot_verification": "NOT_CHECKED: consult separate VM guest evidence",
+      "production_qualification": "NOT_CHECKED"
+    },
+    {
+      "version": "1.0.1-dev",
+      "artifact": "herizon-os-1.0.1-dev-amd64.iso",
+      "output_directory": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\offline-20261003-r3",
+      "artifact_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\offline-20261003-r3\\herizon-os-1.0.1-dev-amd64.iso",
+      "receipt_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\offline-20261003-r3\\build-receipt.json",
+      "built_at": "2026-10-04T00:50:36.633867+00:00",
+      "size_bytes": 283115520,
+      "receipt_sha256": "076ae8e4d635f6af60316c8aed5d22850c0da8f36b13fc9ad435b5c8d6e65af6",
+      "observed_sha256": "076ae8e4d635f6af60316c8aed5d22850c0da8f36b13fc9ad435b5c8d6e65af6",
+      "receipt_hash_matches_artifact": true,
+      "registered_vm_refs": [],
+      "boot_verification": "NOT_CHECKED: consult separate VM guest evidence",
+      "production_qualification": "NOT_CHECKED"
+    },
+    {
+      "version": "1.0.1-dev",
+      "artifact": "herizon-os-1.0.1-dev-amd64.iso",
+      "output_directory": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\offline-20261003-r4",
+      "artifact_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\offline-20261003-r4\\herizon-os-1.0.1-dev-amd64.iso",
+      "receipt_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\offline-20261003-r4\\build-receipt.json",
+      "built_at": "2026-10-04T00:52:07.500133+00:00",
+      "size_bytes": 283115520,
+      "receipt_sha256": "f5c8fe950b198ab9fc9906688f69e7690151c80cc66f83bb3fd26b8a5c8a83fb",
+      "observed_sha256": "f5c8fe950b198ab9fc9906688f69e7690151c80cc66f83bb3fd26b8a5c8a83fb",
+      "receipt_hash_matches_artifact": true,
+      "registered_vm_refs": [],
+      "boot_verification": "NOT_CHECKED: consult separate VM guest evidence",
+      "production_qualification": "NOT_CHECKED"
+    },
+    {
+      "version": "1.0.1-dev",
+      "artifact": "herizon-os-1.0.1-dev-amd64.iso",
+      "output_directory": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\offline-20261003-r5",
+      "artifact_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\offline-20261003-r5\\herizon-os-1.0.1-dev-amd64.iso",
+      "receipt_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\offline-20261003-r5\\build-receipt.json",
+      "built_at": "2026-10-04T00:57:34.739641+00:00",
+      "size_bytes": 283115520,
+      "receipt_sha256": "de6d857f3313c972734ef705b42a8e2044d67dd215696d526d05ec9e1843326e",
+      "observed_sha256": "de6d857f3313c972734ef705b42a8e2044d67dd215696d526d05ec9e1843326e",
+      "receipt_hash_matches_artifact": true,
+      "registered_vm_refs": [
+        "herizon-offline-bios-fcb394e0b8",
+        "herizon-offline-efi-bc72ee7c71"
+      ],
+      "boot_verification": "NOT_CHECKED: consult separate VM guest evidence",
+      "production_qualification": "NOT_CHECKED"
+    },
+    {
+      "version": "1.0.1-dev",
+      "artifact": "herizon-os-1.0.1-dev-amd64.iso",
+      "output_directory": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\releases\\1.0.1-dev",
+      "artifact_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\releases\\1.0.1-dev\\herizon-os-1.0.1-dev-amd64.iso",
+      "receipt_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\releases\\1.0.1-dev\\build-receipt.json",
+      "built_at": "2026-10-04T00:57:34.739641+00:00",
+      "size_bytes": 283115520,
+      "receipt_sha256": "de6d857f3313c972734ef705b42a8e2044d67dd215696d526d05ec9e1843326e",
+      "observed_sha256": "de6d857f3313c972734ef705b42a8e2044d67dd215696d526d05ec9e1843326e",
+      "receipt_hash_matches_artifact": true,
+      "registered_vm_refs": [],
+      "boot_verification": "NOT_CHECKED: consult separate VM guest evidence",
+      "production_qualification": "NOT_CHECKED"
+    },
+    {
+      "version": "1.0.2-dev",
+      "artifact": "herizon-os-1.0.2-dev-amd64.iso",
+      "output_directory": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\releases\\1.0.2-dev-r2",
+      "artifact_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\releases\\1.0.2-dev-r2\\herizon-os-1.0.2-dev-amd64.iso",
+      "receipt_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\releases\\1.0.2-dev-r2\\build-receipt.json",
+      "built_at": "2026-10-04T09:49:56.937768+00:00",
+      "size_bytes": 1326448640,
+      "receipt_sha256": "6b197aa09d67083b8d8d432743e6a8f7109002602efde767b71018aef9461d8f",
+      "observed_sha256": "6b197aa09d67083b8d8d432743e6a8f7109002602efde767b71018aef9461d8f",
+      "receipt_hash_matches_artifact": true,
+      "registered_vm_refs": [
+        "herizon-ai-bios-df62680a84",
+        "herizon-ai-efi-4b245d880f"
+      ],
+      "boot_verification": "NOT_CHECKED: consult separate VM guest evidence",
+      "production_qualification": "NOT_CHECKED"
+    },
+    {
+      "version": "1.0.2-dev",
+      "artifact": "herizon-os-1.0.2-dev-amd64.iso",
+      "output_directory": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\releases\\1.0.2-dev-r3",
+      "artifact_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\releases\\1.0.2-dev-r3\\herizon-os-1.0.2-dev-amd64.iso",
+      "receipt_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\releases\\1.0.2-dev-r3\\build-receipt.json",
+      "built_at": "2026-10-04T09:58:40.913401+00:00",
+      "size_bytes": 1326448640,
+      "receipt_sha256": "165f27de7e62ed09a6d12c2a8ff1e8e80269fd8f3b1747f5e56a58b63d5fde0e",
+      "observed_sha256": "165f27de7e62ed09a6d12c2a8ff1e8e80269fd8f3b1747f5e56a58b63d5fde0e",
+      "receipt_hash_matches_artifact": true,
+      "registered_vm_refs": [
+        "herizon-ai-bios-7cf223e0d8"
+      ],
+      "boot_verification": "NOT_CHECKED: consult separate VM guest evidence",
+      "production_qualification": "NOT_CHECKED"
+    },
+    {
+      "version": "1.1.0-dev",
+      "artifact": "herizon-os-1.1.0-dev-amd64.iso",
+      "output_directory": "E:\\JE_Horizon\\herizon-linux\\desktop-integration\\20261004\\iso-r2",
+      "artifact_path": "E:\\JE_Horizon\\herizon-linux\\desktop-integration\\20261004\\iso-r2\\herizon-os-1.1.0-dev-amd64.iso",
+      "receipt_path": "E:\\JE_Horizon\\herizon-linux\\desktop-integration\\20261004\\iso-r2\\build-receipt.json",
+      "built_at": "2026-10-04T12:26:38.878820+00:00",
+      "size_bytes": 7245342720,
+      "receipt_sha256": "24eea7eaf799dbc7823588c41277a747fb0884b6af0d2e84f1e831ebb0af5340",
+      "observed_sha256": "24eea7eaf799dbc7823588c41277a747fb0884b6af0d2e84f1e831ebb0af5340",
+      "receipt_hash_matches_artifact": true,
+      "registered_vm_refs": [],
+      "boot_verification": "NOT_CHECKED: consult separate VM guest evidence",
+      "production_qualification": "NOT_CHECKED"
+    }
+  ],
+  "registered_vms": [
+    {
+      "name": "hz049-probe",
+      "uuid": "add0e779-02f5-4b39-8336-c7690f09d5dc",
+      "state": "poweroff",
+      "state_change_time": "2026-09-24T16:06:45Z",
+      "config_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\hz049-probe\\hz049-probe.vbox",
+      "attached_media": [],
+      "classification": "project test VM; no Herizon ISO attached"
+    },
+    {
+      "name": "hz049-d13",
+      "uuid": "d64e13bb-647b-41c2-abf8-251fed9b6b31",
+      "state": "poweroff",
+      "state_change_time": "2026-09-24T16:14:29Z",
+      "config_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\hz049-d13\\hz049-d13.vbox",
+      "attached_media": [
+        {
+          "type": "disk",
+          "uuid": "57e9bd3b-b76e-48f3-a37a-c4433233b380",
+          "path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\hz049-d13.vdi"
+        },
+        {
+          "type": "dvd",
+          "uuid": "20fb2039-e659-4455-83fe-ff562a197c3f",
+          "path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\debian-13.7.0-amd64-netinst.iso"
+        }
+      ],
+      "classification": "project test VM; Debian installer and local VDI, not a Herizon release ISO"
+    },
+    {
+      "name": "herizon-live-vm",
+      "uuid": "9884aa0f-e5eb-40e7-b7bc-623ecfc171d9",
+      "state": "poweroff",
+      "state_change_time": "2026-10-03T23:04:43.778Z",
+      "config_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\herizon-live-vm\\herizon-live-vm.vbox",
+      "attached_media": [
+        {
+          "type": "dvd",
+          "uuid": "64f155be-8759-49fb-a72e-fdf299beb1e5",
+          "path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\herizon-os-1.0-amd64.iso"
+        }
+      ],
+      "classification": "stale relative to newest known ISO"
+    },
+    {
+      "name": "herizon-offline-bios-fcb394e0b8",
+      "uuid": "0b9dc7ef-498b-4907-855c-1522b3ac252e",
+      "state": "poweroff",
+      "state_change_time": "2026-10-04T00:59:03.453Z",
+      "config_path": "E:\\JE_Horizon\\herizon-linux\\milestone-evidence\\20261003-offline\\bios-final\\vm\\herizon-offline-bios-fcb394e0b8\\herizon-offline-bios-fcb394e0b8.vbox",
+      "attached_media": [
+        {
+          "type": "dvd",
+          "uuid": "bf43aa48-8942-4b77-9534-20cc138925b7",
+          "path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\offline-20261003-r5\\herizon-os-1.0.1-dev-amd64.iso"
+        }
+      ],
+      "classification": "stale relative to newest known ISO"
+    },
+    {
+      "name": "herizon-offline-efi-bc72ee7c71",
+      "uuid": "5424bc8f-ba0b-4652-9491-f6c59585b5e3",
+      "state": "poweroff",
+      "state_change_time": "2026-10-04T01:00:16.926Z",
+      "config_path": "E:\\JE_Horizon\\herizon-linux\\milestone-evidence\\20261003-offline\\efi-final\\vm\\herizon-offline-efi-bc72ee7c71\\herizon-offline-efi-bc72ee7c71.vbox",
+      "attached_media": [
+        {
+          "type": "dvd",
+          "uuid": "bf43aa48-8942-4b77-9534-20cc138925b7",
+          "path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\offline-20261003-r5\\herizon-os-1.0.1-dev-amd64.iso"
+        }
+      ],
+      "classification": "stale relative to newest known ISO"
+    },
+    {
+      "name": "herizon-ai-bios-df62680a84",
+      "uuid": "a989d750-3efb-4808-bcde-68cd513ed23f",
+      "state": "poweroff",
+      "state_change_time": "2026-10-04T09:52:29.404Z",
+      "config_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\releases\\1.0.2-dev-r2\\machines\\herizon-ai-bios-df62680a84\\herizon-ai-bios-df62680a84.vbox",
+      "attached_media": [
+        {
+          "type": "dvd",
+          "uuid": "f43153db-6665-4454-b397-a2c2b6e9d45d",
+          "path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\releases\\1.0.2-dev-r2\\herizon-os-1.0.2-dev-amd64.iso"
+        }
+      ],
+      "classification": "stale relative to newest known ISO"
+    },
+    {
+      "name": "herizon-ai-efi-4b245d880f",
+      "uuid": "a7425c66-7b04-43d7-9316-30f77406f3a4",
+      "state": "poweroff",
+      "state_change_time": "2026-10-04T09:54:23.529Z",
+      "config_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\releases\\1.0.2-dev-r2\\machines\\herizon-ai-efi-4b245d880f\\herizon-ai-efi-4b245d880f.vbox",
+      "attached_media": [
+        {
+          "type": "dvd",
+          "uuid": "f43153db-6665-4454-b397-a2c2b6e9d45d",
+          "path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\releases\\1.0.2-dev-r2\\herizon-os-1.0.2-dev-amd64.iso"
+        }
+      ],
+      "classification": "stale relative to newest known ISO"
+    },
+    {
+      "name": "herizon-ai-bios-7cf223e0d8",
+      "uuid": "b36a1c4f-216a-4f82-9deb-ca74e77ff4a4",
+      "state": "poweroff",
+      "state_change_time": "2026-10-04T10:03:59.177Z",
+      "config_path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\releases\\1.0.2-dev-r3\\machines\\herizon-ai-bios-7cf223e0d8\\herizon-ai-bios-7cf223e0d8.vbox",
+      "attached_media": [
+        {
+          "type": "dvd",
+          "uuid": "a26f244a-57ad-43ed-b3ef-f89cc7287603",
+          "path": "E:\\JE_Horizon\\herizon-linux\\vm-lab\\releases\\1.0.2-dev-r3\\herizon-os-1.0.2-dev-amd64.iso"
+        }
+      ],
+      "classification": "stale relative to newest known ISO"
+    }
+  ],
+  "cleanup_state": "NOT_PERFORMED; root handles after newer build is available and reviewed."
+}

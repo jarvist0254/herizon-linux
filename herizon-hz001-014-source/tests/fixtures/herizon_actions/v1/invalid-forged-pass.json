@@ -1,0 +1,11 @@
+{
+  "schema_version": "herizon.action-receipt/v1",
+  "action_id": "action-0001",
+  "task_id": "task-0001",
+  "request_digest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "capability_id": "files.open",
+  "effect_state": "observed",
+  "observation": null,
+  "verification": "PASS",
+  "error_code": null
+}

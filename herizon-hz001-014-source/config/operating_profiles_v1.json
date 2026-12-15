@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "profiles": [
+    {
+      "id": "qwen36-q3-32k-reasoning-v1",
+      "base_route": "farm/current:qwen36-q3-16k",
+      "model": "hf.co/mradermacher/Qwen3.6-27B-A3B-CoderX-GGUF:Qwen3.6-27B-A3B-CoderX.Q3_K_S",
+      "digest": "d0fa1aaa7f05e1484323f2cf9f8fc71630c37abbb9dc3a80ace76eb243bb8c00",
+      "native_context": 262144,
+      "context_tokens": 32768,
+      "output_tokens": 4096,
+      "think": true,
+      "temperature": 0,
+      "seed": 73,
+      "minimum_headroom_mib": 1300,
+      "evidence": "results/optimization_20260905/qwen36_32k_source_quality_thinking_4k.json",
+      "evidence_sha256": "3a8c8d2a13c6f25819f3cf059b987645ece0e8131b4837d7a05c3c7b9c18f926"
+    },
+    {
+      "id": "qwen38-q2-32k-reasoning-v1",
+      "base_route": "farm/current:qwen38-q2-16k",
+      "model": "hf.co/mradermacher/Qwen3.8-27B-GGUF:Qwen3.8-27B.Q2_K",
+      "digest": "e04d83deba349d152b3a69b7ac980b27ff4ad65a60c4b87c014a1ba6ae825966",
+      "native_context": 262144,
+      "context_tokens": 32768,
+      "output_tokens": 4096,
+      "think": true,
+      "temperature": 0,
+      "seed": 73,
+      "minimum_headroom_mib": 1300,
+      "evidence": "results/optimization_20260905/qwen38_32k_source_quality_thinking_4k.json",
+      "evidence_sha256": "7c259ecc016d711a15dda1d75b43199a4872a3877849147d838a0ca4ae01d98f"
+    },
+    {
+      "id": "qwen38-q2-24k-b128-reasoning-v1",
+      "base_route": "farm/current:qwen38-q2-16k",
+      "model": "hf.co/mradermacher/Qwen3.8-27B-GGUF:Qwen3.8-27B.Q2_K",
+      "digest": "e04d83deba349d152b3a69b7ac980b27ff4ad65a60c4b87c014a1ba6ae825966",
+      "native_context": 262144,
+      "context_tokens": 24576,
+      "output_tokens": 4096,
+      "think": true,
+      "temperature": 0,
+      "seed": 73,
+      "minimum_headroom_mib": 1300,
+      "num_batch": 128,
+      "evidence": "results/optimization_20260905/qwen38_24k_batch128_source_quality_checked.json",
+      "evidence_sha256": "4bf505d2122f3b66694c2ea8a4d8db19ee0ff71a04af26217f27f86dfda642d0"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.superpowers/
+
+desktop/node_modules/
+desktop/out/
+desktop/dist/
+desktop/release*/
+desktop/test-results/
+desktop/.playwright-cli/
+
+state/
+runtime/
+results/
+logs/
+workspaces/
+_ckpt/
+test_tmp/
+
+# Local navigation junction; canonical Linux docs remain under docs/herizon-linux.
+Herizon-Linux/

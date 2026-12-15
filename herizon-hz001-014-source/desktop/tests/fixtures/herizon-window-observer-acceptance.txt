@@ -1,0 +1,1 @@
+Herizon isolated window observer acceptance fixture.

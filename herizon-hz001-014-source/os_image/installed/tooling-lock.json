@@ -1,0 +1,393 @@
+{
+  "schema": "herizon-tooling-v1",
+  "checked_at": "2026-10-07",
+  "architecture": "amd64",
+  "integrity": "Publisher API asset digests were recorded; prepared artifacts are SHA-256 checked and publisher checksum sidecar content is matched. Publisher signatures/attestations and Linux functional checks remain separate, NOT_VERIFIED gates.",
+  "tools": [
+    {
+      "name": "uv",
+      "pack": "development",
+      "version": "0.12.23",
+      "published": "2026-10-03T17:34:11Z",
+      "repository": "astral-sh/uv",
+      "url": "https://github.com/astral-sh/uv/releases/download/0.12.23/uv-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "9167d72b3319674b6303c4cbe071854bba13ebdf3d76b1a7cbdc175471fb66d6",
+      "binaries": [
+        "uv",
+        "uvx"
+      ],
+      "license_url": "https://raw.githubusercontent.com/astral-sh/uv/0.12.23/LICENSE-MIT",
+      "license": "MIT OR Apache-2.0",
+      "release_url": "https://github.com/astral-sh/uv/releases/tag/0.12.23",
+      "license_sha256": "860e3d7a86b84e6a7012c7a635fc64df475cebc6cce34dfeb73a5982ec58176c",
+      "publisher_checksum": {
+        "url": "https://github.com/astral-sh/uv/releases/download/0.12.23/uv-x86_64-unknown-linux-gnu.tar.gz.sha256",
+        "sha256": "105953d7c9f58b45273f12f97eb511476269ab5e23452a64806f90233cd0af04",
+        "filename": "uv-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "source": {
+        "url": "https://github.com/astral-sh/uv/archive/refs/tags/0.12.23.tar.gz",
+        "status": "SOURCE_TAG_ARCHIVE_HASHED_ON_2026-10-07_NOT_BINARY_REPRODUCED",
+        "archive_sha256": "662023e7453d40c2e751ddc9f0c9dc27e09f27324ca7e81249b3d15a5e5e364f",
+        "notice_files": [
+          {
+            "path": "uv-0.12.23/LICENSE-APACHE",
+            "package_path": "uv-root-LICENSE-APACHE.txt",
+            "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+            "kind": "license"
+          },
+          {
+            "path": "uv-0.12.23/crates/uv-extract/src/vendor/LICENSE",
+            "package_path": "uv-vendored-extract-LICENSE.txt",
+            "sha256": "b1cf7d681f2b87b1f8b34bb672407d408f4c53a22c7145e7b126dc13816b0231",
+            "kind": "vendored-component-license"
+          },
+          {
+            "path": "uv-0.12.23/crates/uv-netrc/LICENSE",
+            "package_path": "uv-netrc-LICENSE.txt",
+            "sha256": "cd34bce7d85e332b01956deffe29ee74bfb2c02eccf0ee67ff48aaaafb507df1",
+            "kind": "component-license"
+          },
+          {
+            "path": "uv-0.12.23/crates/uv-pep440/License-Apache",
+            "package_path": "uv-pep440-LICENSE-Apache.txt",
+            "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+            "kind": "component-license"
+          },
+          {
+            "path": "uv-0.12.23/crates/uv-pep440/License-BSD",
+            "package_path": "uv-pep440-LICENSE-BSD.txt",
+            "sha256": "349881bddbe385d3febd5ab50e36ea781aefee73bda4b0610918fe73fda29322",
+            "kind": "component-license"
+          },
+          {
+            "path": "uv-0.12.23/crates/uv-pep508/License-Apache",
+            "package_path": "uv-pep508-LICENSE-Apache.txt",
+            "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+            "kind": "component-license"
+          },
+          {
+            "path": "uv-0.12.23/crates/uv-pep508/License-BSD",
+            "package_path": "uv-pep508-LICENSE-BSD.txt",
+            "sha256": "349881bddbe385d3febd5ab50e36ea781aefee73bda4b0610918fe73fda29322",
+            "kind": "component-license"
+          },
+          {
+            "path": "uv-0.12.23/crates/uv-python/python/packaging/LICENSE.APACHE",
+            "package_path": "uv-packaging-LICENSE-APACHE.txt",
+            "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+            "kind": "vendored-component-license"
+          },
+          {
+            "path": "uv-0.12.23/crates/uv-python/python/packaging/LICENSE.BSD",
+            "package_path": "uv-packaging-LICENSE-BSD.txt",
+            "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+            "kind": "vendored-component-license"
+          }
+        ],
+        "dependency_notices": [],
+        "dependency_notice_bundle": {
+          "filename": "uv-cargo-lock-dependency-notices-20261007.zip",
+          "bytes": 2622754,
+          "sha256": "990085af09313a56857455884cc61b80dc46a5c8021401478cb1559da6cdc887",
+          "manifest_member": "uv/DEPENDENCY-NOTICE-MANIFEST.json",
+          "manifest_sha256": "235b0aa6a4333992b058b29009cc2f0ad448a08ff9067cd2b47109ae9bfdd8ff",
+          "component_count": 664,
+          "document_count": 1181,
+          "status": "Root Cargo.lock registry package set, a workspace/target/dev dependency superset; Cargo feature/target resolution and published binary linkage were not established because cargo/rustc are unavailable. Crate archive SHA-256 values matched lock checksums; archive acquisition is source/notices evidence, not compiler/reproducible-build evidence.",
+          "origin": "Hash-pinned source-derived notice bundle tied to the exact selected publisher asset/binary SHA; public manifest is inside archive and separately hash-pinned. It is a Go build-info or root Cargo.lock-derived notice set and is not proof of exact compiled binary dependency closure."
+        }
+      },
+      "evidence_artifacts": [
+        {
+          "role": "publisher-distribution-build-manifest-not-sbom",
+          "path": "dist-manifest.json",
+          "url": "https://github.com/astral-sh/uv/releases/download/0.12.23/dist-manifest.json",
+          "sha256": "42dca04bdc12ce3778b84256a791a26b1d17c07e19badffec4c40349c26db8c7",
+          "status": "PRESENT_NOT_SBOM"
+        }
+      ],
+      "attestation": {
+        "status": "ADVERTISED_NOT_VERIFIED",
+        "note": "GitHub release attestation feature advertised upstream; no cryptographic attestation verification performed."
+      }
+    },
+    {
+      "name": "ruff",
+      "pack": "development",
+      "version": "0.16.10",
+      "published": "2026-10-01T18:04:27Z",
+      "repository": "astral-sh/ruff",
+      "url": "https://github.com/astral-sh/ruff/releases/download/0.16.10/ruff-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "9567ff1201e2fb3da31ff04c35587d768c66d6cb42dfa84de474e2bfe360b608",
+      "binaries": [
+        "ruff"
+      ],
+      "license_url": "https://raw.githubusercontent.com/astral-sh/ruff/0.16.10/LICENSE",
+      "license": "MIT",
+      "release_url": "https://github.com/astral-sh/ruff/releases/tag/0.16.10",
+      "license_sha256": "2597d854122b77ddc71971564ca2350a37608575ce324adc5650a2b2051c8f18",
+      "publisher_checksum": {
+        "url": "https://github.com/astral-sh/ruff/releases/download/0.16.10/ruff-x86_64-unknown-linux-gnu.tar.gz.sha256",
+        "sha256": "d4c1506b2094b3429a786142d31a379fd4389f4aa8f99d6f367b6a2ab9a8b598",
+        "filename": "ruff-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "source": {
+        "url": "https://github.com/astral-sh/ruff/archive/refs/tags/0.16.10.tar.gz",
+        "status": "SOURCE_TAG_ARCHIVE_HASHED_ON_2026-10-07_NOT_BINARY_REPRODUCED",
+        "archive_sha256": "c8ea3637edc68ac9d17c9143a2a432540370e3768a220b9978e931e5f89d6260",
+        "notice_files": [
+          {
+            "path": "ruff-0.16.10/crates/ruff_annotate_snippets/LICENSE-APACHE",
+            "package_path": "ruff-annotate-snippets-LICENSE-APACHE.txt",
+            "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08",
+            "kind": "component-license"
+          },
+          {
+            "path": "ruff-0.16.10/crates/ruff_annotate_snippets/LICENSE-MIT",
+            "package_path": "ruff-annotate-snippets-LICENSE-MIT.txt",
+            "sha256": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6",
+            "kind": "component-license"
+          },
+          {
+            "path": "ruff-0.16.10/crates/ty_vendored/vendor/typeshed/LICENSE",
+            "package_path": "ruff-typeshed-LICENSE.txt",
+            "sha256": "295f8538c94ae5c3043301cf7cff1c852dab6a786a8ddee471e061b40d5ecabe",
+            "kind": "vendored-component-license"
+          }
+        ],
+        "dependency_notices": [],
+        "dependency_notice_bundle": {
+          "filename": "ruff-cargo-lock-dependency-notices-20261007.zip",
+          "bytes": 1873938,
+          "sha256": "4756276efa8c8b2f4be20c931c362d51514300886d84e77e0c78a81dd4d8d9ed",
+          "manifest_member": "ruff/DEPENDENCY-NOTICE-MANIFEST.json",
+          "manifest_sha256": "3f012022f30b697394c70c967a581c0eef2ab713c771b9a34c7fb3a490d0daad",
+          "component_count": 505,
+          "document_count": 853,
+          "status": "Root Cargo.lock registry package set, a workspace/target/dev dependency superset; Cargo feature/target resolution and published binary linkage were not established because cargo/rustc are unavailable. Crate archive SHA-256 values matched lock checksums; archive acquisition is source/notices evidence, not compiler/reproducible-build evidence.",
+          "origin": "Hash-pinned source-derived notice bundle tied to the exact selected publisher asset/binary SHA; public manifest is inside archive and separately hash-pinned. It is a Go build-info or root Cargo.lock-derived notice set and is not proof of exact compiled binary dependency closure."
+        }
+      },
+      "evidence_artifacts": [
+        {
+          "role": "publisher-distribution-build-manifest-not-sbom",
+          "path": "dist-manifest.json",
+          "url": "https://github.com/astral-sh/ruff/releases/download/0.16.10/dist-manifest.json",
+          "sha256": "3010124e2ad20b435ee87f85f29ea9509988c3c18c064f01f025f181270cb710",
+          "status": "PRESENT_NOT_SBOM"
+        }
+      ],
+      "attestation": {
+        "status": "ADVERTISED_NOT_VERIFIED",
+        "note": "GitHub release attestation feature advertised upstream; no cryptographic attestation verification performed."
+      }
+    },
+    {
+      "name": "nuclei",
+      "pack": "cybersecurity",
+      "version": "3.11.1",
+      "published": "2026-08-08T12:21:32Z",
+      "repository": "projectdiscovery/nuclei",
+      "url": "https://github.com/projectdiscovery/nuclei/releases/download/v3.11.1/nuclei_3.11.1_linux_amd64.zip",
+      "sha256": "ea63d4ae232808cd7c6bc00d0142428e231fab59dae01042246097d195835ab6",
+      "binaries": [
+        "nuclei"
+      ],
+      "license_url": "https://raw.githubusercontent.com/projectdiscovery/nuclei/v3.11.1/LICENSE.md",
+      "license": "MIT",
+      "release_url": "https://github.com/projectdiscovery/nuclei/releases/tag/v3.11.1",
+      "license_sha256": "5fa6644d2dd1987a79c06f4af210d2cf8cfc4ee799999029d0f9980c9cf95a2c",
+      "publisher_checksum": {
+        "url": "https://github.com/projectdiscovery/nuclei/releases/download/v3.11.1/nuclei_3.11.1_checksums.txt",
+        "sha256": "8c55f4113c54dfa4a202e32eaaa8b78abc741a13ed7941651322748fb233a05e",
+        "filename": "nuclei_3.11.1_linux_amd64.zip"
+      },
+      "source": {
+        "url": "https://github.com/projectdiscovery/nuclei/archive/refs/tags/v3.11.1.tar.gz",
+        "status": "SOURCE_TAG_ARCHIVE_HASHED_ON_2026-10-07_NOT_BINARY_REPRODUCED",
+        "archive_sha256": "64c6e21eb8cd141d39cbb0241228fb40fd4370dbe39dc9f13e1069c718b711f9",
+        "notice_files": [
+          {
+            "path": "nuclei-3.11.1/pkg/js/libs/LICENSE.md",
+            "package_path": "nuclei-js-libs-LICENSE.md",
+            "sha256": "b151404d3ad89b1c5b5bd0cdb04cccec3901c51510d3e2664afaa7eb0239fd13",
+            "kind": "embedded-js-library-license"
+          }
+        ],
+        "dependency_notices": [
+          {
+            "component": "github.com/censys/censys-sdk-go",
+            "version": "v0.19.1",
+            "repository": "censys/censys-sdk-go",
+            "revision": "v0.19.1",
+            "url": "https://raw.githubusercontent.com/censys/censys-sdk-go/v0.19.1/README.md",
+            "package_path": "censys-sdk-go-v0.19.1-README-license-declaration.md",
+            "sha256": "bd8b18214680720f43ffc74e327fbb6e8d677e8dbc6142427ed1153f06d2dac7",
+            "kind": "license-declaration",
+            "license_status": "MIT_DECLARED_CANONICAL_TEXT_INCLUDED_COPYRIGHT_HOLDER_UNSPECIFIED",
+            "license": "MIT",
+            "license_grant_basis": "UPSTREAM_TAGGED_README_MIT_BADGE_DECLARATION",
+            "canonical_text_is_upstream_license_file": false,
+            "canonical_license_text_package_path": "MIT-LICENSE-canonical-SPDX-v3.28.0.txt",
+            "copyright_holder_status": "UPSTREAM_README_TEMPLATE_PLACEHOLDER_UNRESOLVED"
+          },
+          {
+            "component": "github.com/projectdiscovery/goja",
+            "version": "v0.0.0-20260618133720-acb73e419534",
+            "repository": "projectdiscovery/goja",
+            "revision": "acb73e419534",
+            "url": "https://raw.githubusercontent.com/projectdiscovery/goja/acb73e419534/LICENSE",
+            "package_path": "goja-LICENSE-MIT.txt",
+            "sha256": "8a1266c1dd7d22027455bea83b92087f606c8d5fc701b269a8411f008ed49a99",
+            "kind": "component-license",
+            "license_status": "LICENSE_TEXT_INCLUDED"
+          },
+          {
+            "component": "github.com/projectdiscovery/goja/ftoa",
+            "version": "v0.0.0-20260618133720-acb73e419534",
+            "repository": "projectdiscovery/goja",
+            "revision": "acb73e419534",
+            "url": "https://raw.githubusercontent.com/projectdiscovery/goja/acb73e419534/ftoa/LICENSE_LUCENE",
+            "package_path": "goja-ftoa-LICENSE_LUCENE.txt",
+            "sha256": "eb4df27f95a096a23d88e567331a4bee5590d22185942a1b0456197e29d03e59",
+            "kind": "embedded-third-party-license",
+            "license_status": "LICENSE_TEXT_INCLUDED"
+          },
+          {
+            "component": "SPDX MIT license text",
+            "version": "3.28.0",
+            "repository": "spdx/license-list-data",
+            "revision": "v3.28.0",
+            "url": "https://raw.githubusercontent.com/spdx/license-list-data/v3.28.0/text/MIT.txt",
+            "package_path": "MIT-LICENSE-canonical-SPDX-v3.28.0.txt",
+            "sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5",
+            "kind": "canonical-license-text",
+            "license_status": "LICENSE_TEXT_INCLUDED",
+            "license": "MIT"
+          }
+        ],
+        "dependency_notice_bundle": {
+          "filename": "nuclei-go-dependency-notices-20261007-v2.zip",
+          "bytes": 904501,
+          "sha256": "3c22b598426cc230c7cc90371e2ae2c034f55dea5ccffe500000f89bea568624",
+          "manifest_member": "nuclei/DEPENDENCY-INDEX.json",
+          "manifest_sha256": "7aa146e1ef725fbb81ef08a2c2415e130aa01041f7e9ac3baf75a754c096a251",
+          "component_count": 381,
+          "document_count": 479,
+          "status": "GO_BINARY_BUILD_INFO_MODULE_SET_SOURCE_NOTICE_SUPPLEMENT_NOT_EXACT_LINK_PROOF",
+          "origin": "Hash-pinned source-derived notice bundle tied to the exact selected publisher asset/binary SHA; public manifest is inside archive and separately hash-pinned. It is a Go build-info or root Cargo.lock-derived notice set and is not proof of exact compiled binary dependency closure."
+        }
+      },
+      "evidence_artifacts": [],
+      "sbom": {
+        "status": "NOT_PROVIDED_IN_RELEASE_ASSETS",
+        "note": "No CycloneDX/SPDX SBOM asset identified in pinned release metadata."
+      },
+      "attestation": {
+        "status": "RELEASE_COMMIT_SIGNATURE_NOT_BINARY_VERIFIED",
+        "note": "Release page indicates a signed commit; binary signature/attestation verification was not performed."
+      }
+    },
+    {
+      "name": "trivy",
+      "pack": "cybersecurity",
+      "version": "0.75.0",
+      "published": "2026-10-01T13:34:13Z",
+      "repository": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy/releases/download/v0.75.0/trivy_0.75.0_Linux-64bit.tar.gz",
+      "sha256": "c6e65abddb348e25f10549df887045629cf28cc72453cd1c63acb717316b3f3f",
+      "binaries": [
+        "trivy"
+      ],
+      "license_url": "https://raw.githubusercontent.com/aquasecurity/trivy/v0.75.0/LICENSE",
+      "license": "Apache-2.0",
+      "release_url": "https://github.com/aquasecurity/trivy/releases/tag/v0.75.0",
+      "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "publisher_checksum": {
+        "url": "https://github.com/aquasecurity/trivy/releases/download/v0.75.0/trivy_0.75.0_checksums.txt",
+        "sha256": "43a87485d39b60dae55cb1a14725dddd612040c0b1ec4caa88948c07d6c06219",
+        "filename": "trivy_0.75.0_Linux-64bit.tar.gz"
+      },
+      "source": {
+        "url": "https://github.com/aquasecurity/trivy/archive/refs/tags/v0.75.0.tar.gz",
+        "status": "SOURCE_TAG_ARCHIVE_HASHED_ON_2026-10-07_NOT_BINARY_REPRODUCED",
+        "archive_sha256": "4ee2010384f90bf23d4059ae49c11129e5041816a3754d890a90ae80f678d765",
+        "notice_files": [
+          {
+            "path": "trivy-0.75.0/NOTICE",
+            "package_path": "trivy-NOTICE.txt",
+            "sha256": "aed9bc6dab87c6f6567d20bf0f5c0433a8ccd3ad7873322cf79b9244eb720a1f",
+            "kind": "publisher-notice"
+          }
+        ],
+        "dependency_notices": [
+          {
+            "component": "github.com/in-toto/attestation",
+            "version": "v1.2.0",
+            "repository": "in-toto/attestation",
+            "revision": "v1.2.0",
+            "url": "https://raw.githubusercontent.com/in-toto/attestation/v1.2.0/LICENSE",
+            "package_path": "in-toto-attestation-LICENSE.txt",
+            "sha256": "b3a6ac899861c2c28a1abd5c7ea8733fefaed6938d730e099c42671386032aeb",
+            "kind": "component-license",
+            "license_status": "LICENSE_TEXT_INCLUDED"
+          },
+          {
+            "component": "github.com/in-toto/in-toto-golang",
+            "version": "v0.11.0",
+            "repository": "in-toto/in-toto-golang",
+            "revision": "v0.11.0",
+            "url": "https://raw.githubusercontent.com/in-toto/in-toto-golang/v0.11.0/LICENSE",
+            "package_path": "in-toto-golang-LICENSE.txt",
+            "sha256": "b5c26c8a2ad6dd7cac6646e470a32ee42d23c36124caac4e66c989b6545b2a44",
+            "kind": "component-license",
+            "license_status": "LICENSE_TEXT_INCLUDED"
+          },
+          {
+            "component": "github.com/xi2/xz",
+            "version": "v0.0.0-20171230120015-48954b6210f8",
+            "repository": "xi2/xz",
+            "revision": "48954b6210f8",
+            "url": "https://raw.githubusercontent.com/xi2/xz/48954b6210f8/LICENSE",
+            "package_path": "xi2-xz-LICENSE.txt",
+            "sha256": "5c640056d513f276d56635af7a0bed81cb7eac02a31b6e56d40c416557a8d8ce",
+            "kind": "component-license-and-origin-notice",
+            "license_status": "PUBLIC_DOMAIN_DECLARATION_AND_ORIGIN_NOTICE_INCLUDED"
+          }
+        ],
+        "dependency_notice_bundle": {
+          "filename": "trivy-go-dependency-notices-20261007-v2.zip",
+          "bytes": 2037479,
+          "sha256": "871ec746a7bf554bbba191eb4a5f3a2273c1d85ceb3e891a14e6a938eb19d0c9",
+          "manifest_member": "trivy/DEPENDENCY-INDEX.json",
+          "manifest_sha256": "1ac486cf3e1add7a59c3e1de794d3acb3a8ae9510c88281979e6eb50a688684c",
+          "component_count": 377,
+          "document_count": 770,
+          "status": "GO_BINARY_BUILD_INFO_MODULE_SET_SOURCE_NOTICE_SUPPLEMENT_NOT_EXACT_LINK_PROOF",
+          "origin": "Hash-pinned source-derived notice bundle tied to the exact selected publisher asset/binary SHA; public manifest is inside archive and separately hash-pinned. It is a Go build-info or root Cargo.lock-derived notice set and is not proof of exact compiled binary dependency closure."
+        }
+      },
+      "evidence_artifacts": [
+        {
+          "role": "cyclonedx-1.6-sbom",
+          "path": "bom.json",
+          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.75.0/bom.json",
+          "sha256": "1972e201e20a096f608d884448ba46eb59bf0506ef0daf30105be65d7d59ec61",
+          "status": "PRESENT_COMPONENT_LICENSES_ABSENT"
+        },
+        {
+          "role": "sigstore-bundle",
+          "path": "trivy_0.75.0_Linux-64bit.tar.gz.sigstore.json",
+          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.75.0/trivy_0.75.0_Linux-64bit.tar.gz.sigstore.json",
+          "sha256": "3565a49a9d857a977b18cb402323cb71ed806b735730c02a757c46133ddc12c0",
+          "status": "PRESENT_NOT_VERIFIED"
+        }
+      ],
+      "attestation": {
+        "status": "BUNDLE_INCLUDED_NOT_VERIFIED",
+        "note": "Publisher Sigstore bundle is included and hash-checked against lock; signature identity/integrity was not cryptographically verified."
+      }
+    }
+  ]
+}

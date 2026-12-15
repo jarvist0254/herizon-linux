@@ -1,0 +1,34 @@
+[
+  {
+    "Path": "E:\\Bleeding_edge\\CLUSTER_SHELL\\cluster_shell\\shell.py",
+    "Hash": "555B6D119626F0984C984E4795456BA395A145E967B9DD001F7712663F12C039"
+  },
+  {
+    "Path": "E:\\Bleeding_edge\\CLUSTER_SHELL\\cluster_shell\\router.py",
+    "Hash": "7AAAFD53812D5145A329B603C02C60E0577838572BF448B706506B846B3D35EC"
+  },
+  {
+    "Path": "E:\\Bleeding_edge\\CLUSTER_SHELL\\cluster_shell\\governance.py",
+    "Hash": "618CE9570EBED0589606CFF450F84796BE234F39BF8B1A394BF27FF429A68250"
+  },
+  {
+    "Path": "E:\\Bleeding_edge\\src\\bleeding_edge\\q_shell\\contracts.py",
+    "Hash": "BD2F3B9A204A8EBC7412D00D179779428C01DC4EDCD5091BF050D3BEFB8AA999"
+  },
+  {
+    "Path": "E:\\Bleeding_edge\\src\\bleeding_edge\\q_rag\\pipeline.py",
+    "Hash": "12BDF7D35F921C08252689FE7368E4ED7E083497F45FCBC83824A8197D0F883C"
+  },
+  {
+    "Path": "E:\\Bleeding_edge\\GAMEMIND_QUERY_REWRITE_V0P1P2_20260606.md",
+    "Hash": "5897A8799A8D5B1AAAE8ED7D6D1909DDEA5E766D7980B13AF2984671F0ACF788"
+  },
+  {
+    "Path": "E:\\Bleeding_edge\\KNOWLEDGE_PACK_NEAR_MISS_RESCUE_20260607.md",
+    "Hash": "33EC6B3FE7730415816DD29750EC42C36567010D961EEBC39DD8DE5679C7480F"
+  },
+  {
+    "Path": "E:\\JE_Horizon\\qovaryx\\vfai-x_3.5_9b\\python-backend\\qovaryx_inproc.py",
+    "Hash": "75649442C2C1EA2CB035E4EF966501401F2A5118E7F5C6163FCC48F077623C65"
+  }
+]

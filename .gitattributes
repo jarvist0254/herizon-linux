@@ -1,0 +1,7 @@
+# New build inputs must survive Windows checkouts as executable Linux text.
+/desktop-integration/20261004/build-r11/*.sh text eol=lf
+/desktop-integration/20261004/build-r11/*.cfg text eol=lf
+/herizon-hz001-014-source/os_image/installed/*.sh text eol=lf
+# The signed offline cache binds the catalog's exact bytes, including CRLF.
+/herizon-hz001-014-source/os_image/app_catalog.json -text whitespace=cr-at-eol
+/herizon-hz001-014-source/os_image/build_iso.sh text eol=lf

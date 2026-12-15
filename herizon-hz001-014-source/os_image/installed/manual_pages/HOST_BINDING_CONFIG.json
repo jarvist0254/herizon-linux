@@ -1,0 +1,13 @@
+{
+  "schema": "herizon.hz01.host-binding-config-r3/v1",
+  "host_binding": {
+    "physical_host_name": "MOTHERSHIP",
+    "logical_protected_workload": "Haven",
+    "resource_policy": "C100_E60_FINITE_COMMIT_LT88"
+  },
+  "production_config_sha256": "440357ce0956b1765402c5a095392b3fa9a0ba0bffea4071d2b8ba9e548cf9b1",
+  "correction_grant_sha256": "89a8486f1d7b6e051272f3600d92420baf8f13c5ca07033073ec01ef3bc8c1eb",
+  "profile": "HZ01-R3-NATIVE-DELIVERY-DISPOSABLE",
+  "scratch_path": "/root/herizon-100-sprint-20261009/build-volume-90456/private-tests-iron-hz01-c01-native-delivery",
+  "production_authority_relative_path": "authority"
+}

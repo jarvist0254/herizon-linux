@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Search with Herizon
+Comment=Search a folder after reviewing its scope
+Exec=/usr/local/bin/herizon-search --root-uri %u
+Icon=herizon
+Terminal=false
+Categories=Utility;
+MimeType=inode/directory;

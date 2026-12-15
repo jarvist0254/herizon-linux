@@ -1,0 +1,3 @@
+6dcf28679e2e8bb1010627e5d52b448f3273023fab39f99b4ea12ea8ba5fcaa7  calamares_3.3.14-1.dsc
+fa158d679bb9384beaf4a2f821be6da63500b13631ad14acec9bb446565dad4a  calamares_3.3.14.orig.tar.gz
+83e70d9e72062c43e7293288b81d163e03db84dcebdf630f30b0ac7f2b729752  calamares_3.3.14-1.debian.tar.xz

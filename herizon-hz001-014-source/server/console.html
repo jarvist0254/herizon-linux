@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Local Intelligence</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #131d2b;
+      --panel: #1b2a3d;
+      --paper: #e7edf5;
+      --muted: #9eb1c5;
+      --signal: #54c0c4;
+      --ember: #e97855;
+      --rule: #3b526c;
+      --shadow: rgba(2, 8, 16, .32);
+      --mono: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+      --body: Inter, Avenir, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: var(--ink); color: var(--paper); font-family: var(--body); }
+    .shell { max-width: 1200px; margin: auto; padding: 28px clamp(18px, 4vw, 54px) 46px; }
+    header { display: flex; align-items: end; justify-content: space-between; gap: 20px; border-bottom: 1px solid var(--rule); padding-bottom: 22px; }
+    .eyebrow, .label { color: var(--signal); font: 700 11px/1.1 var(--mono); letter-spacing: .13em; text-transform: uppercase; }
+    h1 { margin: 8px 0 0; font: 650 clamp(30px, 5vw, 54px)/.96 Georgia, "Times New Roman", serif; letter-spacing: -.035em; }
+    .timestamp { color: var(--muted); font: 12px var(--mono); text-align: right; }
+    .trace { display: flex; align-items: end; gap: 5px; height: 36px; margin-top: 10px; }
+    .trace i { display: block; width: 6px; background: var(--signal); opacity: .35; animation: pulse 2s ease-in-out infinite; }
+    .trace i:nth-child(1) { height: 20%; } .trace i:nth-child(2) { height: 58%; animation-delay: .2s; }
+    .trace i:nth-child(3) { height: 35%; animation-delay: .4s; } .trace i:nth-child(4) { height: 90%; animation-delay: .6s; }
+    .trace i:nth-child(5) { height: 48%; animation-delay: .8s; } .trace i:nth-child(6) { height: 74%; animation-delay: 1s; }
+    @keyframes pulse { 50% { opacity: 1; transform: translateY(-3px); } }
+    .status { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; margin: 28px 0; background: var(--rule); border: 1px solid var(--rule); }
+    .status > div { min-height: 105px; padding: 16px; background: var(--panel); }
+    .status strong { display: block; margin-top: 12px; font: 700 18px/1.1 var(--mono); color: var(--paper); }
+    .status small { color: var(--muted); display: block; margin-top: 7px; line-height: 1.35; }
+    .workbench { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 20px; }
+    .card { border: 1px solid var(--rule); background: linear-gradient(145deg, #1b2a3d, #172436); box-shadow: 0 14px 40px var(--shadow); }
+    .conversation { padding: 22px; min-height: 460px; display: flex; flex-direction: column; }
+    label { display: block; margin-bottom: 8px; }
+    select, textarea, button { font: inherit; }
+    select, textarea { width: 100%; border: 1px solid var(--rule); background: #0f1927; color: var(--paper); border-radius: 2px; }
+    select { padding: 11px 12px; font: 13px var(--mono); }
+    textarea { min-height: 96px; padding: 13px; resize: vertical; line-height: 1.45; }
+    textarea:focus, select:focus, button:focus { outline: 2px solid var(--signal); outline-offset: 2px; }
+    .prompt { margin-top: auto; padding-top: 22px; }
+    .conversation-controls { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; margin-bottom: 16px; }
+    .send { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-top: 10px; }
+    button { border: 0; border-radius: 2px; padding: 11px 18px; color: #09202b; background: var(--signal); cursor: pointer; font-weight: 800; }
+    button[disabled] { cursor: wait; opacity: .65; }
+    .hint, .answer-meta { color: var(--muted); font: 12px/1.45 var(--mono); }
+    .answer { white-space: pre-wrap; margin: 24px 0 0; padding: 18px; min-height: 100px; border-left: 3px solid var(--ember); background: rgba(5, 13, 23, .4); line-height: 1.55; }
+    .answer.empty { color: var(--muted); font-style: italic; }
+    .history { white-space: pre-wrap; max-height: 190px; overflow: auto; margin: 16px 0 0; padding: 12px; border: 1px solid var(--rule); color: var(--muted); background: rgba(5, 13, 23, .32); font: 12px/1.5 var(--mono); }
+    aside { padding: 22px; }
+    aside h2 { margin: 9px 0 22px; font: 600 23px/1.05 Georgia, serif; }
+    dl { margin: 0; } dt { color: var(--muted); font: 11px var(--mono); text-transform: uppercase; letter-spacing: .08em; }
+    dd { margin: 6px 0 18px; font: 14px/1.4 var(--mono); word-break: break-word; }
+    .error { color: #ffc2af; }
+    @media (max-width: 780px) { .status { grid-template-columns: repeat(2, 1fr); } .workbench { grid-template-columns: 1fr; } header { align-items: start; flex-direction: column; } .timestamp { text-align: left; } }
+    @media (prefers-reduced-motion: reduce) { .trace i { animation: none; } }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div><div class="eyebrow">On-device inference desk</div><h1>Local Intelligence</h1></div>
+      <div class="timestamp" id="clock">checking local gateway…<div class="trace" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    </header>
+    <section class="status" aria-label="Local runtime status">
+      <div><span class="label">Gateway</span><strong id="gateway">checking</strong><small id="gateway-note">local service</small></div>
+      <div><span class="label">GPU</span><strong id="gpu">checking</strong><small id="gpu-note">VRAM</small></div>
+      <div><span class="label">Default</span><strong id="default-route">checking</strong><small id="default-note">selecting validated local default</small></div>
+      <div><span class="label">Models</span><strong id="models">checking</strong><small>available to the local gateway</small></div>
+    </section>
+    <section class="workbench">
+      <div class="card conversation">
+        <div class="label">Ask your local workspace</div>
+        <label for="conversation">Conversation</label>
+        <div class="conversation-controls"><select id="conversation" aria-label="Persistent conversation"><option value="">New conversation on first message</option></select><button id="new-conversation" type="button">New</button></div>
+        <label for="model-set">Measured model set</label>
+        <div class="conversation-controls"><select id="model-set" aria-label="Measured model set"><option value="">No managed set selected</option></select><button id="load-set" type="button">Load set</button></div>
+        <div class="send"><span class="hint">Load and stop are tournament-guarded. Emergency stop releases every local model only.</span><button id="stop-local" type="button">Emergency stop</button></div>
+        <label for="model">Model or recipe</label>
+        <select id="model" aria-label="Inference recipe"><option value="farm/current:qwen38-q2-16k">Qwen 3.8 — local default</option></select>
+        <div class="hint" id="attachment" aria-live="polite">Paste an image only after selecting a vision-capable direct model.</div>
+        <div class="answer empty" id="answer" aria-live="polite">Ask a question to receive a local answer. RAG citations are preserved in the response.</div>
+        <div class="answer-meta" id="answer-meta"></div>
+        <div class="history" id="history" aria-live="polite">Select a saved conversation to restore its recent transcript.</div>
+        <form class="prompt" id="chat-form">
+          <label for="prompt">Question</label>
+          <textarea id="prompt" required placeholder="Ask about the project in this workspace…"></textarea>
+          <div class="send"><span class="hint">Runs only through this local gateway.</span><button id="send" type="submit">Ask locally</button></div>
+        </form>
+      </div>
+      <aside class="card" aria-label="Current inference details">
+        <div class="label">Live routing record</div><h2>What answers this?</h2>
+        <dl><dt>Selected recipe</dt><dd id="route-recipe">farm/auto</dd><dt>Resolved arm</dt><dd id="route-arm">shown after a request</dd><dt>Model</dt><dd id="route-model">shown after a request</dd><dt>RAG</dt><dd>Local retrieval with cited answer output</dd></dl>
+      </aside>
+    </section>
+  </main>
+  <script>
+    const byId = (id) => document.getElementById(id);
+    const setText = (id, value) => { byId(id).textContent = value; };
+    let pastedImage = null;
+    let selectedConversation = '';
+    let selectedModel = '';
+    const selectedSupportsVision = () => byId('model').selectedOptions[0]?.dataset.vision === 'true';
+    async function refreshStatus() {
+      try {
+        const [healthResponse, modelsResponse, profilesResponse, directResponse, conversationsResponse, setsResponse] = await Promise.all([fetch('/health'), fetch('/v1/models'), fetch('/v1/local-profiles'), fetch('/v1/local-models'), fetch('/v1/conversations'), fetch('/v1/model-sets')]);
+        if (!healthResponse.ok || !modelsResponse.ok || !profilesResponse.ok || !directResponse.ok || !conversationsResponse.ok || !setsResponse.ok) throw new Error('gateway did not return a healthy response');
+        const health = await healthResponse.json(); const models = await modelsResponse.json(); const profiles = await profilesResponse.json(); const directModels = await directResponse.json(); const conversations = await conversationsResponse.json(); const sets = await setsResponse.json();
+        setText('gateway', health.ok ? 'online' : 'unavailable');
+        setText('gateway-note', `${health.recipes_available} recipes loaded`);
+        setText('gpu', `${health.vram.used_mib}/${health.vram.total_mib} MiB`);
+        setText('gpu-note', `${health.vram.free_mib} MiB free · ${health.vram.util_pct}% active`);
+        setText('models', String(models.data.length));
+        const selector = byId('model'); const current = selectedModel;
+        selector.replaceChildren();
+        models.data.filter((item) => item.id.startsWith('farm/')).forEach((item) => {
+          const option = document.createElement('option'); option.value = item.id; option.textContent = `${item.id} — ${item.description || 'local recipe'}`; selector.append(option);
+        });
+        const currentProfiles = document.createElement('optgroup'); currentProfiles.label = 'Current measured profiles';
+        profiles.data.forEach((profile) => {
+          const option = document.createElement('option'); option.value = profile.route || `farm/current:${profile.id}`;
+          option.disabled = !profile.admitted;
+          const slots = Object.values(profile.slots || {}).join(' + ') || 'no slots';
+          option.textContent = `${profile.id} — ${profile.kind}, ${profile.context || '?'} ctx · ${profile.admitted ? 'admitted' : 'unadmitted'} · ${slots}`;
+          currentProfiles.append(option);
+        });
+        if (currentProfiles.children.length) selector.append(currentProfiles);
+        const installedModels = document.createElement('optgroup'); installedModels.label = 'Direct installed models';
+        directModels.data.forEach((direct) => {
+          const option = document.createElement('option'); option.value = `ollama:${direct.id}`;
+          option.dataset.vision = String(Boolean(direct.vision));
+          option.textContent = `${direct.id} — direct ${direct.parameter_size} · ${direct.vision ? 'vision input' : 'text only'}`;
+          installedModels.append(option);
+        });
+        if (installedModels.children.length) selector.append(installedModels);
+        const defaultRoute = profiles.data.find((profile) => profile.route === 'farm/current:qwen38-q2-16k' && profile.admitted)?.route || 'farm/auto';
+        const chosenRoute = current || defaultRoute;
+        selector.value = [...selector.options].some((option) => option.value === chosenRoute) ? chosenRoute : defaultRoute;
+        selectedModel = selector.value;
+        setText('default-route', defaultRoute);
+        setText('default-note', defaultRoute === 'farm/auto' ? 'no admitted current profile' : 'validated tournament winner');
+        const conversationSelector = byId('conversation'); const wantedConversation = selectedConversation || conversationSelector.value;
+        conversationSelector.replaceChildren(); const newOption = document.createElement('option'); newOption.value = ''; newOption.textContent = 'New conversation on first message'; conversationSelector.append(newOption);
+        conversations.data.forEach((conversation) => { const option = document.createElement('option'); option.value = conversation.id; option.textContent = conversation.title; conversationSelector.append(option); });
+        selectedConversation = [...conversationSelector.options].some((option) => option.value === wantedConversation) ? wantedConversation : '';
+        conversationSelector.value = selectedConversation;
+        const setSelector = byId('model-set'); const wantedSet = setSelector.value;
+        setSelector.replaceChildren(); const noSet = document.createElement('option'); noSet.value = ''; noSet.textContent = 'No managed set selected'; setSelector.append(noSet);
+        sets.data.forEach((set) => { const option = document.createElement('option'); option.value = set.id; option.textContent = `${set.id} — ${set.status} · ${set.num_ctx} ctx`; setSelector.append(option); });
+        setSelector.value = [...setSelector.options].some((option) => option.value === wantedSet) ? wantedSet : '';
+        setText('clock', `last local check ${new Date().toLocaleTimeString()}`);
+      } catch (error) {
+        setText('gateway', 'offline'); setText('gateway-note', error.message); setText('gpu', 'unavailable'); setText('models', 'unavailable');
+      }
+    }
+    byId('model').addEventListener('change', () => {
+      selectedModel = byId('model').value;
+      if (pastedImage && !selectedSupportsVision()) {
+        pastedImage = null; setText('attachment', 'Image removed: the selected model is text-only.');
+      }
+    });
+    function renderHistory(messages) {
+      const history = messages.map((message) => `${message.role}${message.model ? ` (${message.model})` : ''}: ${message.content}`).join('\n\n');
+      setText('history', history || 'No saved turns yet.');
+    }
+    async function resumeConversation() {
+      if (!selectedConversation) { renderHistory([]); return; }
+      const response = await fetch(`/v1/conversations/${encodeURIComponent(selectedConversation)}/resume`, {method: 'POST'});
+      const payload = await response.json(); if (!response.ok) throw new Error(payload.detail || 'could not restore conversation');
+      selectedConversation = payload.conversation.id; renderHistory(payload.messages || []);
+    }
+    byId('conversation').addEventListener('change', async () => {
+      selectedConversation = byId('conversation').value;
+      try { await resumeConversation(); setText('answer-meta', selectedConversation ? 'Persistent transcript restored.' : 'New conversation on next message.'); }
+      catch (error) { setText('answer-meta', `Conversation restore failed: ${error.message}`); }
+    });
+    async function createConversation() {
+      const title = `Desktop chat ${new Date().toLocaleString()}`;
+      const response = await fetch('/v1/conversations', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({title})});
+      const payload = await response.json(); if (!response.ok) throw new Error(payload.detail || 'could not create conversation');
+      selectedConversation = payload.conversation.id; await refreshStatus(); await resumeConversation(); return selectedConversation;
+    }
+    byId('new-conversation').addEventListener('click', async () => {
+      try { await createConversation(); setText('answer-meta', 'New persistent conversation selected.'); }
+      catch (error) { setText('answer-meta', `Conversation creation failed: ${error.message}`); }
+    });
+    byId('load-set').addEventListener('click', async () => {
+      const setId = byId('model-set').value; if (!setId) { setText('answer-meta', 'Choose a measured set first.'); return; }
+      try { const response = await fetch(`/v1/model-sets/${encodeURIComponent(setId)}/load`, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({})}); const payload = await response.json(); if (!response.ok) throw new Error(payload.detail || 'set load failed'); if (payload.loaded.length === 1) { selectedModel = `ollama:${payload.loaded[0]}`; setText('answer-meta', `Loaded and selected: ${payload.loaded[0]}`); } else { setText('answer-meta', `Loaded managed set: ${payload.loaded.join(', ')}. Choose a member or an explicit farm recipe for the next chat.`); } }
+      catch (error) { setText('answer-meta', `Set load refused: ${error.message}`); }
+      finally { refreshStatus(); }
+    });
+    byId('stop-local').addEventListener('click', async () => {
+      try { const response = await fetch('/v1/local-inference/stop', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({})}); const payload = await response.json(); if (!response.ok) throw new Error(payload.detail || 'stop failed'); setText('answer-meta', payload.scope === 'all_local_models' ? 'Emergency release completed for all local models.' : `Released: ${(payload.stopped || []).join(', ') || 'nothing loaded'}`); }
+      catch (error) { setText('answer-meta', `Emergency stop refused: ${error.message}`); }
+      finally { refreshStatus(); }
+    });
+    byId('prompt').addEventListener('paste', (event) => {
+      const image = [...(event.clipboardData?.items || [])].find((item) => item.type.startsWith('image/'));
+      if (!image) return;
+      event.preventDefault();
+      if (!selectedSupportsVision()) {
+        setText('attachment', 'Image not attached: select a direct model marked vision input.'); return;
+      }
+      const reader = new FileReader();
+      reader.onload = () => { pastedImage = String(reader.result); setText('attachment', 'One pasted image attached as model input (not rendered).'); };
+      reader.readAsDataURL(image.getAsFile());
+    });
+    byId('chat-form').addEventListener('submit', async (event) => {
+      event.preventDefault(); const prompt = byId('prompt').value.trim(); if (!prompt) return;
+      const button = byId('send'); const answer = byId('answer'); button.disabled = true; button.textContent = 'Working locally…';
+      answer.classList.remove('empty'); answer.classList.remove('error'); answer.textContent = 'The local recipe is working…'; setText('answer-meta', '');
+      try {
+        const content = pastedImage ? [{type: 'text', text: prompt}, {type: 'image_url', image_url: {url: pastedImage}}] : prompt;
+        if (!selectedConversation) await createConversation();
+        const response = await fetch('/v1/chat/completions', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({model: byId('model').value, conversation_id: selectedConversation, messages: [{role: 'user', content}]})});
+        const payload = await response.json(); if (!response.ok) throw new Error(payload.detail || `request failed (${response.status})`);
+        answer.textContent = payload.choices?.[0]?.message?.content || 'The local recipe returned no text.';
+        const farm = payload.farm || {}; setText('route-recipe', payload.model || byId('model').value); setText('route-arm', farm.arm || 'not reported'); setText('route-model', (farm.models || []).join(', ') || 'not reported');
+        selectedConversation = farm.conversation_id || selectedConversation;
+        await resumeConversation();
+        setText('answer-meta', `conversation ${selectedConversation.slice(0, 8)} · arm ${farm.arm || '?'} · ${farm.routed_by || 'direct'} · ${payload.usage?.completion_tokens || 0} generated tokens`);
+      } catch (error) { answer.classList.add('error'); answer.textContent = `Local request failed: ${error.message}`; }
+      finally { button.disabled = false; button.textContent = 'Ask locally'; refreshStatus(); }
+    });
+    refreshStatus(); setInterval(refreshStatus, 15000);
+  </script>
+</body>
+</html>

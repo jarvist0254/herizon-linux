@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Herizon Setup
+Exec=/usr/local/bin/herizon-setup --first-login
+Icon=herizon-logo
+OnlyShowIn=XFCE;
+X-GNOME-Autostart-enabled=true

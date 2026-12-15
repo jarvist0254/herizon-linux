@@ -1,0 +1,16 @@
+:root {
+  color-scheme: dark;
+  --ink: #0B0F14;
+  --graphite: #121821;
+  --elevated: #1A222D;
+  --rule: #2C3745;
+  --frost: #F3F7FA;
+  --muted: #9AA8B7;
+  --mineral: #5CC8D3;
+  --healthy: #72D39A;
+  --warning: #E6B566;
+  --danger: #EF786F;
+  --font-ui: "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+  --font-code: "Cascadia Code", "Cascadia Mono", Consolas, monospace;
+  --sidebar-width: 280px;
+}

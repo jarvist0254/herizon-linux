@@ -1,0 +1,28 @@
+{
+  "schema": "herizon-os-route-head-v1",
+  "labels": [
+    "apps",
+    "autofill",
+    "diagnose",
+    "documents",
+    "intent",
+    "refuse",
+    "system"
+  ],
+  "encoder_sha256": "1c44a315c664af65bd6070a0413186f81b84f9fec01f85e04c375850541143eb",
+  "weight_file": "route_head.safetensors",
+  "weight_sha256": "a29b4018e490b75df2458aa5c6abd779b8686a563876084d8160de5740e75feb",
+  "feature_dimension": 384,
+  "max_length": 96,
+  "decision_threshold": 0.9934055805206299,
+  "threshold_rule": "highest validation accuracy among thresholds retaining at least 70% coverage",
+  "validation_threshold_metrics": {
+    "coverage": 0.7015873015873015,
+    "accuracy": 1.0,
+    "minimum_coverage": 0.7
+  },
+  "seed": 20261004,
+  "training_data_sha256": "a4619b2e859cee0b0f5ddc15fe7a0848a4a8b5d0bd57d2740c5deb4130244e73",
+  "advisory_only": true,
+  "score_calibration": "uncalibrated"
+}

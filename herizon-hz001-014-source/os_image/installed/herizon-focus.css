@@ -1,0 +1,32 @@
+/* Optional Herizon focus affordances. Imported alongside the user's GTK theme. */
+entry:focus {
+  border-color: #79d4d9;
+  box-shadow: inset 0 0 0 1px #79d4d9;
+}
+
+button:focus {
+  outline-style: solid;
+  outline-color: #79d4d9;
+  outline-width: 2px;
+  outline-offset: -3px;
+}
+
+menu menuitem:hover,
+menu menuitem:selected {
+  background-image: none;
+  background-color: #79d4d9;
+  color: #101819;
+  outline-style: solid;
+  outline-color: #79d4d9;
+  outline-width: 2px;
+  outline-offset: -2px;
+}
+
+menu menuitem:hover label,
+menu menuitem:selected label {
+  color: #101819;
+}
+
+*:disabled {
+  color: #a8bac4;
+}

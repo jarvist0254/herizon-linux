@@ -1,0 +1,27 @@
+{
+  "schema_version": "herizon.action-receipt/v1",
+  "action_id": "action-0001",
+  "task_id": "task-0001",
+  "request_digest": "d774d991a9b1c705a5252eb677934205657fddb2eda475ce851d621ff48f54e1",
+  "capability_id": "files.open",
+  "effect_state": "observed",
+  "observation": {
+    "baseline_observed_at": "2026-09-07T09:29:59.000Z",
+    "launch_attempted_at": "2026-09-07T09:29:59.100Z",
+    "observed_at": "2026-09-07T09:30:00.000Z",
+    "app_id": "windows.notepad",
+    "executable_sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+    "process_id": 4321,
+    "window_handle": "0x1A2B",
+    "window_title": "proposal.txt - Notepad",
+    "document_ref": "approved/proposal.txt",
+    "visible": true,
+    "match": "exact_document",
+    "match_method": "process_command_line_exact_path",
+    "baseline_window_fingerprint": null,
+    "window_fingerprint": "4444444444444444444444444444444444444444444444444444444444444444",
+    "window_change": "new_window"
+  },
+  "verification": "PASS",
+  "error_code": null
+}

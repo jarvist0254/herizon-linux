@@ -1,0 +1,32 @@
+{
+  "schema_version": "herizon.action/v1",
+  "action_id": "action-0001",
+  "task_id": "task-0001",
+  "request_key": "open-proposal-0001",
+  "capability_id": "files.open",
+  "requester": {
+    "kind": "operator_ui",
+    "id": "desktop-main"
+  },
+  "authority": {
+    "reference": "authority:session-0001",
+    "root_id": "project:fixture",
+    "effect": "read_open"
+  },
+  "target": {
+    "root_id": "project:fixture",
+    "root_binding_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+    "document_ref": "approved/proposal.txt",
+    "selection_id": "selection-0001",
+    "app_id": "windows.notepad",
+    "app_binding_digest": "2222222222222222222222222222222222222222222222222222222222222222",
+    "executable_sha256": "3333333333333333333333333333333333333333333333333333333333333333"
+  },
+  "precondition": {
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "bytes": 17,
+    "mtime_ns": "1788773340000000000",
+    "file_identity": "ntfs:00000001:0000000000000002"
+  },
+  "timeout_ms": 5000
+}

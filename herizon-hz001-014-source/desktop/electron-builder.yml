@@ -1,0 +1,31 @@
+appId: com.jeherizon.localintelligence
+productName: Local Intelligence
+directories:
+  output: release
+files:
+  - dist/**/*
+  - package.json
+asar: true
+extraResources:
+  - from: resources/icon.ico
+    to: icon.ico
+  - from: ../scripts/start_local_inference_gateway.ps1
+    to: start_local_inference_gateway.ps1
+  - from: ../scripts/start_gateway_wsl.sh
+    to: start_gateway_wsl.sh
+  - from: ../scripts/probe_gateway_wsl.sh
+    to: probe_gateway_wsl.sh
+win:
+  icon: resources/icon.ico
+  target:
+    - nsis
+    - portable
+nsis:
+  artifactName: Local-Intelligence-Setup-${version}-${arch}.${ext}
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Local Intelligence
+portable:
+  artifactName: Local-Intelligence-Portable-${version}-${arch}.${ext}

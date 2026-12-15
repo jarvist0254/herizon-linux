@@ -1,0 +1,32 @@
+---
+componentName: herizon
+welcomeStyleCalamares: true
+welcomeExpandingLogo: true
+windowExpanding: normal
+windowSize: 900px,640px
+windowPlacement: center
+strings:
+  productName: Herizon Linux
+  shortProductName: Herizon
+  version: 1.2.0
+  shortVersion: 1.2
+  versionedName: Herizon Linux 1.2
+  shortVersionedName: Herizon 1.2
+  bootloaderEntryName: Herizon Linux
+  productUrl: https://jarvist0254.github.io/herizon-linux/
+  supportUrl: https://github.com/jarvist0254/herizon-linux/issues
+  knownIssuesUrl: https://github.com/jarvist0254/herizon-linux/issues
+  releaseNotesUrl: https://github.com/jarvist0254/herizon-linux/releases
+sidebar: widget
+navigation: widget
+images:
+  productLogo: herizon-logo.svg
+  productIcon: herizon-logo.svg
+  productWelcome: herizon-wallpaper-official.png
+slideshow: slideshow.qml
+slideshowAPI: 2
+style:
+  SidebarBackground: '#101d2a'
+  SidebarText: '#e3edf2'
+  SidebarTextCurrent: '#ffffff'
+  SidebarBackgroundCurrent: '#24586b'

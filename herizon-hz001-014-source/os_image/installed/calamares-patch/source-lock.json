@@ -1,0 +1,82 @@
+{
+  "schema": "herizon-calamares-partition-contrast-build-v1",
+  "source": {
+    "binary_package": "calamares",
+    "binary_version_in_clean_builder": "3.3.14-1",
+    "source_package": "calamares",
+    "source_version": "3.3.14-1",
+    "debian_suite": "trixie",
+    "source_index_origin": "https://deb.debian.org/debian",
+    "source_union_status": "HASH_AND_SOURCE_LIST_VERIFIED",
+    "dsc": {
+      "path": "debian-source-inputs/calamares_3.3.14-1.dsc",
+      "sha256": "6dcf28679e2e8bb1010627e5d52b448f3273023fab39f99b4ea12ea8ba5fcaa7",
+      "signature_verification": "gpgv GOOD signature; Jonathan Carter; key C7203C0A920670BF94F00BB1B01D1A72AC8DC9A1"
+    },
+    "archives": [
+      {
+        "path": "debian-source-inputs/calamares_3.3.14.orig.tar.gz",
+        "canonical_url": "https://deb.debian.org/debian/pool/main/c/calamares/calamares_3.3.14.orig.tar.gz",
+        "sha256": "fa158d679bb9384beaf4a2f821be6da63500b13631ad14acec9bb446565dad4a",
+        "bytes": 4817871
+      },
+      {
+        "path": "debian-source-inputs/calamares_3.3.14-1.debian.tar.xz",
+        "canonical_url": "https://deb.debian.org/debian/pool/main/c/calamares/calamares_3.3.14-1.debian.tar.xz",
+        "sha256": "83e70d9e72062c43e7293288b81d163e03db84dcebdf630f30b0ac7f2b729752",
+        "bytes": 9260
+      }
+    ],
+    "source_license": "GPL-3.0-or-later for modified PartitionLabelsView.cpp; Debian copyright and full GPL-3 text staged."
+  },
+  "patch": {
+    "path": "partition-label-contrast.patch",
+    "sha256": "6679042a9efa91a07d0da64ac3cabafdf80aabcfe304c7da7f71eceffb704e9d",
+    "change": "Only three QPainter pen color assignments in PartitionLabelsView::drawLabel changed from hardcoded black/gray to palette().windowText().color().",
+    "tdd": {
+      "unmodified_debian_source": "RED expected: 0 of 3 theme-aware pen assignments",
+      "patched_debian_source": "GREEN: 3 assignments, no hardcoded Qt::black/Qt::gray in drawLabel"
+    }
+  },
+  "build": {
+    "builder_image": "herizon-installed-builder:20261006-r21",
+    "builder_image_id": "sha256:e641cb9e498dc420302a0e190d3a467274f7b07a066b0a0be836ba855811ca45",
+    "cmake_target": "calamares_viewmodule_partition",
+    "cmake_install_libdir": "lib/herizon",
+    "debug_safety_flags": {
+      "DEBUG_PARTITION_UNSAFE": "OFF",
+      "DEBUG_PARTITION_BAIL_OUT": "ON",
+      "DEBUG_PARTITION_SKIP": "OFF"
+    },
+    "plugin": {
+      "path": "staged/usr/lib/herizon/calamares/modules/partition/libcalamares_viewmodule_partition.so",
+      "sha256": "4efc082a8c325d761afdefc4ef953b5c642899e46ea90143a58188ffe54afd64",
+      "bytes": 1489680,
+      "soname": "libcalamares_viewmodule_partition.so",
+      "needed": [
+        "libcalamaresui.so.3.3",
+        "libcalamares.so.3.3",
+        "libkpmcore.so.12",
+        "libQt6Widgets.so.6",
+        "libQt6Gui.so.6",
+        "libQt6Core.so.6"
+      ],
+      "rpath_or_runpath": "absent after CMake install"
+    },
+    "descriptor": {
+      "path": "staged/usr/lib/herizon/calamares/modules/partition/module.desc",
+      "sha256": "f2e35fa72e646c3c381c2c2b4fb41ec13eeee420b9357aab76e9ad6d4a439894",
+      "bytes": 160,
+      "type": "viewmodule",
+      "name": "partition",
+      "interface": "qtplugin",
+      "load": "libcalamares_viewmodule_partition.so"
+    },
+    "runtime_dependencies": {
+      "clean_unmodified_r21_ldd": "PASS; 99 dependency lines, no unresolved or undefined symbols",
+      "dpkg_shlibdeps": "calamares (>= 3.3.14), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libkpmcore12 (>= 24.05.2), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6widgets6 (>= 6.7.2), libstdc++6 (>= 11)",
+      "selected_calamares_dependency": "calamares (= 3.3.14-1); newer Calamares packages require a matching qualified Herizon module release",
+      "clean_unmodified_r21_ldd_log": "clean-check/ldd-clean-r21-final.log"
+    }
+  }
+}
