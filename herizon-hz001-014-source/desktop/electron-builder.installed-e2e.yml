@@ -1,0 +1,42 @@
+appId: com.jeherizon.localintelligence.disposableacceptance
+productName: Local Intelligence Disposable Acceptance
+executableName: Local Intelligence Disposable Acceptance
+
+directories:
+  output: release-installed-e2e
+
+files:
+  - dist/**/*
+  - package.json
+
+asar: true
+
+extraResources:
+  - from: resources/icon.ico
+    to: icon.ico
+  - from: ../scripts/start_local_inference_gateway.ps1
+    to: start_local_inference_gateway.ps1
+  - from: ../scripts/start_gateway_wsl.sh
+    to: start_gateway_wsl.sh
+  - from: ../scripts/probe_gateway_wsl.sh
+    to: probe_gateway_wsl.sh
+
+win:
+  icon: resources/icon.ico
+  target:
+    - nsis
+
+nsis:
+  artifactName: Local-Intelligence-Disposable-Acceptance-${version}-${arch}.${ext}
+  guid: a62d3832-482e-5e63-8508-ecde2152b718
+  oneClick: false
+  perMachine: false
+  allowElevation: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: false
+  createStartMenuShortcut: false
+  shortcutName: Local Intelligence Disposable Acceptance
+  runAfterFinish: false
+  packElevateHelper: false
+  deleteAppDataOnUninstall: false
+  uninstallDisplayName: Local Intelligence Disposable Acceptance

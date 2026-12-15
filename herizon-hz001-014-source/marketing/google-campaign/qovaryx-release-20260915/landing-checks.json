@@ -1,0 +1,122 @@
+[
+  {
+    "url": "https://qovaryx.jehorizon.com/",
+    "status": 200,
+    "final_url": "https://qovaryx.jehorizon.com/",
+    "sha256": "681bc77db8c4e3c8cc65d8130eaef443ce3460d6241d0f306da498433489296e"
+  },
+  {
+    "url": "https://qovaryx.jehorizon.com/download",
+    "status": 200,
+    "final_url": "https://qovaryx.jehorizon.com/download",
+    "sha256": "7b69e3fa971f5dc34fe5950fdbe24bb81f58ed83cb961e12a57a010cf1614d97"
+  },
+  {
+    "url": "https://qovaryx.jehorizon.com/#screens",
+    "status": 200,
+    "final_url": "https://qovaryx.jehorizon.com/",
+    "sha256": "264b64dd0c5e96d704ce4645e10b7b7f2cacec479eaae2a86f61f4c0a7bd2d3f"
+  },
+  {
+    "url": "https://qovaryx.jehorizon.com/#method",
+    "status": 200,
+    "final_url": "https://qovaryx.jehorizon.com/",
+    "sha256": "7e6c25d5de7e32767614d550f2539ae63e19980cf0abe23a6d7002433e5db84a"
+  },
+  {
+    "url": "https://qovaryx.jehorizon.com/research",
+    "status": 200,
+    "final_url": "https://qovaryx.jehorizon.com/research/",
+    "sha256": "841b243d7dfa5ba86b2810be5efb63b9c780a16147f54a8e2fea47ae0ce5f93c"
+  },
+  {
+    "url": "https://qovaryx.jehorizon.com/#channel",
+    "status": 200,
+    "final_url": "https://qovaryx.jehorizon.com/",
+    "sha256": "a694f1947ae1f8565ef09ba5531326d61ff66a610fa67e37f4ed0376a47ee3d7"
+  },
+  {
+    "url": "https://qovaryx.jehorizon.com/#next",
+    "status": 200,
+    "final_url": "https://qovaryx.jehorizon.com/",
+    "sha256": "3dfced99d761862e94cda81ffbf4b1ae9bd4f3871c236386889521158bff8c95"
+  },
+  {
+    "url": "https://qovaryx.jehorizon.com/research/brutal-eval",
+    "status": 200,
+    "final_url": "https://qovaryx.jehorizon.com/research/brutal-eval",
+    "sha256": "8a557439bf812f28e7509916562f1250191032d0dd42425851e136de0847b0ca"
+  },
+  {
+    "url": "https://qovaryx.jehorizon.com/research/abstention-is-a-decision",
+    "status": 200,
+    "final_url": "https://qovaryx.jehorizon.com/research/abstention-is-a-decision",
+    "sha256": "2e55d634f08fe7bb73d73d6de0827072011c6077da05a9ad1ee2d0751592e4ee"
+  },
+  {
+    "url": "https://qovaryx.jehorizon.com/research/calibrated-conviction",
+    "status": 200,
+    "final_url": "https://qovaryx.jehorizon.com/research/calibrated-conviction",
+    "sha256": "9eb3e2ae45732a3d6f13c271f5d61cb156af2ae70353e5fc58e6c8c62c4b174e"
+  },
+  {
+    "url": "https://qovaryx.jehorizon.com/research/the-data-moat",
+    "status": 200,
+    "final_url": "https://qovaryx.jehorizon.com/research/the-data-moat",
+    "sha256": "3a42f850ad6f88751123faf0b3f601f882b86a02de40d750b9787396b99df8a5"
+  },
+  {
+    "url": "https://qovaryx.jehorizon.com/research/specialist-cluster",
+    "status": 200,
+    "final_url": "https://qovaryx.jehorizon.com/research/specialist-cluster",
+    "sha256": "5deb8827010d6a1b31064a902b2cc70abed292a25939c5a7439e940ad592f68e"
+  },
+  {
+    "url": "https://qovaryx.jehorizon.com/research/head-architecture-advances",
+    "status": 200,
+    "final_url": "https://qovaryx.jehorizon.com/research/head-architecture-advances",
+    "sha256": "94548848175752b5824b973affaacf739a005ef4796ed2e3e7614863cd4d0d36"
+  },
+  {
+    "url": "https://qovaryx.jehorizon.com/research/cpu-not-cloud",
+    "status": 200,
+    "final_url": "https://qovaryx.jehorizon.com/research/cpu-not-cloud",
+    "sha256": "f3ef573a707f69651c00ea5c215eec8760f2cde44851309602715601bb2a81fe"
+  },
+  {
+    "url": "https://qovaryx.jehorizon.com/research/sovereign-not-borrowed",
+    "status": 200,
+    "final_url": "https://qovaryx.jehorizon.com/research/sovereign-not-borrowed",
+    "sha256": "425e9bd1663aa3982c979600a68eea90403268b687d724bb689bca49845fccd1"
+  },
+  {
+    "url": "https://qovaryx.jehorizon.com/changelog.html",
+    "status": 200,
+    "final_url": "https://qovaryx.jehorizon.com/changelog",
+    "sha256": "07c4566a458e20db4e7638fed1ddcb4adafe34ad4e3289bfc0f3f660e586480d"
+  },
+  {
+    "url": "https://qovaryx.jehorizon.com/help.html",
+    "status": 200,
+    "final_url": "https://qovaryx.jehorizon.com/help",
+    "sha256": "e8906c10a15789e7839815032dbb18f0cee690c707f9a17942e67d6a097ffe35"
+  },
+  {
+    "url": "https://qovaryx.jehorizon.com/legal/risk.html",
+    "status": 200,
+    "final_url": "https://qovaryx.jehorizon.com/legal/risk",
+    "sha256": "c47448bdf7b9c906798155448003217dd10f00b5a7ce687f85f7030bab029788"
+  },
+  {
+    "url": "https://qovaryx.jehorizon.com/legal/privacy.html",
+    "status": 200,
+    "final_url": "https://qovaryx.jehorizon.com/legal/privacy",
+    "sha256": "ad885b308a0cf88e0d475b838f28a5b98597569b5a81989d91ee75ba4263f2ca"
+  },
+  {
+    "url": "https://qovaryx.jehorizon.com/legal/terms.html",
+    "status": 200,
+    "final_url": "https://qovaryx.jehorizon.com/legal/terms",
+    "sha256": "a4fafef924ffab4ce2c844539415b4ba34dc0556af89047963fc64e83c7a9d5c"
+  }
+]

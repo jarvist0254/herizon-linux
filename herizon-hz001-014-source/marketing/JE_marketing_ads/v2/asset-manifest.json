@@ -1,0 +1,224 @@
+[
+  {
+    "file": "waitlist/line-square.jpg",
+    "width": 1080,
+    "height": 1080,
+    "stage": "waitlist",
+    "kind": "line",
+    "source": "waitlist/line-square.svg",
+    "status": "WAITLIST_REVIEW"
+  },
+  {
+    "file": "waitlist/line-feed.jpg",
+    "width": 1080,
+    "height": 1350,
+    "stage": "waitlist",
+    "kind": "line",
+    "source": "waitlist/line-feed.svg",
+    "status": "WAITLIST_REVIEW"
+  },
+  {
+    "file": "waitlist/line-story.jpg",
+    "width": 1080,
+    "height": 1920,
+    "stage": "waitlist",
+    "kind": "line",
+    "source": "waitlist/line-story.svg",
+    "status": "WAITLIST_REVIEW"
+  },
+  {
+    "file": "waitlist/line-wide.jpg",
+    "width": 1920,
+    "height": 1080,
+    "stage": "waitlist",
+    "kind": "line",
+    "source": "waitlist/line-wide.svg",
+    "status": "WAITLIST_REVIEW"
+  },
+  {
+    "file": "waitlist/desk-starter-feed.jpg",
+    "width": 1080,
+    "height": 1350,
+    "stage": "waitlist",
+    "kind": "desk-starter",
+    "source": "waitlist/desk-starter-feed.svg",
+    "status": "WAITLIST_REVIEW"
+  },
+  {
+    "file": "waitlist/desk-pro-feed.jpg",
+    "width": 1080,
+    "height": 1350,
+    "stage": "waitlist",
+    "kind": "desk-pro",
+    "source": "waitlist/desk-pro-feed.svg",
+    "status": "WAITLIST_REVIEW"
+  },
+  {
+    "file": "trial-HOLD/line-square.jpg",
+    "width": 1080,
+    "height": 1080,
+    "stage": "trial",
+    "kind": "line",
+    "source": "trial-HOLD/line-square.svg",
+    "status": "HOLD_FOR_LAUNCH"
+  },
+  {
+    "file": "trial-HOLD/line-feed.jpg",
+    "width": 1080,
+    "height": 1350,
+    "stage": "trial",
+    "kind": "line",
+    "source": "trial-HOLD/line-feed.svg",
+    "status": "HOLD_FOR_LAUNCH"
+  },
+  {
+    "file": "trial-HOLD/line-story.jpg",
+    "width": 1080,
+    "height": 1920,
+    "stage": "trial",
+    "kind": "line",
+    "source": "trial-HOLD/line-story.svg",
+    "status": "HOLD_FOR_LAUNCH"
+  },
+  {
+    "file": "trial-HOLD/line-wide.jpg",
+    "width": 1920,
+    "height": 1080,
+    "stage": "trial",
+    "kind": "line",
+    "source": "trial-HOLD/line-wide.svg",
+    "status": "HOLD_FOR_LAUNCH"
+  },
+  {
+    "file": "waitlist/line-story-15s.mp4",
+    "width": 1080,
+    "height": 1920,
+    "duration": 15,
+    "fps": 24,
+    "audio": "intentionally silent",
+    "stage": "waitlist",
+    "kind": "line",
+    "status": "WAITLIST_REVIEW"
+  },
+  {
+    "file": "waitlist/line-story-6s.mp4",
+    "width": 1080,
+    "height": 1920,
+    "duration": 6,
+    "fps": 24,
+    "audio": "intentionally silent",
+    "stage": "waitlist",
+    "kind": "line",
+    "status": "WAITLIST_REVIEW"
+  },
+  {
+    "file": "waitlist/line-square-15s.mp4",
+    "width": 1080,
+    "height": 1080,
+    "duration": 15,
+    "fps": 24,
+    "audio": "intentionally silent",
+    "stage": "waitlist",
+    "kind": "line",
+    "status": "WAITLIST_REVIEW"
+  },
+  {
+    "file": "waitlist/line-square-6s.mp4",
+    "width": 1080,
+    "height": 1080,
+    "duration": 6,
+    "fps": 24,
+    "audio": "intentionally silent",
+    "stage": "waitlist",
+    "kind": "line",
+    "status": "WAITLIST_REVIEW"
+  },
+  {
+    "file": "waitlist/line-wide-15s.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 15,
+    "fps": 24,
+    "audio": "intentionally silent",
+    "stage": "waitlist",
+    "kind": "line",
+    "status": "WAITLIST_REVIEW"
+  },
+  {
+    "file": "waitlist/line-wide-6s.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 6,
+    "fps": 24,
+    "audio": "intentionally silent",
+    "stage": "waitlist",
+    "kind": "line",
+    "status": "WAITLIST_REVIEW"
+  },
+  {
+    "file": "trial-HOLD/line-story-15s.mp4",
+    "width": 1080,
+    "height": 1920,
+    "duration": 15,
+    "fps": 24,
+    "audio": "intentionally silent",
+    "stage": "trial",
+    "kind": "line",
+    "status": "HOLD_FOR_LAUNCH"
+  },
+  {
+    "file": "trial-HOLD/line-story-6s.mp4",
+    "width": 1080,
+    "height": 1920,
+    "duration": 6,
+    "fps": 24,
+    "audio": "intentionally silent",
+    "stage": "trial",
+    "kind": "line",
+    "status": "HOLD_FOR_LAUNCH"
+  },
+  {
+    "file": "trial-HOLD/line-square-15s.mp4",
+    "width": 1080,
+    "height": 1080,
+    "duration": 15,
+    "fps": 24,
+    "audio": "intentionally silent",
+    "stage": "trial",
+    "kind": "line",
+    "status": "HOLD_FOR_LAUNCH"
+  },
+  {
+    "file": "trial-HOLD/line-square-6s.mp4",
+    "width": 1080,
+    "height": 1080,
+    "duration": 6,
+    "fps": 24,
+    "audio": "intentionally silent",
+    "stage": "trial",
+    "kind": "line",
+    "status": "HOLD_FOR_LAUNCH"
+  },
+  {
+    "file": "trial-HOLD/line-wide-15s.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 15,
+    "fps": 24,
+    "audio": "intentionally silent",
+    "stage": "trial",
+    "kind": "line",
+    "status": "HOLD_FOR_LAUNCH"
+  },
+  {
+    "file": "trial-HOLD/line-wide-6s.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 6,
+    "fps": 24,
+    "audio": "intentionally silent",
+    "stage": "trial",
+    "kind": "line",
+    "status": "HOLD_FOR_LAUNCH"
+  }
+]

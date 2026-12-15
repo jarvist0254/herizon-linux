@@ -1,0 +1,18 @@
+{
+  "checked_date": "2026-09-06",
+  "paid_launch": false,
+  "monthly_total_ceiling_usd": 450,
+  "gates": {
+    "carrier_sms_approved": {"pass": false, "state": "EXTERNAL_BLOCKER", "evidence": "Twilio console directly viewed: toll-free registration In review; messages cannot send until approved."},
+    "missed_call_reply_owner_alert_e2e": {"pass": false, "state": "BLOCKED_BY_CARRIER", "evidence": "No live end-to-end test performed. Illustrative creatives are not acceptance evidence."},
+    "advertised_tier_checkout_and_cancellation": {"pass": false, "state": "NOT_VERIFIED", "evidence": "Public prices observed. No live Stripe checkout, first charge or cancellation acceptance."},
+    "ad_events_received_and_deduplicated": {"pass": false, "state": "NOT_VERIFIED", "evidence": "GA tag present in inspected Line source. Google Ads conversion receipt and Meta Pixel/CAPI not verified."},
+    "budget_controls_verified_in_accounts": {"pass": false, "state": "NOT_VERIFIED", "evidence": "Pilot ceilings documented; no ad-account controls changed or verified."},
+    "public_brand_copy_consistent": {"pass": false, "state": "PATCH_PREPARED", "evidence": "Mixed older product names remain on public pages. Isolated patch must be reviewed and published."},
+    "sms_consent_and_opt_out_verified": {"pass": false, "state": "NOT_VERIFIED", "evidence": "Public FAQ assumes a missed call proves SMS permission. Isolated copy patch removes that claim; actual consent collection, registration evidence and opt-out behavior still need verification against Twilio requirements."},
+    "privacy_and_terms_match_actual_service": {"pass": false, "state": "NOT_VERIFIED", "evidence": "Live privacy page renders Draft for review and old $32 pricing. Price removal staged; controller identity, data handling, cancellation promises and final publication are not approved by this marketing review."},
+    "meta_page_identity_current": {"pass": false, "state": "NOT_VERIFIED", "evidence": "Existing colleague Facebook refresh pack reports store-era copy; final authenticated Page edit not performed."},
+    "placement_preview_and_final_user_approval": {"pass": false, "state": "APPROVAL_REQUIRED", "evidence": "Local layout and media checks do not equal final account-placement or owner approval."},
+    "campaign_spend_authorized": {"pass": false, "state": "APPROVAL_REQUIRED", "evidence": "Fixing the marketing package does not activate paid campaigns."}
+  }
+}

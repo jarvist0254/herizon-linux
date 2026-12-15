@@ -1,0 +1,284 @@
+{
+  "headlines": [
+    "Qovaryx by JE Horizon",
+    "Options Analysis for Windows",
+    "Explore Trading Automation",
+    "Local Stock and Options Tools",
+    "Your PC. Your Market Research.",
+    "Explore the Options Chain",
+    "Review Strategy Workflows",
+    "CPU-Based Market Analysis",
+    "A Market Instrument for You",
+    "Explore Qovaryx Research",
+    "Inspect the Strategy Builder",
+    "Risk Controls and Order Views",
+    "See Qovaryx Screenshots",
+    "Follow the Next Release",
+    "Join the Qovaryx Release List"
+  ],
+  "descriptions": [
+    "Explore local stock and options analysis for Windows. Follow Qovaryx release updates.",
+    "Review options-chain, strategy and order-management screens before the next release.",
+    "Interested in trading automation? Explore the method, risk controls and release status.",
+    "Trading involves substantial risk of loss. No promised returns. Check release status."
+  ],
+  "sitelinks": [
+    [
+      "Qovaryx Overview",
+      "",
+      "Explore the market instrument",
+      "Local stock and options analysis"
+    ],
+    [
+      "Qovaryx Release List",
+      "download",
+      "Follow the next release",
+      "Check download availability"
+    ],
+    [
+      "Application Screenshots",
+      "#screens",
+      "Inspect the Windows interface",
+      "Options, strategies and order views"
+    ],
+    [
+      "The Evaluation Method",
+      "#method",
+      "Read how candidates are evaluated",
+      "Understand the research approach"
+    ],
+    [
+      "Research Library",
+      "research",
+      "Explore the public research notes",
+      "Read the reasoning and limitations"
+    ],
+    [
+      "Build Log",
+      "#channel",
+      "Follow the public build log",
+      "See the development process"
+    ],
+    [
+      "Next Release Status",
+      "#next",
+      "Check the release standard",
+      "No release date is promised"
+    ],
+    [
+      "Evaluation Approach",
+      "research/brutal-eval",
+      "Read about held-out evaluation",
+      "See why candidates are rejected"
+    ],
+    [
+      "Abstention Research",
+      "research/abstention-is-a-decision",
+      "Understand rejected candidates",
+      "Read the abstention approach"
+    ],
+    [
+      "Calibrated Conviction",
+      "research/calibrated-conviction",
+      "Explore confidence calibration",
+      "Read the research discussion"
+    ],
+    [
+      "Market Data Research",
+      "research/the-data-moat",
+      "Explore the data methodology",
+      "Read about historical coverage"
+    ],
+    [
+      "Specialist Model Design",
+      "research/specialist-cluster",
+      "Read the specialist architecture",
+      "Explore scoped model context"
+    ],
+    [
+      "Model Architecture",
+      "research/head-architecture-advances",
+      "Follow architecture development",
+      "Read the engineering notes"
+    ],
+    [
+      "Local CPU Approach",
+      "research/cpu-not-cloud",
+      "Learn about on-device analysis",
+      "Read the CPU design approach"
+    ],
+    [
+      "Local Ownership",
+      "research/sovereign-not-borrowed",
+      "Understand the local-first design",
+      "Read about operator control"
+    ],
+    [
+      "Qovaryx Changelog",
+      "changelog.html",
+      "Read published product changes",
+      "Check version and release notes"
+    ],
+    [
+      "Qovaryx Help",
+      "help.html",
+      "Find first-party product help",
+      "Read guidance for Qovaryx"
+    ],
+    [
+      "Trading Risk Disclosure",
+      "legal/risk.html",
+      "Understand stock and options risk",
+      "Read before using trading tools"
+    ],
+    [
+      "Qovaryx Privacy",
+      "legal/privacy.html",
+      "Review product privacy details",
+      "Understand information handling"
+    ],
+    [
+      "Qovaryx Terms",
+      "legal/terms.html",
+      "Read the Qovaryx software terms",
+      "Review before using the product"
+    ]
+  ],
+  "callouts": [
+    "Windows Market Tools",
+    "Local-First Analysis",
+    "CPU-Based Inference",
+    "Options Chain View",
+    "Strategy Builder",
+    "Order Management View",
+    "Risk Control Settings",
+    "Charts and Indicators",
+    "Fundamentals View",
+    "Inspect Rejected Ideas",
+    "Public Research Notes",
+    "Held-Out Evaluation",
+    "Release Updates",
+    "Operator-Controlled Tools",
+    "Stock and Options Focus",
+    "On-Device Model Weights",
+    "Read the Risk Disclosure",
+    "No Return Guarantees",
+    "First-Party Software",
+    "Explore Before Release"
+  ],
+  "snippet": [
+    "Options chain",
+    "Strategy builder",
+    "Charting",
+    "Order management",
+    "Fundamentals",
+    "Risk settings",
+    "Abstention ledger",
+    "Research notes",
+    "Local analysis",
+    "Release information"
+  ],
+  "targeting": {
+    "Lead Rescue": [
+      "trade-business-owners",
+      [
+        "contractor crm software",
+        "hvac business software",
+        "plumbing business software",
+        "electrical contractor software",
+        "roofing business crm",
+        "contractor receptionist software",
+        "contractor command center"
+      ],
+      [
+        "plumber near me",
+        "hvac repair near me",
+        "roof repair near me",
+        "electrician near me",
+        "contractor jobs",
+        "apprenticeship",
+        "salary",
+        "cmd command prompt"
+      ]
+    ],
+    "PyRe": [
+      "python-developers",
+      [
+        "python workload manager",
+        "local python task runner",
+        "windows python workbench",
+        "python cpu gpu workload manager",
+        "python execution controller"
+      ],
+      [
+        "python snake",
+        "python jobs",
+        "python salary",
+        "python course",
+        "python tutorial",
+        "funeral",
+        "cremation"
+      ]
+    ],
+    "FilePerch": [
+      "windows-power-users",
+      [
+        "windows semantic file search",
+        "local file search software",
+        "windows storage analysis software",
+        "file search by description",
+        "windows file organization software"
+      ],
+      [
+        "file recovery service",
+        "fishing perch",
+        "data recovery near me",
+        "cloud storage hosting"
+      ]
+    ],
+    "Wittlet": [
+      "local-ai-companion-users",
+      [
+        "cute desktop ai companion",
+        "local ai desktop pet",
+        "offline desktop companion windows",
+        "private ai desktop companion",
+        "cute desktop assistant",
+        "wittlet companion"
+      ],
+      [
+        "ai girlfriend",
+        "romantic chatbot",
+        "dating chatbot",
+        "animal adoption",
+        "plush toy"
+      ]
+    ],
+    "Qovaryx": [
+      "options-automation-enthusiasts",
+      [
+        "qovaryx",
+        "qovaryx options",
+        "options analysis software",
+        "automated options trading software",
+        "options strategy builder windows",
+        "local stock analysis software",
+        "systematic options trading tools",
+        "options trading automation"
+      ],
+      [
+        "binary options",
+        "forex signals",
+        "cfd trading",
+        "guaranteed profit",
+        "risk free trading",
+        "get rich quick",
+        "crypto trading bot",
+        "stock tips",
+        "trading jobs"
+      ]
+    ]
+  },
+  "image_source": "E:\\python_gpu\\jarvis_staging\\20260907\\qovaryx-site-source\\assets\\app-3.0\\04-options.png",
+  "image_source_sha256": "65568a47718895945786bf69699016f9b0da0de90405555c086f8dc7bbf217e0"
+}

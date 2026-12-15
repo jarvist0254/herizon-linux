@@ -1,0 +1,54 @@
+[
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421159200352",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      },
+      "name": "JEH-IMG-20260914 wittlet-muse-glacier-square"
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421159200352~AD_IMAGE",
+      "fieldType": "AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "ELIGIBLE"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421237172433",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      },
+      "name": "JEH-IMG-20260914 wittlet-jester-glacier-square"
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421237172433~AD_IMAGE",
+      "fieldType": "AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "ELIGIBLE"
+    }
+  }
+]

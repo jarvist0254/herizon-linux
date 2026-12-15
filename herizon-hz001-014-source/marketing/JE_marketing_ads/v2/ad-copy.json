@@ -1,0 +1,63 @@
+{
+  "version": "2026-09-18-live-line",
+  "paid_status": "ACTIVE_READY",
+  "product": "Line by JE Horizon",
+  "promo_code": "SOCIAL5",
+  "promo_discount": "5% off recurring software subscription (3 months)",
+  "stripe_promo_id": "promo_1UGymLRtNEYjo6IPV542DY28",
+  "final_urls_allowed": [
+    "https://line.jehorizon.com/?promo=SOCIAL5",
+    "https://cmd.jehorizon.com/signup?tier=starter&promo=SOCIAL5",
+    "https://cmd.jehorizon.com/signup?tier=free",
+    "https://cmd.jehorizon.com/pricing"
+  ],
+  "do_not_use_urls": [
+    "https://cmd.jehorizon.com/price-book",
+    "https://getleadrescue.com/"
+  ],
+  "meta_ads": {
+    "final_url": "https://line.jehorizon.com/?promo=SOCIAL5",
+    "direct_checkout_url": "https://cmd.jehorizon.com/signup?tier=starter&promo=SOCIAL5",
+    "headlines": [
+      "Line by JE Horizon",
+      "24/7 AI Voice & SMS Intake",
+      "Replace Costly Office Staff",
+      "Starter $49/mo · 30-Day Trial",
+      "Save 5% with Code SOCIAL5",
+      "Free Core Desk CRM ($0)"
+    ],
+    "descriptions": [
+      "24/7 AI answering, auto price-book quotes, and calendar dispatch. Use SOCIAL5 for 5% off.",
+      "Replace $4,000+/mo in office payroll. Free Core Desk $0 or 30-day trial on Starter $49/mo.",
+      "Autonomous speed-to-lead in <3s. Enter promo code SOCIAL5 at checkout for 5% discount."
+    ],
+    "meta_primary": "Stop paying $4,000+/month for front-office phone tag. Line by JE Horizon is your 24/7 autonomous AI back-office: answers inbound homeowner calls on the first ring, sends instant missed-call text-backs, drafts line-item quotes from your price book, and syncs your Google Calendar. Use official promo code SOCIAL5 for 5% off your subscription. Start with our Free Core Desk CRM ($0 forever) or take a 30-day free trial on Starter ($49/mo). One-time $29.99 setup covers mandatory US carrier identity vetting & 10DLC registration and is non-refundable once submitted.",
+    "meta_headline": "24/7 AI Back-Office for Trades · Save 5% (Code: SOCIAL5)",
+    "meta_description": "24/7 Voice Receptionist, SMS text-back & CRM. Use code SOCIAL5 for 5% off at checkout.",
+    "meta_cta": "Sign Up"
+  },
+  "trial_HOLD": {
+    "status": "DO_NOT_PUBLISH_UNTIL_LAUNCH_GATES_PASS",
+    "note": "Launch gates: delivered US SMS + checkout totals $49/$79+caps + the owner spend approval. Not a public offer today.",
+    "final_url": "https://leadrescue.jehorizon.com/",
+    "headlines": ["JE Horizon", "Missed-Call Text-Back", "Starter $49/mo", "Hard Usage Caps", "Join the Waitlist", "You Approve Every Quote"],
+    "descriptions": [
+      "Missed-call SMS and job inbox. Starter $49/mo. 150 conversations then hard stop.",
+      "Waitlist. We bill after you accept a seat. SMS not live until the number texts.",
+      "Give missed callers a way to reply. Get the job in one inbox."
+    ]
+  },
+  "held_claims": [
+    "60-second end-to-end guarantee",
+    "Guaranteed booked jobs or recovered revenue",
+    "Live SMS or live voice",
+    "30-day card-now trial as a public CTA",
+    "Customer testimonials without evidence",
+    "JE Horizon Line or Desk as separate $29 products",
+    "Rescue+ or Pro Bundle",
+    "Unlimited SMS",
+    "SOC 2",
+    "HIPAA",
+    "App Store / Play / Microsoft Store listing"
+  ]
+}

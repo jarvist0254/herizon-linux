@@ -1,0 +1,23 @@
+{
+  "source": "C:/Users/user/Desktop/fb profile.png",
+  "sha256": "a4038645baf837b7a0545d8e9e4279d2434cb7c2f95e8befc49ac43ce3a90da2",
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "campaign_id": "24227564609",
+  "brand_assets": [
+    {
+      "asset": "customers/3166448003/assets/334578963354",
+      "field_type": "BUSINESS_NAME",
+      "status": "PAUSED",
+      "text": "JE Horizon"
+    },
+    {
+      "asset": "customers/3166448003/assets/418694909702",
+      "field_type": "BUSINESS_LOGO",
+      "status": "PAUSED",
+      "text": ""
+    }
+  ]
+}

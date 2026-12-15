@@ -1,0 +1,722 @@
+[
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418693477262",
+      "finalUrls": [
+        "https://jehorizon.com/files/#requirements"
+      ],
+      "sitelinkAsset": {
+        "linkText": "Windows Requirements",
+        "description1": "Check the current setup notes",
+        "description2": "Read requirements before release"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~418693477262~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418693492430",
+      "finalUrls": [
+        "https://jehorizon.com/files/#privacy"
+      ],
+      "sitelinkAsset": {
+        "linkText": "Local Search and Privacy",
+        "description1": "Learn where file search runs",
+        "description2": "Read the local processing details"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~418693492430~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418803059704",
+      "finalUrls": [
+        "https://jehorizon.com/about/"
+      ],
+      "sitelinkAsset": {
+        "linkText": "About JE Horizon",
+        "description1": "Meet the team behind FilePerch",
+        "description2": "Learn about our software direction"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~418803059704~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418877396061",
+      "finalUrls": [
+        "https://jehorizon.com/files/#abilities"
+      ],
+      "sitelinkAsset": {
+        "linkText": "Explore File Search",
+        "description1": "Read the private alpha features",
+        "description2": "See search and file presence checks"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~418877396061~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418877396142",
+      "finalUrls": [
+        "https://jehorizon.com/files/#pricing"
+      ],
+      "sitelinkAsset": {
+        "linkText": "Lifetime Purchase Plan",
+        "description1": "Read the planned one-time offer",
+        "description2": "Public checkout is not open yet"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~418877396142~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418877399268",
+      "finalUrls": [
+        "https://jehorizon.com/files/#release"
+      ],
+      "sitelinkAsset": {
+        "linkText": "FilePerch Release Status",
+        "description1": "Check private alpha availability",
+        "description2": "Public package review is pending"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~418877399268~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418803045361",
+      "finalUrls": [
+        "https://jehorizon.com/roadmap/"
+      ],
+      "sitelinkAsset": {
+        "linkText": "Product Roadmap",
+        "description1": "Follow JE Horizon development",
+        "description2": "Read planned work and milestones"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~418803045361~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418803058924",
+      "finalUrls": [
+        "https://jehorizon.com/pyre/"
+      ],
+      "sitelinkAsset": {
+        "linkText": "PyRe Overview",
+        "description1": "Explore the local execution harness",
+        "description2": "Keep Python work on your machine"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~418803058924~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418803060823",
+      "finalUrls": [
+        "https://jehorizon.com/pyre/#how"
+      ],
+      "sitelinkAsset": {
+        "linkText": "How PyRe Runs",
+        "description1": "Read the workload execution flow",
+        "description2": "Explore planning and run records"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~418803060823~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418803061033",
+      "finalUrls": [
+        "https://jehorizon.com/about/"
+      ],
+      "sitelinkAsset": {
+        "linkText": "About JE Horizon",
+        "description1": "Meet the company behind PyRe",
+        "description2": "Learn about our software direction"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~418803061033~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418877393160",
+      "finalUrls": [
+        "https://jehorizon.com/privacy/"
+      ],
+      "sitelinkAsset": {
+        "linkText": "Privacy Information",
+        "description1": "Read the company privacy policy",
+        "description2": "Understand website data handling"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~418877393160~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418877399532",
+      "finalUrls": [
+        "https://jehorizon.com/pyre/#release"
+      ],
+      "sitelinkAsset": {
+        "linkText": "PyRe Release Status",
+        "description1": "Check current package readiness",
+        "description2": "See what remains before release"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~418877399532~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418693497395",
+      "finalUrls": [
+        "https://leadrescue.jehorizon.com/#how"
+      ],
+      "sitelinkAsset": {
+        "linkText": "Text-Back Workflow",
+        "description1": "See how missed-call follow-up works",
+        "description2": "Explore caller reply to owner alert"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~418693497395~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418803054490",
+      "finalUrls": [
+        "https://leadrescue.jehorizon.com/#roi"
+      ],
+      "sitelinkAsset": {
+        "linkText": "Missed-Call Calculator",
+        "description1": "Explore your own call assumptions",
+        "description2": "Estimates are not promised revenue"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~418803054490~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418803070126",
+      "finalUrls": [
+        "https://jehorizon.com/about/"
+      ],
+      "sitelinkAsset": {
+        "linkText": "About JE Horizon",
+        "description1": "Meet the company behind the tools",
+        "description2": "Read about our software direction"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~418803070126~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418877404380",
+      "finalUrls": [
+        "https://leadrescue.jehorizon.com/#pricing"
+      ],
+      "sitelinkAsset": {
+        "linkText": "Starter and Pro Plans",
+        "description1": "Compare features and usage caps",
+        "description2": "Read the current waitlist offer"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~418877404380~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418877404515",
+      "finalUrls": [
+        "https://leadrescue.jehorizon.com/#faq"
+      ],
+      "sitelinkAsset": {
+        "linkText": "Contractor Questions",
+        "description1": "Check setup and carrier status",
+        "description2": "Get answers before joining"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~418877404515~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418877408361",
+      "finalUrls": [
+        "https://leadrescue.jehorizon.com/#waitlist"
+      ],
+      "sitelinkAsset": {
+        "linkText": "Join the Waitlist",
+        "description1": "Register interest in Lead Rescue",
+        "description2": "No card required for the waitlist"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~418877408361~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418693477319",
+      "calloutAsset": {
+        "calloutText": "Private Alpha Preview"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~418693477319~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418803058543",
+      "calloutAsset": {
+        "calloutText": "Windows File Finder"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~418803058543~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418803059926",
+      "calloutAsset": {
+        "calloutText": "Check Files on Disk"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~418803059926~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418877396388",
+      "calloutAsset": {
+        "calloutText": "Local File Search"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~418877396388~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418693473629",
+      "calloutAsset": {
+        "calloutText": "Resource Planning"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~418693473629~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418693493489",
+      "calloutAsset": {
+        "calloutText": "Durable Run Records"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~418693493489~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418877370270",
+      "calloutAsset": {
+        "calloutText": "CPU-First Execution"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~418877370270~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418877403090",
+      "calloutAsset": {
+        "calloutText": "Local Python Workloads"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~418877403090~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418693501481",
+      "calloutAsset": {
+        "calloutText": "Contractor Waitlist"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~418693501481~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418693502324",
+      "calloutAsset": {
+        "calloutText": "One Lead Inbox"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~418693502324~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418803070342",
+      "calloutAsset": {
+        "calloutText": "AI Drafts, You Approve"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~418803070342~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418803071074",
+      "calloutAsset": {
+        "calloutText": "Visible Usage Caps"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~418803071074~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "PAUSED"
+    }
+  }
+]

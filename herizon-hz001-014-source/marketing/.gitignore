@@ -1,0 +1,9 @@
+.venv-google/
+**/chrome-fb-profile/
+**/__pycache__/
+**/.pytest_cache/
+.secrets/
+google-ads.yaml
+*credentials*.json
+*token*.json
+

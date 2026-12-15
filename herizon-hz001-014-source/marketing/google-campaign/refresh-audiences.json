@@ -1,0 +1,98 @@
+[
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~51668104255",
+      "userInterest": {
+        "userInterestCategory": "customers/3166448003/userInterests/92507"
+      }
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~52353842826",
+      "userInterest": {
+        "userInterestCategory": "customers/3166448003/userInterests/80279"
+      }
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~51668104255",
+      "userInterest": {
+        "userInterestCategory": "customers/3166448003/userInterests/92507"
+      }
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~52353842826",
+      "userInterest": {
+        "userInterestCategory": "customers/3166448003/userInterests/80279"
+      }
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~51668104255",
+      "userInterest": {
+        "userInterestCategory": "customers/3166448003/userInterests/92507"
+      }
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~52353842826",
+      "userInterest": {
+        "userInterestCategory": "customers/3166448003/userInterests/80279"
+      }
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~52353842826",
+      "userInterest": {
+        "userInterestCategory": "customers/3166448003/userInterests/80279"
+      }
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~103997905950",
+      "userInterest": {
+        "userInterestCategory": "customers/3166448003/userInterests/92913"
+      }
+    }
+  }
+]

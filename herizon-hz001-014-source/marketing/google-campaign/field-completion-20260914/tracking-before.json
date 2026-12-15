@@ -1,0 +1,58 @@
+[
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "status": "PAUSED",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupAd": {
+      "resourceName": "customers/3166448003/adGroupAds/203043669587~823961354636",
+      "status": "PAUSED",
+      "ad": {
+        "resourceName": "customers/3166448003/ads/823961354636"
+      }
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "status": "PAUSED",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupAd": {
+      "resourceName": "customers/3166448003/adGroupAds/201618683964~823961354774",
+      "status": "PAUSED",
+      "ad": {
+        "resourceName": "customers/3166448003/ads/823961354774"
+      }
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "status": "PAUSED",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupAd": {
+      "resourceName": "customers/3166448003/adGroupAds/199667767589~823961354777",
+      "status": "PAUSED",
+      "ad": {
+        "resourceName": "customers/3166448003/ads/823961354777"
+      }
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "status": "PAUSED",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupAd": {
+      "resourceName": "customers/3166448003/adGroupAds/200877184235~824603123454",
+      "status": "PAUSED",
+      "ad": {
+        "resourceName": "customers/3166448003/ads/824603123454"
+      }
+    }
+  }
+]

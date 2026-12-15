@@ -1,0 +1,4 @@
+FROM herizon-desktop-builder:20261004-r1
+COPY build_iso.sh boot_acceptance.py grub.cfg grub-early.cfg isolinux.cfg /build/
+RUN chmod 0755 /build/build_iso.sh
+ENTRYPOINT ["/build/build_iso.sh"]

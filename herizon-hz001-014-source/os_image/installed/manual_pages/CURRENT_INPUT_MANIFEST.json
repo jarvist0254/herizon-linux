@@ -1,0 +1,33 @@
+{
+  "inputs": {
+    "coverage": {
+      "bytes": 142945,
+      "path": "/mnt/d/HerizonBuildVolume-20261009/manual-page-restoration-metadata-007/coverage.json",
+      "sha256": "3b7f69ec67acbc4b7ab9603b92cbfacd73007c934135fac9730731ee237e042c"
+    },
+    "download_receipt": {
+      "bytes": 199927,
+      "path": "/mnt/d/HerizonBuildVolume-20261009/manual-page-restoration-archives-003/download-receipt.json",
+      "sha256": "edfa516ab3b328263746958420583e197ba7d248cddf858cfa6af1510856828c"
+    },
+    "owner_audit": {
+      "bytes": 622820,
+      "path": "/mnt/e/JE_Horizon/docs/iron-continuity/20261009-cycle01/herizon/native-qa/iron-hz01-private-evidence-20261010-c01-001/execution/execute-current-input-c13/current-owner-audit.json",
+      "sha256": "2a9106a2faa78e60085a129240ca705b58b0488b1216bba14923bd1ace8eed4b"
+    },
+    "payload_report": {
+      "bytes": 1585957,
+      "path": "/mnt/e/JE_Horizon/docs/iron-continuity/20261009-cycle01/herizon/native-qa/iron-hz01-private-evidence-20261010-c01-001/execution/execute-current-input-c13/current-payload-inspection.json",
+      "sha256": "9a20a2ed6a9f8dc40a30dad7c6e917f501f863931c081b348701840622379b04"
+    },
+    "root_binding": {
+      "bytes": 2165,
+      "path": "/mnt/e/JE_Horizon/docs/iron-continuity/20261009-cycle01/herizon/native-qa/iron-hz01-private-evidence-20261010-c01-001/execution/execute-current-input-c13/current-root-binding.json",
+      "sha256": "05447eaa1e72fccfd5e3e4fbf69f286587d815bba72b02341a6dc1f58a3ba009"
+    }
+  },
+  "provenance": "NEW_DIRECT_CURRENT_INPUTS_NOT_HISTORICAL_EQUIVALENCE",
+  "record_source_sha256": "a94d1f430b4b467a94edbc4291f428ccd0ef911843af3133ba571d3dc50fa543",
+  "root_path": "/root/herizon-100-sprint-20261009/build-volume-90456/final-builder-root-20261009T90456Z",
+  "schema": "jeh/hz01-current-signed189-input-manifest/v1"
+}

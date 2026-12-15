@@ -1,0 +1,47 @@
+[
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/334578963354",
+      "textAsset": {
+        "text": "JE Horizon"
+      }
+    },
+    "campaignAsset": {
+      "resourceName": "customers/3166448003/campaignAssets/24227564609~334578963354~BUSINESS_NAME",
+      "fieldType": "BUSINESS_NAME",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235934624"
+    },
+    "campaignAsset": {
+      "resourceName": "customers/3166448003/campaignAssets/24227564609~421235934624~CALL",
+      "fieldType": "CALL",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418694909702"
+    },
+    "campaignAsset": {
+      "resourceName": "customers/3166448003/campaignAssets/24227564609~418694909702~BUSINESS_LOGO",
+      "fieldType": "BUSINESS_LOGO",
+      "status": "ENABLED"
+    }
+  }
+]

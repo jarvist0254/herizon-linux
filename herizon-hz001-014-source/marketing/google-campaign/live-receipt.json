@@ -1,0 +1,19 @@
+{
+  "result": "VERIFIED_PAUSED",
+  "verified_at": "2026-09-08T08:10:07.960774+00:00",
+  "campaign_id": "24227564609",
+  "customer_id": "3166448003",
+  "budget_micros": 10000000,
+  "budget_reference_count": 1,
+  "ad_groups": [
+    "FilePerch | Windows File Search",
+    "PyRe | Local Python Execution",
+    "Lead Rescue | Contractor Follow-up"
+  ],
+  "ads": 3,
+  "positive_keywords": 24,
+  "country": "United States",
+  "language": "English",
+  "network": "Google Search only",
+  "location_option": "PRESENCE"
+}

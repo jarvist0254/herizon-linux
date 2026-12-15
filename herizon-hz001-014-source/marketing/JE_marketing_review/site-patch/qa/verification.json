@@ -1,0 +1,80 @@
+{
+  "checked_at": "2026-09-06T10:50:50.114Z",
+  "scope": "Isolated copies only. No deployment, checkout or form submission.",
+  "sources": [
+    {
+      "source": "E:\\Lead_rescue\\landing-deploy\\index.html",
+      "original_unchanged": true,
+      "staged_hash_matches": true
+    },
+    {
+      "source": "E:\\Lead_rescue\\landing-deploy\\legal\\privacy.html",
+      "original_unchanged": true,
+      "staged_hash_matches": true
+    },
+    {
+      "source": "E:\\Lead_rescue\\contractor-command-center\\src\\components\\marketing\\nav.tsx",
+      "original_unchanged": true,
+      "staged_hash_matches": true
+    },
+    {
+      "source": "E:\\Lead_rescue\\contractor-command-center\\src\\components\\marketing\\footer.tsx",
+      "original_unchanged": true,
+      "staged_hash_matches": true
+    },
+    {
+      "source": "E:\\Lead_rescue\\contractor-command-center\\src\\app\\(marketing)\\page.tsx",
+      "original_unchanged": true,
+      "staged_hash_matches": true
+    },
+    {
+      "source": "E:\\Lead_rescue\\contractor-command-center\\src\\components\\app-shell.tsx",
+      "original_unchanged": true,
+      "staged_hash_matches": true
+    }
+  ],
+  "syntax": [
+    {
+      "file": "landing-deploy/index.html",
+      "json_ld_blocks": 6,
+      "inline_js_blocks": 2,
+      "pass": true
+    },
+    {
+      "file": "contractor-command-center/src/components/marketing/nav.tsx",
+      "tsx_parse": true,
+      "full_app_build": "NOT_RUN"
+    },
+    {
+      "file": "contractor-command-center/src/components/marketing/footer.tsx",
+      "tsx_parse": true,
+      "full_app_build": "NOT_RUN"
+    },
+    {
+      "file": "contractor-command-center/src/app/(marketing)/page.tsx",
+      "tsx_parse": true,
+      "full_app_build": "NOT_RUN"
+    },
+    {
+      "file": "contractor-command-center/src/components/app-shell.tsx",
+      "tsx_parse": true,
+      "full_app_build": "NOT_RUN"
+    }
+  ],
+  "previews": [
+    {
+      "viewport": 390,
+      "document": 390,
+      "brand": "JE Horizon Line",
+      "screenshot": "E:\\JE_marketing_review\\site-patch\\qa\\line-390.png",
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 1440,
+      "document": 1440,
+      "brand": "JE Horizon Line",
+      "screenshot": "E:\\JE_marketing_review\\site-patch\\qa\\line-1440.png",
+      "horizontal_overflow": false
+    }
+  ]
+}

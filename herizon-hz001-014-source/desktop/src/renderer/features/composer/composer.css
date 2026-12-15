@@ -1,0 +1,14 @@
+.composer { border: 1px solid var(--rule); border-radius: 12px; background: var(--graphite); }
+.composer:focus-within { border-color: color-mix(in srgb, var(--mineral) 64%, var(--rule)); }
+.composer-row { display: grid; grid-template-columns: 38px minmax(0, 1fr) 38px; align-items: end; gap: 6px; padding: 8px; }
+.composer textarea { min-height: 38px; max-height: 160px; resize: vertical; padding: 9px 4px; border: 0; outline: 0; background: transparent; color: var(--frost); font: 14px/1.45 var(--font-ui); }
+.composer textarea::placeholder { color: #728093; }
+.attach-button, .send-button { width: 36px; height: 36px; border: 1px solid var(--rule); border-radius: 7px; background: transparent; cursor: pointer; }
+.send-button { border-color: color-mix(in srgb, var(--mineral) 60%, var(--rule)); color: var(--mineral); }
+.attach-button:disabled, .send-button:disabled { opacity: .42; cursor: default; }
+.attachment-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 9px 10px 0; }
+.attachment-chip { display: inline-flex; align-items: center; gap: 7px; max-width: 240px; padding: 5px 7px 5px 9px; border: 1px solid var(--rule); border-radius: 6px; color: var(--muted); font-size: 11px; }
+.attachment-chip > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.attachment-chip button { border: 0; background: transparent; color: var(--muted); cursor: pointer; }
+.composer-message { margin: 0; padding: 0 12px 9px; color: var(--warning); font-size: 11px; }
+.uploading-files { padding: 7px 10px 0; color: var(--mineral); font-size: 11px; }

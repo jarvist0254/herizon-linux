@@ -1,0 +1,620 @@
+[
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "status": "PAUSED",
+      "targetingSetting": {
+        "targetRestrictions": [
+          {
+            "targetingDimension": "AGE_RANGE",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "GENDER",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "PARENTAL_STATUS",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "INCOME_RANGE",
+            "bidOnly": true
+          }
+        ]
+      },
+      "id": "199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupAd": {
+      "resourceName": "customers/3166448003/adGroupAds/199667767589~823961354777",
+      "status": "PAUSED",
+      "ad": {
+        "responsiveSearchAd": {
+          "headlines": [
+            {
+              "pinnedField": "HEADLINE_1",
+              "text": "FilePerch Private Alpha",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Local AI File Finder",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Semantic File Search Windows",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Find Files by Description",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Describe the File You Recall",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Check That a File Exists",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Your Local Index, Searchable",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Built for Windows Files",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Search Beyond the Filename",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "See Paths You Can Inspect",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Find the File You Remember",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Explore Local Search Tools",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Read the Lifetime Plan",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Preview FilePerch Features",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Meet FilePerch by JE Horizon",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Explore local AI file search for Windows. Describe what you recall. Private alpha preview.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Find files by description and check paths on disk. Explore FilePerch's private alpha.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Semantic file search for Windows, with local indexing. Public release review is pending.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Read the lifetime purchase plan, requirements and privacy details. No public checkout yet.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            }
+          ],
+          "path1": "fileperch",
+          "path2": "file-search"
+        },
+        "resourceName": "customers/3166448003/ads/823961354777",
+        "finalUrls": [
+          "https://jehorizon.com/files/"
+        ],
+        "finalMobileUrls": [
+          "https://jehorizon.com/files/"
+        ]
+      },
+      "policySummary": {
+        "approvalStatus": "APPROVED"
+      },
+      "adStrength": "PENDING"
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "status": "PAUSED",
+      "targetingSetting": {
+        "targetRestrictions": [
+          {
+            "targetingDimension": "AGE_RANGE",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "GENDER",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "PARENTAL_STATUS",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "INCOME_RANGE",
+            "bidOnly": true
+          }
+        ]
+      },
+      "id": "201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupAd": {
+      "resourceName": "customers/3166448003/adGroupAds/201618683964~823961354774",
+      "status": "PAUSED",
+      "ad": {
+        "responsiveSearchAd": {
+          "headlines": [
+            {
+              "pinnedField": "HEADLINE_1",
+              "text": "PyRe Release Preview",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Local Python Execution",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Local Python Job Runner",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Plan Your Python Workloads",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Keep Durable Run Records",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Explore the PyRe Harness",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Python Resource Planning",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Your Workload, Your Machine",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Review Your Run History",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Conservative CPU/GPU Routing",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Start With CPU Execution",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Bring Your Python Workload",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Inspect the Execution Plan",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "A Harness for Local Runs",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "See What PyRe Is Building",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "A local Python execution harness with resource planning. Release review is pending.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Plan local workloads and keep durable run records. Explore PyRe's release preview.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Local Python job runner with conservative CPU/GPU routing. Public package not posted yet.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Bring your own trusted Python workload. Read the harness details and release status.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            }
+          ],
+          "path1": "pyre",
+          "path2": "python"
+        },
+        "resourceName": "customers/3166448003/ads/823961354774",
+        "finalUrls": [
+          "https://jehorizon.com/pyre/"
+        ],
+        "finalMobileUrls": [
+          "https://jehorizon.com/pyre/"
+        ]
+      },
+      "policySummary": {
+        "approvalStatus": "APPROVED"
+      },
+      "adStrength": "PENDING"
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "status": "PAUSED",
+      "targetingSetting": {
+        "targetRestrictions": [
+          {
+            "targetingDimension": "AGE_RANGE",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "GENDER",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "PARENTAL_STATUS",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "INCOME_RANGE",
+            "bidOnly": true
+          }
+        ]
+      },
+      "id": "203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupAd": {
+      "resourceName": "customers/3166448003/adGroupAds/203043669587~823961354636",
+      "status": "PAUSED",
+      "ad": {
+        "responsiveSearchAd": {
+          "headlines": [
+            {
+              "pinnedField": "HEADLINE_1",
+              "text": "Lead Rescue Waitlist",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Missed-Call Text-Back",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Contractor Lead Follow-Up",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "One Inbox for New Leads",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Built for Busy Contractors",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Keep Missed Calls in View",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "AI Drafts. You Approve.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Follow Up From One Inbox",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Explore Starter and Pro",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Usage Caps You Can See",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "See the Text-Back Workflow",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "For Plumbing and HVAC Teams",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Get Ready for Your Next Lead",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Join the Contractor Waitlist",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "US Carrier Review Pending",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Join the waitlist for missed-call text-back for contractors. US carrier review is pending.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Lead follow-up software: a job inbox and AI drafts you approve. Join the waitlist.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "On a job when the phone rings? See the planned text-back workflow. Join the waitlist.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Compare Starter and Pro, usage caps and the job inbox. No card to join the waitlist.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            }
+          ],
+          "path1": "lead-rescue",
+          "path2": "contractors"
+        },
+        "resourceName": "customers/3166448003/ads/823961354636",
+        "finalUrls": [
+          "https://leadrescue.jehorizon.com/"
+        ],
+        "finalMobileUrls": [
+          "https://leadrescue.jehorizon.com/"
+        ]
+      },
+      "policySummary": {
+        "approvalStatus": "APPROVED"
+      },
+      "adStrength": "PENDING"
+    }
+  }
+]

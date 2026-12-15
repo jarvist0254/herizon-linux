@@ -1,0 +1,1002 @@
+{
+  "checked_at": "2026-09-06T10:56:35.1303044Z",
+  "file_count": 142,
+  "mismatches": 0,
+  "scope": "Root plan plus README_CURRENT, FB_PAGE_AMEND and complete v2 package only",
+  "files": [
+    {
+      "source": "E:\\JE_marketing.md",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing.md",
+      "sha256": "AC7D57B7C799DE6A8E286DD18CF570DBADAE6185E239EFCDB67B289E8821E2BE",
+      "matched": true,
+      "previous_sha256": "C97D2C79F42C339237944985ADD719B5645D9F86D1B984A14C0F6CCDFA8F9AA4"
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\README_CURRENT.md",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\README_CURRENT.md",
+      "sha256": "A3FA0AE422F504592FAD1FD0AC641CA2CE93691903A796AA2BA1F443609722D9",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\FB_PAGE_AMEND.md",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\FB_PAGE_AMEND.md",
+      "sha256": "3B0814CDF35ADE69D69D5F84CF5FFA7C5841C53B5A7D6330EAE83F816306F8FE",
+      "matched": true,
+      "previous_sha256": "440CB2A12144EA799A7E44072C96A18861701E5E2DE8061987948B7C65C3867A"
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\ad-copy.json",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\ad-copy.json",
+      "sha256": "408CA51C68B65C5633D81B91FFDFA97067E5B34FD207C9DE2A0CA5A1DDED452E",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\asset-manifest.json",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\asset-manifest.json",
+      "sha256": "71F0016054A6097F2D2B6EB5E4B564FE302EEDD2D835EA1B94F422AAD239D598",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\cohort-input.csv",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\cohort-input.csv",
+      "sha256": "ABA8775A227D5C824B69517C75C718D87659DA84ACC47D06C974F3252EF85FDD",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\LAUNCH_READINESS.json",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\LAUNCH_READINESS.json",
+      "sha256": "BB1AA2CFDB5C0DD37FA2126BD4A35925C80A2B0F3095C0DE1ABE5294E366A200",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\MEASUREMENT.md",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\MEASUREMENT.md",
+      "sha256": "86B8E6AD12BF6C103C6A22AB21E1F8EFA20BC14EAB867C2C971C53037930B5B2",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\README.md",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\README.md",
+      "sha256": "CDB6C02FF9BEE41D0B43F2035D77DBEE44EF3561883DBE709AA64FC106891E55",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\VIDEO_PRODUCTION_BRIEFS.md",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\VIDEO_PRODUCTION_BRIEFS.md",
+      "sha256": "50E5BBDCCBAB2D21267444BE404886C91C2C079ABCF25ADA7DADDB656B77065F",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\qa\\browser-observations.json",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\qa\\browser-observations.json",
+      "sha256": "E0FB8767EA1E5DE4BC7CD68906257045EB626D8B630251BA5029703424129902",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\qa\\layout-checks.json",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\qa\\layout-checks.json",
+      "sha256": "FCB6E7D2A96A80AF539BCBFBF80D9CB3C13436082594DA1716653BB36905D271",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\qa\\public-url-checks.json",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\qa\\public-url-checks.json",
+      "sha256": "92CD510CE1A9255B68504C81B34D92A165B26A0F183AB17C7E6C4FD62F9F812C",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\qa\\trial-HOLD-square-scenes.jpg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\qa\\trial-HOLD-square-scenes.jpg",
+      "sha256": "C56433F5F5D01549A7F7EB363ACC51C419087E9BE7E55866B2101C9050AC2954",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\qa\\trial-HOLD-story-scenes.jpg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\qa\\trial-HOLD-story-scenes.jpg",
+      "sha256": "E3376847721704D099A3AF16E7885516B1EEC840CF9764ED38EB6F0B890CB6B1",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\qa\\trial-HOLD-wide-scenes.jpg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\qa\\trial-HOLD-wide-scenes.jpg",
+      "sha256": "E090226E6EEC7E762851EC4622941312C59229CDB7D6BB4C71695CF28048E9FA",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\qa\\verification.json",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\qa\\verification.json",
+      "sha256": "587DA6F61E7F27B832AC95B86E71664030E79E9C1E241FCE6C8AB113CEA36D4A",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\qa\\waitlist-square-scenes.jpg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\qa\\waitlist-square-scenes.jpg",
+      "sha256": "7CC7C92A78B23826D2D1D1219F4DCC3141B2690A9EC259B913776A5F9074CA26",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\qa\\waitlist-story-scenes.jpg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\qa\\waitlist-story-scenes.jpg",
+      "sha256": "4F2EC43787E2CABC64030A9834087770CA62EFCDC3E802D1AF5CB74201948F20",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\qa\\waitlist-wide-scenes.jpg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\qa\\waitlist-wide-scenes.jpg",
+      "sha256": "36EF30DA48E2A2C2F739DE9AAD206B535009540E55746A7AFBF345CFAD1CEF47",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\build-creatives.cjs",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\build-creatives.cjs",
+      "sha256": "DADF0B0FE30813419C593E80F8D82FAB526E773D893E2EBFA1776D5D5F467547",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\build-videos.cjs",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\build-videos.cjs",
+      "sha256": "A4558D95CD105D1238BEC08879075C95AA2180F783C0DB9D80DF9988280B9F98",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\make-review-sheets.cjs",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\make-review-sheets.cjs",
+      "sha256": "76AD993CBE0556C1FDA17599081A821FF1E5A5066A1CC72B3E56B442F96A9BDD",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\measure.cjs",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\measure.cjs",
+      "sha256": "0AE1F04BD3E5EB672654E252864CF3A158864CE1441130C97676C62C51DB7216",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\prepare-site-patch.py",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\prepare-site-patch.py",
+      "sha256": "6FDD4CAB35EE8BC8E48D38DFDFCF015C41841239BB3C6306B24334986CF48FD5",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\trial-HOLD-square-15s.ffconcat",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\trial-HOLD-square-15s.ffconcat",
+      "sha256": "B5DABD1FF6E72DE6056BE26A48FF360AB841E6CC7BB3A5B54B79B2DFCD2FA6A6",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\trial-HOLD-square-6s.ffconcat",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\trial-HOLD-square-6s.ffconcat",
+      "sha256": "2FD366CBA8DE8B12B69B30C5B6008D10E14972E3B20AB7932D115596429E635D",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\trial-HOLD-story-15s.ffconcat",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\trial-HOLD-story-15s.ffconcat",
+      "sha256": "8F1BE05E0C10ABEF45AE32985D7107285BBD3D3F5A94B67E98BDC9A72EF7194A",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\trial-HOLD-story-6s.ffconcat",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\trial-HOLD-story-6s.ffconcat",
+      "sha256": "50FCE8D7552196B1EB595A16E08759F6D777ACD9C7151A87339CF70FCE7507A6",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\trial-HOLD-wide-15s.ffconcat",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\trial-HOLD-wide-15s.ffconcat",
+      "sha256": "A9A74CFDA41FAEA882F5DC8412B838F2A5C1E509A9D85F4D1C7CA591C8D29EFD",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\trial-HOLD-wide-6s.ffconcat",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\trial-HOLD-wide-6s.ffconcat",
+      "sha256": "DE6B6C147EE93C94B05EE110449D2BCDC1D18726C5F01BD809F7B1672D4A7E53",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\verify-layout.cjs",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\verify-layout.cjs",
+      "sha256": "1BBA88122A8BEA0F7EE0ABEA099C2DF056F07823287D099335F12CA1D4210663",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\verify-site-patch.cjs",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\verify-site-patch.cjs",
+      "sha256": "A8C251434A7EB9A9B4C39FDAAC4E072880209A02212D768B50815715609B6792",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\verify.cjs",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\verify.cjs",
+      "sha256": "465E4C478C244A2C854B88C1B5684E7EEC9F69EAF9634E51E620FDF83141AF3C",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\waitlist-square-15s.ffconcat",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\waitlist-square-15s.ffconcat",
+      "sha256": "FAB46569515F342E3686B31C647412C493B3BC8FE092E0663AF879751B8AB1B9",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\waitlist-square-6s.ffconcat",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\waitlist-square-6s.ffconcat",
+      "sha256": "F436DAEACFBD93FC8F5CDF61B88AB500698EC6C196AA62F35C77CC36B8E404D4",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\waitlist-story-15s.ffconcat",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\waitlist-story-15s.ffconcat",
+      "sha256": "EF5D73AC23C4AEEA7646D1196E26F210829688712600297BBDAE0B21D59C1690",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\waitlist-story-6s.ffconcat",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\waitlist-story-6s.ffconcat",
+      "sha256": "17D7BDC7817847A067469224FFB6292E8BDA9452196EFA46C86DD8BF59126C2C",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\waitlist-wide-15s.ffconcat",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\waitlist-wide-15s.ffconcat",
+      "sha256": "273E85C5224E235130DBC22FAB36E831DFF20EB41AAFFFDFA8BD3738B37AE53D",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\waitlist-wide-6s.ffconcat",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\waitlist-wide-6s.ffconcat",
+      "sha256": "B4DADCD7BB0BB3AC458EE11C3473342E150AFF52243C17AC4633A0CF89BCE7B8",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-square-scene-1.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-square-scene-1.png",
+      "sha256": "040BC4BC79B9B906DA25C7E22F8A409053D7056A4969D579F6878272F4F2C298",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-square-scene-1.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-square-scene-1.svg",
+      "sha256": "B0485E7FC794AC3B37C12893F3F23DEBBDADFF7597FBDD19DF1342CDCFCF8AC1",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-square-scene-2.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-square-scene-2.png",
+      "sha256": "437973D8171661FEE82032D29B0E89E59B3363C35A1244203D72D2A6645DE751",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-square-scene-2.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-square-scene-2.svg",
+      "sha256": "F880D7FD2A8591A47BEBF6228B53F486B8ED0F338BC7BF8E37222EBFB08D0600",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-square-scene-3.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-square-scene-3.png",
+      "sha256": "003719B5D85F05FCDFFC5EF173B42D3BAA3E0A0AC9127FB815BAA41C761CABFF",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-square-scene-3.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-square-scene-3.svg",
+      "sha256": "357DCC41E8DE2965C3E74F6D094838BAABEE8A2D4C28BAC1C3B46BF6CBC14612",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-square-scene-4.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-square-scene-4.png",
+      "sha256": "B2827A45F450FEDAD84E4488D2A289068B878131AD163572D3909DD523D7C2BF",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-square-scene-4.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-square-scene-4.svg",
+      "sha256": "255CBD379BD048865B5DD5413B5EC206718B57694D838C9E2EFF06A9FAF9058F",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-story-scene-1.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-story-scene-1.png",
+      "sha256": "CFD78B4EFB8E954CA131F6A643CDE79635926D628675C5E6F25D71F217609B36",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-story-scene-1.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-story-scene-1.svg",
+      "sha256": "FF38284F5F1FBAF7288D311F2F4C7E205C0E4D110207B8B9B3D37D21C50431AA",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-story-scene-2.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-story-scene-2.png",
+      "sha256": "2C4B1DD85A32BF4FEA93C393A85982FCCC4A09FBD989BF9DDE5F7C54D4BA8DA5",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-story-scene-2.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-story-scene-2.svg",
+      "sha256": "9A2D9E8DD71E6D3EE40F4A945E2118DEBD9210A9903AE183ACECC61C74590AA8",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-story-scene-3.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-story-scene-3.png",
+      "sha256": "338D34E796209819CC8DB378B8DAFA5B23910A3D8B84118CF88E880394B0C417",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-story-scene-3.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-story-scene-3.svg",
+      "sha256": "025D506DF639D8D58854772684DD4CB9F8BAA5393110AC4ADD19AB91276BC0FE",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-story-scene-4.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-story-scene-4.png",
+      "sha256": "F909D532716B2AD739FAD55092DC79F4297BFFFACE6185576ADC8CEE4F788CE6",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-story-scene-4.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-story-scene-4.svg",
+      "sha256": "9907DD1A9569076D92C8D90858219E7300F716E728DD6DB8B75CD62F6A81FFB8",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-wide-scene-1.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-wide-scene-1.png",
+      "sha256": "DDB9B576AC46A3336B55E3329D76A54E6D061592F839B97D02E5436EFCAB3A77",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-wide-scene-1.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-wide-scene-1.svg",
+      "sha256": "CC26A05051F33DE8CBB4E094C583076A23D6EF4ECB3D1DF44B7F3D06EF69EB1D",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-wide-scene-2.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-wide-scene-2.png",
+      "sha256": "FC2483D21CEAF9176296123C06DEEC93D46895D4EF2C809F4C4EBDDB3E14BCF2",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-wide-scene-2.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-wide-scene-2.svg",
+      "sha256": "46D99284DEE7A3471E87DAC6E8A9E306E7D5623CA0F58F358175EA0B1B17A036",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-wide-scene-3.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-wide-scene-3.png",
+      "sha256": "0C9B05BFBE607E655070E235567D6E0243D13FC2F4AECFD2F0D73F41034B2C8F",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-wide-scene-3.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-wide-scene-3.svg",
+      "sha256": "1FE85EF4127D0351E42340EEDBF840AD9E3C6D92900FE1790BFC5C35B668225B",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-wide-scene-4.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-wide-scene-4.png",
+      "sha256": "637B28B114B19058938A26F368DE927F2F1A6D65228BDAE714421D404FB6E2B4",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-wide-scene-4.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\trial-HOLD\\line-wide-scene-4.svg",
+      "sha256": "37AA7B29933AB2AB1E9F1A2492DEE47005F49FD9CA3F983D33CA10CB0917A488",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-square-scene-1.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-square-scene-1.png",
+      "sha256": "D26902AD4261DC5A16D0F59E636E8A4B56218A625777E4807FBB1B9C0BC3D2AA",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-square-scene-1.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-square-scene-1.svg",
+      "sha256": "4A9B5EA7859D9CDD3A4A58ADF9B2B9F694FA21ED548F019426E4D4F1A08D3287",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-square-scene-2.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-square-scene-2.png",
+      "sha256": "2A758BC2D7A04761429AC11376A934ABD6A1FE390837F268FF4E7E6A170B7C91",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-square-scene-2.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-square-scene-2.svg",
+      "sha256": "A417C51859095F5086CF282979DC7C14F3399F23AE824DCF4224E9F20F00570F",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-square-scene-3.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-square-scene-3.png",
+      "sha256": "2F6B211956E3687D92A50F3D76ABE018CD7853CC47F41BAFBEAA9D1E95FF0C18",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-square-scene-3.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-square-scene-3.svg",
+      "sha256": "BCBEEED75610CA0725401CCFA1A52334C743E1C6785119CEBF7D6559014A00A7",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-square-scene-4.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-square-scene-4.png",
+      "sha256": "F61D873A7567D3C9B56EE1E1BC5F324E28258207D565657E786869817FE83561",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-square-scene-4.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-square-scene-4.svg",
+      "sha256": "A8A9C3539039759AF367295405DE0C7D2B557041DADE6A7E4098FA8E7998D991",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-story-scene-1.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-story-scene-1.png",
+      "sha256": "B664D2B7B1CB856D2EC8042F9AF5BC90D0ECD68DBC02CC42251C1FB7C6AA16C1",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-story-scene-1.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-story-scene-1.svg",
+      "sha256": "D171E6AA8F279B22C982C4D2E39C05AD6004B8CF029E9DCEDD65AE1AE259723B",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-story-scene-2.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-story-scene-2.png",
+      "sha256": "39B80B52B74A3613062AB90DE359494326DE3B8335AF02C5D924AE65A0AC8A00",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-story-scene-2.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-story-scene-2.svg",
+      "sha256": "002ED9EAFB78744989A934326912D30B8F66E7FC126A0F75C9F2E90C3E6FC8CC",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-story-scene-3.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-story-scene-3.png",
+      "sha256": "6A9FB040C58B4A68C4D6C6F022DA94E30B99E8096435147DCF1E53BBF557EFA7",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-story-scene-3.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-story-scene-3.svg",
+      "sha256": "12A8F9C606D517FFCB310C5DFC0F0C18EA5C21BFB648ACADA791C7F7D15727C5",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-story-scene-4.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-story-scene-4.png",
+      "sha256": "10394B8B76D42C5FB65CD603C20A8B1B5BF32C539644001E9171B90E53AB0E3B",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-story-scene-4.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-story-scene-4.svg",
+      "sha256": "59268DE6AEF0731742EBE36133AF6792FD5AA8E555DED17D1AD75C5B15666312",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-wide-scene-1.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-wide-scene-1.png",
+      "sha256": "93D827922B16C1F7711AD29AE22EE3C299FBF8478EEE16D251CF31C80246D54C",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-wide-scene-1.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-wide-scene-1.svg",
+      "sha256": "E1DA606837B624A9527299FBE8235518EBDCC4A91CF0242EDD7C1E0B03B48794",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-wide-scene-2.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-wide-scene-2.png",
+      "sha256": "7A60DBE6595DE170B0E23ED3097E2425EDFFCFB092EC78B5AE76A2E25EC366F8",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-wide-scene-2.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-wide-scene-2.svg",
+      "sha256": "DFEF8BD40901091370BD0981E0D8307BE978BEB72C116693747DB6F121281E9B",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-wide-scene-3.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-wide-scene-3.png",
+      "sha256": "6A7A4F060ADCE04E05118E144A208B55DDDF34AF84B4867CE85BFE80CDC27E60",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-wide-scene-3.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-wide-scene-3.svg",
+      "sha256": "CFE9F2A682748421790EA71DB725F27EDC534F3FFBAAEA6C7A82135A4D08103D",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-wide-scene-4.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-wide-scene-4.png",
+      "sha256": "BA37A3386C9396B56ED2E8DA79706FE1DA30C202AE4C7AC4E2E99884DEAD808D",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-wide-scene-4.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\source\\frames\\waitlist\\line-wide-scene-4.svg",
+      "sha256": "03C57F74B66963B6C21AC87BF003036926612B16EB3B59A745D8702ACE152A50",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-feed.jpg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-feed.jpg",
+      "sha256": "D94CD30A6D84A11537164B87F38604AA09DB85956E8FBE0CD220F5CC5BA80533",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-feed.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-feed.png",
+      "sha256": "2B458C3E2AE86F467926775968E47F40E5D0400B4E38E254211B914A3ABB57CC",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-feed.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-feed.svg",
+      "sha256": "52D4989492A823CFCB05F6B1D85B11783F85A9589CB5D90D7F59C845593F9FE5",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-square-15s.mp4",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-square-15s.mp4",
+      "sha256": "E2388CDB54547ADC5D828F2EF9C4BE9E539FED020767B89C1EB388C7F9A0C18E",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-square-15s.srt",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-square-15s.srt",
+      "sha256": "0464ADBCB152F4EBBC6D5872C32B899F74AD69AC3BED1FAE6D3E50A6FDA8F82E",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-square-6s.mp4",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-square-6s.mp4",
+      "sha256": "CDB81EA45168007386C1812FB366D9FC488F78FCA8B3A267249747D881DD7FEC",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-square-6s.srt",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-square-6s.srt",
+      "sha256": "AF31E57DB96C09F849E0FAD115EEBA460CE5CE7A1EC1020F0C12291F302A5028",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-square.jpg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-square.jpg",
+      "sha256": "5CFFD9152A5C940696155B9209093301EFF4C2D97A7451419CF3C0A584A3539A",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-square.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-square.png",
+      "sha256": "F4B28579657EAE258BB731B622E8874AEE93BC0266122639C77B998665DF4F2A",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-square.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-square.svg",
+      "sha256": "CC6516AD227826598301AABBFCC92631B8AE31C6E56F38D3A47085E155FBE7F6",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-story-15s.mp4",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-story-15s.mp4",
+      "sha256": "A9A5C2ABE71C2501A0288058A33BFE4CA8AE950C1827DA8E50054F4974A2C7F4",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-story-15s.srt",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-story-15s.srt",
+      "sha256": "0464ADBCB152F4EBBC6D5872C32B899F74AD69AC3BED1FAE6D3E50A6FDA8F82E",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-story-6s.mp4",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-story-6s.mp4",
+      "sha256": "9FB56CBB1EC54233911BE666EAF560F109452AD7F2A706DCE628DA4161223CF2",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-story-6s.srt",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-story-6s.srt",
+      "sha256": "AF31E57DB96C09F849E0FAD115EEBA460CE5CE7A1EC1020F0C12291F302A5028",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-story.jpg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-story.jpg",
+      "sha256": "1DC78093A9AEE74A1997EA531DBF5161206D377969EEDD911A74E93A3C97D2A8",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-story.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-story.png",
+      "sha256": "7E1CD36C0EF424B878462C31267334061E266FDE999FD734A53948510DA3BD62",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-story.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-story.svg",
+      "sha256": "BDDB7C0F5B4CDAFDBD8E6CCC05FD32A82002A3F2BBDD536C415AF4DA7F83EEB9",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-wide-15s.mp4",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-wide-15s.mp4",
+      "sha256": "2605B348F26FB97CF985FBC054419196FF37826A263A40FDADDF1237FEB45474",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-wide-15s.srt",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-wide-15s.srt",
+      "sha256": "0464ADBCB152F4EBBC6D5872C32B899F74AD69AC3BED1FAE6D3E50A6FDA8F82E",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-wide-6s.mp4",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-wide-6s.mp4",
+      "sha256": "F5E572D397E0A9A764BA32A2C01E7A1A1774F29D7DE79542A9C926E379328D75",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-wide-6s.srt",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-wide-6s.srt",
+      "sha256": "AF31E57DB96C09F849E0FAD115EEBA460CE5CE7A1EC1020F0C12291F302A5028",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-wide.jpg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-wide.jpg",
+      "sha256": "0C97E698193AD1A3DC9D33B278D3DB22F3C07C1CF95C32E4AF6F7A30208398D8",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-wide.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-wide.png",
+      "sha256": "BEFC8FBFF50D8C0BFA674F0D5C2B60FB8194AE1668CE8B928FDDAC1E4D749349",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\trial-HOLD\\line-wide.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\trial-HOLD\\line-wide.svg",
+      "sha256": "D3B7A8C8F688BCEB2218BC074B111BBDC6C0574FE76CCF194049430750DE0A76",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\desk-pro-feed.jpg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\desk-pro-feed.jpg",
+      "sha256": "7E17F2909B7AE3095F022210E255A377BF82D732C204191540FDDAADD272A451",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\desk-pro-feed.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\desk-pro-feed.png",
+      "sha256": "732477A3686AB8085B253C4ED15A8527F36A4A0123B19F19ECE666EF9F372D42",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\desk-pro-feed.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\desk-pro-feed.svg",
+      "sha256": "62CE92940F3136AEFFC3245397E0F676154B34182A22623EF2346E7B21707478",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\desk-starter-feed.jpg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\desk-starter-feed.jpg",
+      "sha256": "1D91065CD001055A5FDA585C2D34FF5E75790004C61D802F7732C6F36B6C47D4",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\desk-starter-feed.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\desk-starter-feed.png",
+      "sha256": "4DBB4728CF9EB854FBED1AEC0544CDA51C0E44EDB901787EBA225CB8A2911CD0",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\desk-starter-feed.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\desk-starter-feed.svg",
+      "sha256": "2016F8610B82305E72AFCC8F2DF59B39D21872D3BD1670F3B4DDE981187EDB5F",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-feed.jpg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-feed.jpg",
+      "sha256": "37F424965D88EEE839CDA2664D35F45B7759B7EBA8A250AE4DC22EE304065CD2",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-feed.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-feed.png",
+      "sha256": "64B519C3E7FC1AA5C217CABEE7FC5E072735CBF03C33973F9DC14F33F281D9D3",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-feed.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-feed.svg",
+      "sha256": "A8265962791149A5B7AFD6EA333609A77E7384D352AB60EBDF13FDBB648757EF",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-square-15s.mp4",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-square-15s.mp4",
+      "sha256": "DE8467524FBDE270429CA7EC3873AA88DD143D95C6E11B4A3F88AEDAEA6BCF4A",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-square-15s.srt",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-square-15s.srt",
+      "sha256": "1F1FD4170A57EAC8C3EE1D416A67E1604022C1A46FE55F02FD1D80C18B2CE592",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-square-6s.mp4",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-square-6s.mp4",
+      "sha256": "289F41D3B874E56CCB1F4BD6F0FE6EB539DC25A1A90ABD7369118F001B45EDCD",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-square-6s.srt",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-square-6s.srt",
+      "sha256": "7C317E5C63742E888833D8C50BD96D9CD2D97CAA39D351288063E024EAF1FD8B",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-square.jpg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-square.jpg",
+      "sha256": "E91A361FB46D83C0294F6A47241358D078C04B817795A5B3746A904B31729DF0",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-square.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-square.png",
+      "sha256": "1595F3D9402BF9F5D01F7820461423FF45661CBBF6C9D27F6C116AC9683AE4D6",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-square.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-square.svg",
+      "sha256": "494953D38A77FC201440DDB3A813F5CF7E1A366F13658C92FFC65D93C24FB14D",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-story-15s.mp4",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-story-15s.mp4",
+      "sha256": "B199CE5C4FE68AE45B3D2A6407AB52E19712486F1DBD97D15A0207C5B935C98F",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-story-15s.srt",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-story-15s.srt",
+      "sha256": "1F1FD4170A57EAC8C3EE1D416A67E1604022C1A46FE55F02FD1D80C18B2CE592",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-story-6s.mp4",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-story-6s.mp4",
+      "sha256": "5DD0C19DD2376D87C3EF2F0E2715DD05689BFF0B38AB832B16A3E8782F6E7E00",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-story-6s.srt",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-story-6s.srt",
+      "sha256": "7C317E5C63742E888833D8C50BD96D9CD2D97CAA39D351288063E024EAF1FD8B",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-story.jpg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-story.jpg",
+      "sha256": "1034187B9AE059C9DFE5E448CBFF4596F6C5CE3A44C867E61356828937AC8EB1",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-story.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-story.png",
+      "sha256": "94A69A09BC7B6668CCD3386F0D0616D4FD8E528BBFB02B5F62130B18FBD6A5C8",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-story.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-story.svg",
+      "sha256": "621990EF0F1FFA3854AD8235E73BF542F583259A0B2A95DCEAE1C9BC320D051D",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-wide-15s.mp4",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-wide-15s.mp4",
+      "sha256": "A404D03C325D15CBEE6703CF290664726284CCA03238603ED6FC7255645F5EB5",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-wide-15s.srt",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-wide-15s.srt",
+      "sha256": "1F1FD4170A57EAC8C3EE1D416A67E1604022C1A46FE55F02FD1D80C18B2CE592",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-wide-6s.mp4",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-wide-6s.mp4",
+      "sha256": "62D59C6DFADAAB969CE0FDB843011D5E7167EFEF9C845D48476009EB2F0A692E",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-wide-6s.srt",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-wide-6s.srt",
+      "sha256": "7C317E5C63742E888833D8C50BD96D9CD2D97CAA39D351288063E024EAF1FD8B",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-wide.jpg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-wide.jpg",
+      "sha256": "686B732895A243B78E78F70047E9294AF1A4D101083260AB046237621FDEEE34",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-wide.png",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-wide.png",
+      "sha256": "002005F9DD0663961F25CB05A85CCF92FB98AA2180C7EFB6FA09618737B7617F",
+      "matched": true,
+      "previous_sha256": null
+    },
+    {
+      "source": "E:\\JE_marketing_ads\\v2\\waitlist\\line-wide.svg",
+      "target": "C:\\Users\\user\\Desktop\\JE_marketing_ads\\v2\\waitlist\\line-wide.svg",
+      "sha256": "2CA0F6B1A3EEF594CD3B73FC6DE066D920340724CF6E996D12A06313BFC6FF23",
+      "matched": true,
+      "previous_sha256": null
+    }
+  ]
+}

@@ -1,0 +1,654 @@
+{
+  "mutateOperationResponses": [
+    {
+      "adGroupResult": {
+        "resourceName": "customers/3166448003/adGroups/200877184235"
+      }
+    },
+    {
+      "adGroupResult": {
+        "resourceName": "customers/3166448003/adGroups/203043669587"
+      }
+    },
+    {
+      "adResult": {
+        "resourceName": "customers/3166448003/ads/823961354636"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/203043669587~52353842826"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/203043669587~103997905950"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2498254280302"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2498254280342"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2498254280582"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2498254280542"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2498254280622"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2498254280782"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421153878187"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/203043669587~421153878187~SITELINK"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421153880314"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/203043669587~421153880314~SITELINK"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421231843503"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/203043669587~421231843503~SITELINK"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421153886665"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/203043669587~421153886665~SITELINK"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421153880476"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/203043669587~421153880476~CALLOUT"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421048495922"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/203043669587~421048495922~CALLOUT"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421153880548"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/203043669587~421153880548~CALLOUT"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421048495982"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/203043669587~421048495982~CALLOUT"
+      }
+    },
+    {
+      "adGroupResult": {
+        "resourceName": "customers/3166448003/adGroups/201618683964"
+      }
+    },
+    {
+      "adResult": {
+        "resourceName": "customers/3166448003/ads/823961354774"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/201618683964~52353842826"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/201618683964~51668104255"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421153866217"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/201618683964~421153866217~SITELINK"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421048496114"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/201618683964~421048496114~SITELINK"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421153880740"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/201618683964~421153880740~SITELINK"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421153886935"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/201618683964~421153886935~SITELINK"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421153878487"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/201618683964~421153878487~CALLOUT"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421153878496"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/201618683964~421153878496~CALLOUT"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421048496195"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/201618683964~421048496195~CALLOUT"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421231843968"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/201618683964~421231843968~CALLOUT"
+      }
+    },
+    {
+      "adGroupResult": {
+        "resourceName": "customers/3166448003/adGroups/199667767589"
+      }
+    },
+    {
+      "adResult": {
+        "resourceName": "customers/3166448003/ads/823961354777"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/199667767589~52353842826"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/199667767589~51668104255"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421153878604"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/199667767589~421153878604~SITELINK"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421153878610"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/199667767589~421153878610~SITELINK"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421153880935"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/199667767589~421153880935~SITELINK"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421231844202"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/199667767589~421231844202~SITELINK"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421048496399"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/199667767589~421048496399~CALLOUT"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421153880950"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/199667767589~421153880950~CALLOUT"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421153887064"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/199667767589~421153887064~CALLOUT"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421048496423"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/199667767589~421048496423~CALLOUT"
+      }
+    },
+    {
+      "adGroupAdResult": {
+        "resourceName": "customers/3166448003/adGroupAds/200877184235~824603123454"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/200877184235~51668104255"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/200877184235~52353842826"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2500503877848"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2500503877888"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2500503878048"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2500503878088"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2500503878128"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2500503878288"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2432778692593"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2500024055975"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/200877184235~90817782"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/200877184235~138331153"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/200877184235~292439069"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/200877184235~465783175125"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/200877184235~20946060"
+      }
+    },
+    {
+      "adGroupCriterionResult": {
+        "resourceName": "customers/3166448003/adGroupCriteria/200877184235~11783784365"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421153881013"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/200877184235~421153881013~SITELINK"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421153866409"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/200877184235~421153866409~SITELINK"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421048508096"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/200877184235~421048508096~SITELINK"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421153866436"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/200877184235~421153866436~SITELINK"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421153887205"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/200877184235~421153887205~CALLOUT"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421048496534"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/200877184235~421048496534~CALLOUT"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421048508138"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/200877184235~421048508138~CALLOUT"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421048496543"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/200877184235~421048496543~CALLOUT"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/199667767589~418693477262~SITELINK"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/199667767589~418693492430~SITELINK"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/199667767589~418803059704~SITELINK"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/199667767589~418877396061~SITELINK"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/199667767589~418877396142~SITELINK"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/199667767589~418877399268~SITELINK"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/201618683964~418803045361~SITELINK"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/201618683964~418803058924~SITELINK"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/201618683964~418803060823~SITELINK"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/201618683964~418803061033~SITELINK"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/201618683964~418877393160~SITELINK"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/201618683964~418877399532~SITELINK"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/203043669587~418693497395~SITELINK"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/203043669587~418803054490~SITELINK"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/203043669587~418803070126~SITELINK"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/203043669587~418877404380~SITELINK"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/203043669587~418877404515~SITELINK"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/203043669587~418877408361~SITELINK"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/199667767589~418693477319~CALLOUT"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/199667767589~418803058543~CALLOUT"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/199667767589~418803059926~CALLOUT"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/199667767589~418877396388~CALLOUT"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/201618683964~418693473629~CALLOUT"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/201618683964~418693493489~CALLOUT"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/201618683964~418877370270~CALLOUT"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/201618683964~418877403090~CALLOUT"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/203043669587~418693501481~CALLOUT"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/203043669587~418693502324~CALLOUT"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/203043669587~418803070342~CALLOUT"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/203043669587~418803071074~CALLOUT"
+      }
+    }
+  ]
+}

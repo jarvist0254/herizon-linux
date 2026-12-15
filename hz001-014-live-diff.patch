@@ -1,0 +1,3962 @@
+diff --git a/desktop/src/main/main.ts b/desktop/src/main/main.ts
+index f071fec..9164d48 100644
+--- a/desktop/src/main/main.ts
++++ b/desktop/src/main/main.ts
+@@ -1,4 +1,4 @@
+-import { app, BrowserWindow, clipboard, dialog, ipcMain, Menu, Notification, screen, shell, Tray, type MenuItemConstructorOptions } from "electron";
++import { app, BrowserWindow, clipboard, dialog, ipcMain, Menu, Notification, screen, session, shell, Tray, type MenuItemConstructorOptions } from "electron";
+ import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
+ import path from "node:path";
+ import type { AttachmentUploadInput, AttachmentUploadResult, GenerationEvent, JsonObject, NativeCommand, PresenceDisplayInfo, PresenceDisplaysRequest, PresenceDisplaysResult } from "../shared/contracts";
+@@ -7,24 +7,45 @@ import { GatewayClient } from "./gateway-client";
+ import { authorizedTaskIpcRequest, authorizedTaskImportIpcRequest, operatorIpcRequest } from "./operator-ipc";
+ import { projectGenerationEvent } from "./generation-stream";
+ import { browserWindowOptions, isAllowedExternalUrl, resolveGatewayTokenPath } from "./security";
++import { isPathInsideRoot, toNativeWindowsPath } from "./native-path";
++import { openDesktopDocument } from "./open-desktop-file";
+ import { saveConversationExport } from "./save-export";
+-import { persistWindowBounds, readWindowBounds } from "./window-state";
++import { persistWindowBounds, readWindowState } from "./window-state";
+ import { buildApplicationMenu } from "./menu";
+ import { shouldNotifyCompletion } from "./notifications";
+ import { launchGatewaySupervisor, resolveSupervisorScript } from "./supervisor";
+ import { buildTrayMenu } from "./tray";
+ import { validatedClipboardText } from "./clipboard";
+ import { resolveIsolatedE2EConfig } from "./e2e-config";
++import { VoiceAsrClient } from "./voice-asr";
++import { sanitizeSpeakText, VoiceTtsClient } from "./voice-speak";
+ 
+ const appDataPath = app.getPath("appData");
+ const e2eConfig = resolveIsolatedE2EConfig({ appDataPath, env: process.env, isPackaged: app.isPackaged });
+ const e2eMode = e2eConfig !== null;
+ app.setPath("userData", e2eConfig?.userData ?? path.join(appDataPath, "Local Intelligence"));
+ app.disableHardwareAcceleration();
++if (process.platform === "win32") {
++  app.setAppUserModelId("com.jeherizon.localintelligence");
++}
+ 
+ let mainWindow: BrowserWindow | null = null;
+ let presenceWindow: BrowserWindow | null = null;
++let microWindow: BrowserWindow | null = null;
+ let tray: Tray | null = null;
++let quitting = false;
++let suppressPresenceDock = false;
++let micOwnerId: number | null = null;
++const voiceAsr = new VoiceAsrClient();
++const voiceTts = new VoiceTtsClient();
++
++function broadcastToRenderers(channel: string, payload: unknown, exceptId?: number): void {
++  for (const window of [mainWindow, presenceWindow, microWindow]) {
++    if (window && !window.isDestroyed() && window.webContents.id !== exceptId) {
++      window.webContents.send(channel, payload);
++    }
++  }
++}
+ const singleInstance = app.requestSingleInstanceLock();
+ if (!singleInstance) app.quit();
+ 
+@@ -61,9 +82,25 @@ function stopWindowStreams(senderId: number): void {
+ function showMainWindow(): void {
+   if (!mainWindow) mainWindow = createWindow();
+   if (mainWindow.isMinimized()) mainWindow.restore();
++  if (process.platform === "win32") mainWindow.setSkipTaskbar(false);
+   mainWindow.show(); mainWindow.focus();
+ }
+ 
++function hideMainToTray(): { ok: boolean } {
++  if (mainWindow && !mainWindow.isDestroyed()) {
++    if (process.platform === "win32") mainWindow.setSkipTaskbar(true);
++    mainWindow.hide();
++  }
++  suppressPresenceDock = true;
++  try {
++    if (presenceWindow && !presenceWindow.isDestroyed()) presenceWindow.close();
++  } finally {
++    suppressPresenceDock = false;
++  }
++  openMicroWindow();
++  return { ok: true };
++}
++
+ function sendNativeCommand(command: NativeCommand): void {
+   showMainWindow();
+   mainWindow?.webContents.send("local-intelligence:app-command", command);
+@@ -71,7 +108,12 @@ function sendNativeCommand(command: NativeCommand): void {
+ 
+ function updateTray(status: string): void {
+   if (!tray) return;
+-  const actions = { show: showMainWindow, newChat: () => sendNativeCommand("new-chat"), quit: () => app.quit() };
++  const actions = {
++    show: showMainWindow,
++    hideToTray: () => { hideMainToTray(); },
++    newChat: () => sendNativeCommand("new-chat"),
++    quit: () => app.quit()
++  };
+   tray.setContextMenu(Menu.buildFromTemplate(buildTrayMenu(status, actions) as MenuItemConstructorOptions[]));
+ }
+ 
+@@ -176,6 +218,13 @@ function enumeratePresenceDisplays(request?: PresenceDisplaysRequest): PresenceD
+   }
+ }
+ 
++function notifyPresenceDocked(): void {
++  if (!mainWindow || mainWindow.isDestroyed()) return;
++  mainWindow.show();
++  mainWindow.focus();
++  mainWindow.webContents.send("local-intelligence:presence:docked");
++}
++
+ function openPresenceWindow(): { ok: boolean } {
+   if (presenceWindow && !presenceWindow.isDestroyed()) {
+     if (presenceWindow.isMinimized()) presenceWindow.restore();
+@@ -186,25 +235,74 @@ function openPresenceWindow(): { ok: boolean } {
+   const preload = path.join(__dirname, "../preload/index.js");
+   presenceWindow = new BrowserWindow({
+     ...browserWindowOptions(preload),
+-    width: 420,
+-    height: 560,
+-    minWidth: 320,
+-    minHeight: 420,
++    width: 720,
++    height: 640,
++    minWidth: 480,
++    minHeight: 520,
+     title: "Herizon",
++    icon: resolveAppIcon(),
+     alwaysOnTop: false,
+     skipTaskbar: false,
+     frame: true
+   });
++  applyAppIcon(presenceWindow);
+   presenceWindow.setMenuBarVisibility(false);
+-  presenceWindow.on("closed", () => { presenceWindow = null; });
++  presenceWindow.on("closed", () => {
++    presenceWindow = null;
++    if (!suppressPresenceDock) notifyPresenceDocked();
++  });
+   void presenceWindow.loadFile(path.join(__dirname, "../renderer/index.html"), { hash: "herizon-float" });
+   presenceWindow.once("ready-to-show", () => { if (presenceWindow && !presenceWindow.isDestroyed()) presenceWindow.show(); });
+   return { ok: true };
+ }
+ 
++function openMicroWindow(): { ok: boolean } {
++  if (microWindow && !microWindow.isDestroyed()) {
++    if (microWindow.isMinimized()) microWindow.restore();
++    microWindow.show();
++    microWindow.focus();
++    return { ok: true };
++  }
++  const preload = path.join(__dirname, "../preload/index.js");
++  const cursor = screen.getCursorScreenPoint();
++  const display = screen.getDisplayNearestPoint(cursor);
++  const width = 840;
++  const height = 620;
++  microWindow = new BrowserWindow({
++    ...browserWindowOptions(preload),
++    width,
++    height,
++    minWidth: 420,
++    minHeight: 480,
++    x: display.workArea.x + Math.max(0, display.workArea.width - width - 24),
++    y: display.workArea.y + Math.max(0, display.workArea.height - height - 24),
++    title: "Herizon",
++    icon: resolveAppIcon(),
++    alwaysOnTop: true,
++    skipTaskbar: false,
++    frame: true,
++    autoHideMenuBar: true
++  });
++  applyAppIcon(microWindow);
++  microWindow.setMenuBarVisibility(false);
++  microWindow.on("closed", () => {
++    microWindow = null;
++    if (mainWindow && !mainWindow.isDestroyed()) {
++      mainWindow.webContents.send("local-intelligence:presence:micro-closed");
++    }
++  });
++  void microWindow.loadFile(path.join(__dirname, "../renderer/index.html"), { hash: "herizon-micro" });
++  microWindow.once("ready-to-show", () => { if (microWindow && !microWindow.isDestroyed()) microWindow.show(); });
++  return { ok: true };
++}
++
+ function closePresenceWindow(): { ok: boolean } {
+-  if (presenceWindow && !presenceWindow.isDestroyed()) presenceWindow.close();
++  if (presenceWindow && !presenceWindow.isDestroyed()) {
++    presenceWindow.close();
++    return { ok: true };
++  }
+   presenceWindow = null;
++  notifyPresenceDocked();
+   return { ok: true };
+ }
+ 
+@@ -213,6 +311,58 @@ function registerIpc(gateway: GatewayProvider): void {
+     enumeratePresenceDisplays(request && typeof request === "object" ? request : undefined));
+   ipcMain.handle("local-intelligence:presence:detach", () => openPresenceWindow());
+   ipcMain.handle("local-intelligence:presence:attach", () => closePresenceWindow());
++  ipcMain.handle("local-intelligence:presence:micro", () => openMicroWindow());
++  ipcMain.handle("local-intelligence:presence:hide-to-tray", () => hideMainToTray());
++  ipcMain.handle("local-intelligence:presence:show-main", () => {
++    showMainWindow();
++    return { ok: true };
++  });
++  ipcMain.handle("local-intelligence:voice:probe", () => voiceAsr.probe());
++  ipcMain.handle("local-intelligence:voice:transcribe", (_event, input: unknown) => voiceAsr.transcribe(input));
++  ipcMain.handle("local-intelligence:voice:speak", async (_event, input: unknown) => {
++    const text = typeof input === "string" ? input : (input && typeof input === "object" && "text" in input ? (input as { text: unknown }).text : "");
++    const voice = input && typeof input === "object" && "voice" in input ? (input as { voice?: unknown }).voice : undefined;
++    const role = typeof voice === "string" ? voice : undefined;
++    const checked = sanitizeSpeakText(text);
++    if (!checked.ok) return { ok: false, error: checked.error };
++    broadcastToRenderers("local-intelligence:voice:utterance", { text: checked.text, role: role ?? "assistant" });
++    const already = voiceTts.isSpeaking();
++    if (!already) broadcastToRenderers("local-intelligence:voice:speaking", { active: true });
++    try {
++      return await voiceTts.speak(checked.text, role);
++    } finally {
++      if (!voiceTts.isSpeaking()) broadcastToRenderers("local-intelligence:voice:speaking", { active: false });
++    }
++  });
++  ipcMain.handle("local-intelligence:voice:set-listening", (event, on: unknown) => {
++    const listening = on === true;
++    if (listening) micOwnerId = event.sender.id;
++    else if (micOwnerId === event.sender.id) micOwnerId = null;
++    const payload = { listening: micOwnerId !== null, ownerId: micOwnerId };
++    broadcastToRenderers("local-intelligence:voice:listening", payload, event.sender.id);
++    return { ok: true, ...payload };
++  });
++  ipcMain.handle("local-intelligence:chat:send", (_event, content: unknown, attachmentIds: unknown) => {
++    if (typeof content !== "string" || !content.trim()) throw new Error("Invalid chat message");
++    const attachments = Array.isArray(attachmentIds) ? attachmentIds.filter((id): id is string => typeof id === "string") : [];
++    if (mainWindow && !mainWindow.isDestroyed()) {
++      mainWindow.webContents.send("local-intelligence:chat:inbound", { content: content.trim(), attachmentIds: attachments });
++    }
++    return { ok: true };
++  });
++  ipcMain.handle("local-intelligence:session:publish", (_event, payload: unknown) => {
++    if (!payload || typeof payload !== "object") throw new Error("Invalid session payload");
++    broadcastToRenderers("local-intelligence:session:event", payload);
++    return { ok: true };
++  });
++  ipcMain.handle("local-intelligence:voice:stop", () => voiceTts.stop());
++  ipcMain.handle("local-intelligence:voice:arm", () => voiceTts.arm());
++  ipcMain.handle("local-intelligence:voice:output", () => ({ ok: true, enabled: voiceTts.isVoiceOutput() }));
++  ipcMain.handle("local-intelligence:voice:set-output", (_event, enabled: unknown) => {
++    const result = voiceTts.setVoiceOutput(enabled !== false);
++    broadcastToRenderers("local-intelligence:voice:output-changed", { enabled: result.enabled });
++    return result;
++  });
+   ipcMain.handle("local-intelligence:goals:list", () => gateway().request("/v1/goals"));
+   ipcMain.handle("local-intelligence:goals:entries", async (_event, id: string, offset = 0) => {
+     if (!Number.isInteger(offset) || offset < 0 || offset > 100_000_000) throw new Error("Invalid coverage page");
+@@ -363,6 +513,25 @@ function registerIpc(gateway: GatewayProvider): void {
+   ipcMain.handle("local-intelligence:local-inference:stop", () =>
+     gateway().request("/v1/local-inference/stop", jsonBody({ confirmed: true })));
+   ipcMain.handle("local-intelligence:desktop:status", () => gateway().request("/v1/desktop/status"));
++  ipcMain.handle("local-intelligence:files:find", (_event, query: unknown, scope: unknown = "project") => {
++    if (typeof query !== "string" || !query.trim() || query.length > 200) throw new Error("Invalid file search");
++    const resolved = scope === "desktop" ? "desktop" : "project";
++    return gateway().request("/v1/files/find", jsonBody({ query: query.trim(), scope: resolved, max_files: 100 }));
++  });
++  ipcMain.handle("local-intelligence:files:read", (_event, filePath: unknown, scope: unknown = "project") => {
++    if (typeof filePath !== "string" || !filePath.trim() || filePath.length > 500) throw new Error("Invalid file read");
++    const resolved = scope === "desktop" ? "desktop" : "project";
++    return gateway().request("/v1/files/read", jsonBody({ path: filePath.trim(), scope: resolved, max_chars: 8000 }));
++  });
++  ipcMain.handle("local-intelligence:files:open", async (_event, filePath: unknown, scope: unknown = "desktop") => {
++    if (typeof filePath !== "string" || !filePath.trim() || filePath.length > 500) throw new Error("Invalid file open");
++    if (scope !== "desktop") throw new Error("Only Desktop files can be opened");
++    const native = toNativeWindowsPath(filePath.trim());
++    const desktopRoot = app.getPath("desktop");
++    if (!isPathInsideRoot(desktopRoot, native)) throw new Error("Path is outside the Desktop");
++    if (!existsSync(native) || !statSync(native).isFile()) return { ok: false, path: native, error: "file not found" };
++    return openDesktopDocument({ nativePath: native, openPath: (filePath) => shell.openPath(filePath) });
++  });
+   ipcMain.handle("local-intelligence:operator:load-selected", (_event, route: unknown) => {
+     const request = operatorIpcRequest("load-selected", route); return gateway().request(request.path, jsonBody(request.body));
+   });
+@@ -410,14 +579,40 @@ function registerIpc(gateway: GatewayProvider): void {
+   });
+ }
+ 
++function resolveAppIcon(): string | undefined {
++  const candidates = [
++    ...(app.isPackaged ? [path.join(process.resourcesPath, "icon.ico")] : []),
++    path.join(app.getAppPath(), "resources", "icon.ico"),
++    path.join(__dirname, "../../resources/icon.ico")
++  ];
++  return candidates.find((candidate) => existsSync(candidate));
++}
++
++function applyAppIcon(window: BrowserWindow): void {
++  const icon = resolveAppIcon();
++  if (!icon) return;
++  window.setIcon(icon);
++  if (process.platform === "win32") {
++    window.setAppDetails({
++      appId: "com.jeherizon.localintelligence",
++      appIconPath: icon,
++      appIconIndex: 0,
++      relaunchDisplayName: "Herizon"
++    });
++  }
++}
++
+ function createWindow(): BrowserWindow {
+   const preload = path.join(__dirname, "../preload/index.js");
+   const statePath = path.join(app.getPath("userData"), "window-state.json");
++  const saved = readWindowState(statePath);
+   const window = new BrowserWindow({
+     ...browserWindowOptions(preload),
+-    ...readWindowBounds(statePath),
+-    title: "Herizon"
++    ...saved.bounds,
++    title: "Herizon",
++    icon: resolveAppIcon()
+   });
++  applyAppIcon(window);
+   window.webContents.setWindowOpenHandler(({ url }) => {
+     if (isAllowedExternalUrl(url)) void shell.openExternal(url);
+     return { action: "deny" };
+@@ -425,8 +620,17 @@ function createWindow(): BrowserWindow {
+   window.webContents.on("will-navigate", (event) => event.preventDefault());
+   const senderId = window.webContents.id;
+   window.webContents.once("destroyed", () => stopWindowStreams(senderId));
+-  window.once("ready-to-show", () => window.show());
+-  window.on("close", () => persistWindowBounds(window, statePath));
++  window.once("ready-to-show", () => {
++    if (saved.maximized) window.maximize();
++    window.show();
++  });
++  window.on("close", (event) => {
++    persistWindowBounds(window, statePath);
++    if (!quitting) {
++      event.preventDefault();
++      hideMainToTray();
++    }
++  });
+   window.on("closed", () => { if (mainWindow === window) mainWindow = null; });
+   void window.loadFile(path.join(__dirname, "../renderer/index.html"));
+   return window;
+@@ -437,6 +641,10 @@ if (singleInstance) {
+     showMainWindow();
+   });
+   void app.whenReady().then(() => {
++    session.defaultSession.setPermissionRequestHandler((_webContents, permission, callback) => {
++      callback(permission === "media");
++    });
++    session.defaultSession.setPermissionCheckHandler((_webContents, permission) => permission === "media");
+     const tokenPath = resolveGatewayTokenPath({
+       explicitPath: process.env.LOCAL_AI_FARM_GATEWAY_TOKEN_PATH,
+       userDataPath: app.getPath("userData")
+@@ -455,18 +663,24 @@ if (singleInstance) {
+     Menu.setApplicationMenu(Menu.buildFromTemplate(buildApplicationMenu(sendNativeCommand,
+       { version: app.getVersion() }) as MenuItemConstructorOptions[]));
+     mainWindow = createWindow();
+-    const icon = app.isPackaged ? path.join(process.resourcesPath, "icon.ico") : path.join(app.getAppPath(), "resources", "icon.ico");
+-    if (existsSync(icon)) {
+-      tray = new Tray(icon); tray.setToolTip("Local Intelligence"); tray.on("click", showMainWindow); updateTray("Checking");
++    const icon = resolveAppIcon();
++    if (icon) {
++      tray = new Tray(icon); tray.setToolTip("Herizon"); tray.on("click", showMainWindow); updateTray("Checking");
+     }
+   });
+ }
+ 
+ app.on("before-quit", () => {
++  quitting = true;
+   closeIdentifyOverlays();
++  voiceAsr.dispose();
++  voiceTts.dispose();
+   for (const controller of streamControllers.values()) controller.abort();
+   streamControllers.clear();
+   tray?.destroy();
+   tray = null;
+ });
+-app.on("window-all-closed", () => app.quit());
++app.on("window-all-closed", () => {
++  if (tray && !quitting) return;
++  app.quit();
++});
+diff --git a/desktop/src/main/tray.ts b/desktop/src/main/tray.ts
+index 2ddc87e..3d5fced 100644
+--- a/desktop/src/main/tray.ts
++++ b/desktop/src/main/tray.ts
+@@ -1,10 +1,11 @@
+ import type { NativeMenuItem } from "./menu";
+ 
+-export interface TrayActions { show(): void; newChat(): void; quit(): void }
++export interface TrayActions { show(): void; hideToTray(): void; newChat(): void; quit(): void }
+ 
+ export function buildTrayMenu(status: string, actions: TrayActions): NativeMenuItem[] {
+   return [
+     { label: "Show Local Intelligence", click: actions.show },
++    { label: "Hide to tray", click: actions.hideToTray },
+     { label: "New chat", click: actions.newChat },
+     { label: `Gateway: ${status}`, enabled: false },
+     { type: "separator" },
+diff --git a/desktop/src/main/window-state.ts b/desktop/src/main/window-state.ts
+index 4aba8b8..bc3c1ca 100644
+--- a/desktop/src/main/window-state.ts
++++ b/desktop/src/main/window-state.ts
+@@ -3,19 +3,39 @@ import type { BrowserWindow, Rectangle } from "electron";
+ 
+ export const DEFAULT_WINDOW_BOUNDS: Rectangle = { x: 80, y: 60, width: 1280, height: 820 };
+ 
+-export function readWindowBounds(path: string): Rectangle {
++export type SavedWindowState = {
++  bounds: Rectangle;
++  maximized: boolean;
++};
++
++function isBounds(value: Partial<Rectangle> | undefined): value is Rectangle {
++  return !!value
++    && [value.x, value.y, value.width, value.height].every(Number.isFinite)
++    && (value.width ?? 0) >= 960
++    && (value.height ?? 0) >= 660;
++}
++
++export function readWindowState(path: string): SavedWindowState {
+   try {
+-    const value = JSON.parse(readFileSync(path, "utf8")) as Partial<Rectangle>;
+-    if ([value.x, value.y, value.width, value.height].every(Number.isFinite)
+-        && (value.width ?? 0) >= 960 && (value.height ?? 0) >= 660) {
+-      return value as Rectangle;
++    const value = JSON.parse(readFileSync(path, "utf8")) as Partial<Rectangle> & { bounds?: Partial<Rectangle>; maximized?: unknown };
++    if (value && typeof value === "object" && "bounds" in value) {
++      return {
++        bounds: isBounds(value.bounds) ? value.bounds : DEFAULT_WINDOW_BOUNDS,
++        maximized: value.maximized !== false
++      };
+     }
+-  } catch { /* use a safe visible default */ }
+-  return DEFAULT_WINDOW_BOUNDS;
++    if (isBounds(value)) return { bounds: value, maximized: true };
++  } catch { /* first launch */ }
++  return { bounds: DEFAULT_WINDOW_BOUNDS, maximized: true };
++}
++
++export function readWindowBounds(path: string): Rectangle {
++  return readWindowState(path).bounds;
+ }
+ 
+ export function persistWindowBounds(window: BrowserWindow, path: string): void {
+-  if (!window.isMinimized() && !window.isMaximized()) {
+-    writeFileSync(path, JSON.stringify(window.getBounds()), { encoding: "utf8", mode: 0o600 });
+-  }
++  if (window.isMinimized()) return;
++  const maximized = window.isMaximized();
++  const bounds = typeof window.getNormalBounds === "function" ? window.getNormalBounds() : window.getBounds();
++  writeFileSync(path, JSON.stringify({ bounds, maximized }), { encoding: "utf8", mode: 0o600 });
+ }
+diff --git a/desktop/src/preload/index.ts b/desktop/src/preload/index.ts
+index 3121965..d11c971 100644
+--- a/desktop/src/preload/index.ts
++++ b/desktop/src/preload/index.ts
+@@ -75,11 +75,81 @@ const api: LocalIntelligenceApi = Object.freeze({
+     stop: () => invoke<JsonObject>("local-intelligence:local-inference:stop")
+   }),
+   desktop: Object.freeze({ status: () => invoke<DesktopStatus>("local-intelligence:desktop:status") }),
++  files: Object.freeze({
++    find: (query: string, scope: "project" | "desktop" = "project") =>
++      invoke<JsonObject>("local-intelligence:files:find", query, scope),
++    read: (filePath: string, scope: "project" | "desktop" = "project") =>
++      invoke<JsonObject>("local-intelligence:files:read", filePath, scope),
++    open: (filePath: string, scope: "project" | "desktop" = "project") =>
++      invoke<JsonObject>("local-intelligence:files:open", filePath, scope)
++  }),
++  chat: Object.freeze({
++    send: (content: string, attachmentIds: string[] = []) =>
++      invoke<{ ok: boolean }>("local-intelligence:chat:send", content, attachmentIds),
++    onInbound: (listener: (payload: { content: string; attachmentIds: string[] }) => void) => {
++      const wrapped = (_event: Electron.IpcRendererEvent, payload: { content: string; attachmentIds: string[] }) => listener(payload);
++      ipcRenderer.on("local-intelligence:chat:inbound", wrapped);
++      return () => ipcRenderer.removeListener("local-intelligence:chat:inbound", wrapped);
++    }
++  }),
++  session: Object.freeze({
++    publish: (payload: JsonObject) => invoke<{ ok: boolean }>("local-intelligence:session:publish", payload),
++    onEvent: (listener: (payload: JsonObject) => void) => {
++      const wrapped = (_event: Electron.IpcRendererEvent, payload: JsonObject) => listener(payload);
++      ipcRenderer.on("local-intelligence:session:event", wrapped);
++      return () => ipcRenderer.removeListener("local-intelligence:session:event", wrapped);
++    }
++  }),
+   presence: Object.freeze({
+     displays: (request?: PresenceDisplaysRequest) =>
+       invoke<PresenceDisplaysResult>("local-intelligence:presence:displays", request),
+     detach: () => invoke<{ ok: boolean }>("local-intelligence:presence:detach"),
+-    attach: () => invoke<{ ok: boolean }>("local-intelligence:presence:attach")
++    attach: () => invoke<{ ok: boolean }>("local-intelligence:presence:attach"),
++    micro: () => invoke<{ ok: boolean }>("local-intelligence:presence:micro"),
++    hideToTray: () => invoke<{ ok: boolean }>("local-intelligence:presence:hide-to-tray"),
++    showMain: () => invoke<{ ok: boolean }>("local-intelligence:presence:show-main"),
++    onDocked: (listener: () => void) => {
++      const wrapped = () => listener();
++      ipcRenderer.on("local-intelligence:presence:docked", wrapped);
++      return () => ipcRenderer.removeListener("local-intelligence:presence:docked", wrapped);
++    },
++    onMicroClosed: (listener: () => void) => {
++      const wrapped = () => listener();
++      ipcRenderer.on("local-intelligence:presence:micro-closed", wrapped);
++      return () => ipcRenderer.removeListener("local-intelligence:presence:micro-closed", wrapped);
++    }
++  }),
++  voice: Object.freeze({
++    probe: () => invoke<{ ok: boolean; reason?: string; error?: string }>("local-intelligence:voice:probe"),
++    transcribe: (input: { pcm16leBase64: string; sampleRateHz: number }) =>
++      invoke<{ ok: boolean; text?: string; error?: string }>("local-intelligence:voice:transcribe", input),
++    speak: (text: string, voice?: string) =>
++      invoke<{ ok: boolean; error?: string }>("local-intelligence:voice:speak", voice ? { text, voice } : text),
++    stop: () => invoke<{ ok: boolean }>("local-intelligence:voice:stop"),
++    arm: () => invoke<{ ok: boolean }>("local-intelligence:voice:arm"),
++    output: () => invoke<{ ok: boolean; enabled: boolean }>("local-intelligence:voice:output"),
++    setOutput: (enabled: boolean) => invoke<{ ok: boolean; enabled: boolean }>("local-intelligence:voice:set-output", enabled),
++    onUtterance: (listener: (payload: { text: string; role: string }) => void) => {
++      const wrapped = (_event: Electron.IpcRendererEvent, payload: { text: string; role: string }) => listener(payload);
++      ipcRenderer.on("local-intelligence:voice:utterance", wrapped);
++      return () => ipcRenderer.removeListener("local-intelligence:voice:utterance", wrapped);
++    },
++    onOutput: (listener: (payload: { enabled: boolean }) => void) => {
++      const wrapped = (_event: Electron.IpcRendererEvent, payload: { enabled: boolean }) => listener(payload);
++      ipcRenderer.on("local-intelligence:voice:output-changed", wrapped);
++      return () => ipcRenderer.removeListener("local-intelligence:voice:output-changed", wrapped);
++    },
++    setListening: (on: boolean) => invoke<{ ok: boolean; listening: boolean }>("local-intelligence:voice:set-listening", on),
++    onListening: (listener: (payload: { listening: boolean; ownerId?: number | null }) => void) => {
++      const wrapped = (_event: Electron.IpcRendererEvent, payload: { listening: boolean; ownerId?: number | null }) => listener(payload);
++      ipcRenderer.on("local-intelligence:voice:listening", wrapped);
++      return () => ipcRenderer.removeListener("local-intelligence:voice:listening", wrapped);
++    },
++    onSpeaking: (listener: (payload: { active: boolean }) => void) => {
++      const wrapped = (_event: Electron.IpcRendererEvent, payload: { active: boolean }) => listener(payload);
++      ipcRenderer.on("local-intelligence:voice:speaking", wrapped);
++      return () => ipcRenderer.removeListener("local-intelligence:voice:speaking", wrapped);
++    }
+   }),
+   operator: Object.freeze({
+     loadSelected: (route: string) => invoke<OperatorLifecycleReceipt>("local-intelligence:operator:load-selected", route),
+diff --git a/desktop/src/renderer/App.tsx b/desktop/src/renderer/App.tsx
+index 96eb108..8e0fd7f 100644
+--- a/desktop/src/renderer/App.tsx
++++ b/desktop/src/renderer/App.tsx
+@@ -12,6 +12,19 @@ import HerizonCompanion from "./features/presence/HerizonCompanion";
+ import GenerationProgress from "./features/generation/GenerationProgress";
+ import { useFollowOutput } from "./features/chat/useFollowOutput";
+ import { parseWorkIntent, type WorkIntent } from "./features/goals/workIntent";
++import { splitTeamUtterances } from "../shared/teamSpeech";
++import {
++  desktopFindQuery,
++  formatDesktopFindEvidence,
++  formatFileReadEvidence,
++  formatOpenReceipt,
++  newestFileHits,
++  wantsAdobeReopen,
++  wantsOsOpen,
++  wantsReadIntoChat,
++  wantsQragRetrieval,
++  type FileHit
++} from "./features/chat/retrievalIntent";
+ 
+ type Connection = { phase: "checking" | "online" | "offline"; health?: HealthStatus };
+ 
+@@ -36,6 +49,13 @@ export default function App() {
+   const [journalSync, setJournalSync] = useState(false);
+   const [goalsOpen, setGoalsOpen] = useState(false);
+   const [presenceOpen, setPresenceOpen] = useState(true);
++  const [microOpen, setMicroOpen] = useState(false);
++  const spokenRef = useRef("");
++  const lastFindHitsRef = useRef<FileHit[]>([]);
++  const pendingOpenRef = useRef(false);
++  const sendMessageRef = useRef<(content: string, ids: string[]) => Promise<boolean>>(async () => false);
++  const [remoteReply, setRemoteReply] = useState("");
++  const isOverlay = typeof window !== "undefined" && /^#herizon-(micro|float)$/.test(window.location.hash);
+   const [goalDraft, setGoalDraft] = useState<WorkIntent | undefined>();
+   const messageKeys = useRef<Record<number, string>>({});
+   const turnSequence = useRef(0);
+@@ -55,6 +75,13 @@ export default function App() {
+   }, []);
+ 
+   useEffect(() => { void checkHealth(); }, [checkHealth]);
++  useEffect(() => window.localIntelligence?.presence?.onDocked?.(() => {
++    setGoalsOpen(false);
++    setPresenceOpen(true);
++  }), []);
++  useEffect(() => window.localIntelligence?.presence?.onMicroClosed?.(() => {
++    setMicroOpen(false);
++  }), []);
+ 
+   const refreshDesktop = useCallback(async () => {
+     try { setDesktopStatus(await window.localIntelligence.desktop.status()); }
+@@ -202,7 +229,63 @@ export default function App() {
+     finally { setOperatorPending(""); }
+   };
+ 
++  const speakReply = (text: string) => {
++    const spoken = text.trim();
++    if (!spoken || spokenRef.current === spoken) return;
++    spokenRef.current = spoken;
++    const parts = splitTeamUtterances(spoken);
++    const first = parts[0];
++    if (!first) return;
++    void window.localIntelligence?.voice?.speak?.(first.text, first.role);
++  };
++
++  useEffect(() => {
++    if (generation.state !== "completed") return;
++    speakReply(generation.text);
++  }, [generation.state, generation.text]);
++
++  useEffect(() => {
++    if (isOverlay) return;
++    return window.localIntelligence?.chat?.onInbound?.((payload) => {
++      void sendMessageRef.current(payload.content, payload.attachmentIds ?? []);
++    });
++  }, [isOverlay]);
++
++  useEffect(() => {
++    if (isOverlay) return;
++    void window.localIntelligence?.session?.publish?.({
++      type: "generation",
++      conversationId: activeId,
++      state: generation.state,
++      text: generation.text,
++      userContent: pendingTurn?.content ?? ""
++    });
++  }, [isOverlay, generation.state, generation.text, activeId, pendingTurn]);
++
++  useEffect(() => {
++    if (isOverlay) return;
++    void window.localIntelligence?.session?.publish?.({
++      type: "selection",
++      route: selectedRoute,
++      displayName: catalog.find((entry) => entry.route === selectedRoute)?.display_name ?? ""
++    });
++  }, [isOverlay, selectedRoute, catalog]);
++
++  useEffect(() => {
++    if (!isOverlay) return;
++    return window.localIntelligence?.session?.onEvent?.((payload) => {
++      if (payload.type === "generation" && typeof payload.text === "string") {
++        setRemoteReply(payload.text);
++      }
++      if (payload.type === "selection" && typeof payload.route === "string") {
++        setSelectedRoute(payload.route);
++      }
++    });
++  }, [isOverlay]);
++
+   const sendMessage = async (content: string, attachmentIds: string[]) => {
++    spokenRef.current = "";
++    void window.localIntelligence?.voice?.arm?.();
+     const projectQuestion = content.trim().match(/^\/ask\s+([\s\S]+)$/i);
+     const modelCommand = content.trim().match(/^\/?(?:li\s+)?models?\s+([1-9])$/i);
+     if (modelCommand) {
+@@ -219,6 +302,48 @@ export default function App() {
+       return true;
+     }
+     if (projectQuestion?.[1]) content = projectQuestion[1].trim();
++    const useQrag = Boolean(projectQuestion) || wantsQragRetrieval(content);
++    const reopenAdobe = wantsAdobeReopen(content);
++    const findQuery = desktopFindQuery(content)
++      ?? (reopenAdobe && /\bresume\b/i.test(content) && lastFindHitsRef.current.length === 0 ? "resume" : null);
++    const capability = "Local Intelligence note: Q-RAG and bounded Desktop file search are available on this Windows PC. Never claim they are missing.";
++    let modelContent = content;
++    if (findQuery && window.localIntelligence.files?.find) {
++      try {
++        const found = await window.localIntelligence.files.find(findQuery, "desktop");
++        lastFindHitsRef.current = newestFileHits(found.hits as FileHit[], 12);
++        pendingOpenRef.current = lastFindHitsRef.current.length > 0;
++        modelContent = `${content}\n\n${capability}\n\n${formatDesktopFindEvidence(found)}`;
++      } catch {
++        modelContent = `${content}\n\n${capability}\n\nLocal Desktop file search was attempted. Report whatever is known; do not claim Q-RAG or desktop search is unavailable.`;
++      }
++    }
++    const target = lastFindHitsRef.current.find((hit) => /\.pdf$/i.test(hit.path ?? ""))
++      ?? lastFindHitsRef.current[0];
++    const shouldRead = Boolean(target?.path) && wantsReadIntoChat(content)
++      && Boolean(window.localIntelligence.files?.read);
++    const shouldOpen = Boolean(target?.path) && (pendingOpenRef.current && wantsOsOpen(content) || reopenAdobe)
++      && !shouldRead && Boolean(window.localIntelligence.files?.open);
++    if (shouldOpen && target?.path) {
++      try {
++        const opened = await window.localIntelligence.files.open(target.path, "desktop");
++        pendingOpenRef.current = false;
++        modelContent = `${modelContent}\n\n${formatOpenReceipt(opened)}`;
++      } catch {
++        pendingOpenRef.current = false;
++        modelContent = `${modelContent}\n\n${formatOpenReceipt({ ok: false, path: target.path, error: "open failed" })}`;
++      }
++    } else if (shouldRead && target?.path) {
++      try {
++        const read = await window.localIntelligence.files.read(target.path, "desktop");
++        const clipped = typeof read.content === "string" ? String(read.content).slice(0, 1200) : "";
++        modelContent = `${modelContent}\n\n${formatFileReadEvidence({ ...read, content: clipped, truncated: true })}`;
++      } catch {
++        modelContent = `${modelContent}\n\n${formatFileReadEvidence({ path: target.path, truth: "NOT_CHECKED", reason: "read failed" })}`;
++      }
++    } else if (!findQuery && useQrag) {
++      modelContent = `${content}\n\n${capability}`;
++    }
+     let conversationId = activeId;
+     if (!conversationId) {
+       try {
+@@ -237,13 +362,14 @@ export default function App() {
+     messageKeys.current[-1] = `turn-${turnSequence.current}-assistant`;
+     setPendingTurn({ conversationId, content });
+     const accepted = await generation.start({ model: selectedRoute, conversation_id: conversationId, chat_only: true,
+-      messages: [{ role: "user", content }], attachment_ids: attachmentIds,
+-      ...(projectQuestion ? { qrag_retrieval: true } : {}),
++      messages: [{ role: "user", content: modelContent }], attachment_ids: attachmentIds,
++      ...(useQrag ? { qrag_retrieval: true } : {}),
+       options: { num_ctx: settings.default_context, temperature: settings.temperature } });
+     if (accepted) sessionStorage.removeItem(`local-intelligence:draft:${conversationId}`);
+     else generationConversationRef.current = null;
+     return accepted;
+   };
++  sendMessageRef.current = sendMessage;
+ 
+   useEffect(() => {
+     const onEscape = (event: KeyboardEvent) => {
+@@ -272,6 +398,15 @@ export default function App() {
+     status: generation.state === "partial" ? "partial" : generation.state === "cancelled" ? "cancelled" : generation.state === "failed" ? "generation-error" : undefined });
+   const liveState: TranscriptState = !visiblePendingTurn ? transcriptState : generation.state === "failed" ? "generation-error" : generation.state === "completed" || generation.state === "idle" ? transcriptState :
+     generation.state === "loading" ? "model-loading" : generation.state as TranscriptState;
++  const dialogue = liveMessages
++    .filter((message) => message.role === "user" || message.role === "assistant")
++    .slice(-8)
++    .map((message) => ({
++      id: String(message.id),
++      role: message.role as "user" | "assistant",
++      text: message.content,
++      live: message.status === "partial"
++    }));
+   const scrolling = useFollowOutput(`${activeId}:${generation.text.length}:${transcript?.messages.length ?? 0}`);
+ 
+   const project = desktopStatus?.project;
+@@ -289,6 +424,22 @@ export default function App() {
+     } catch { setGatewayStartError("Unable to start the local gateway"); }
+     finally { setStartingGateway(false); }
+   };
++  if (typeof window !== "undefined" && window.location.hash === "#herizon-micro") {
++    return (
++      <div className="app-shell herizon-micro">
++        <HerizonCompanion
++          undocked
++          online={connection.phase === "online"}
++          state={switchingModel ? "model_loading" : ["generating", "reasoning", "loading"].includes(generation.state) ? "reasoning" : "idle"}
++          onOpen={() => { void window.localIntelligence?.presence?.showMain?.(); }}
++          onTranscript={(text) => { void window.localIntelligence?.chat?.send?.(text); }}
++          replyText={remoteReply}
++          route={selectedRoute}
++          displayName={catalog.find((entry) => entry.route === selectedRoute)?.display_name}
++        />
++      </div>
++    );
++  }
+   if (typeof window !== "undefined" && window.location.hash === "#herizon-float") {
+     return (
+       <div className="app-shell herizon-float">
+@@ -297,6 +448,12 @@ export default function App() {
+           online={connection.phase === "online"}
+           connectionLabel={connection.phase === "online" ? "Online" : "Offline"}
+           initialState={connection.phase === "offline" ? "offline" : "idle"}
++          detached
++          onTranscript={(text) => { void window.localIntelligence?.chat?.send?.(text); }}
++          replyText={remoteReply}
++          dialogue={dialogue}
++          route={selectedRoute}
++          displayName={catalog.find((entry) => entry.route === selectedRoute)?.display_name}
+         />
+       </div>
+     );
+@@ -311,6 +468,17 @@ export default function App() {
+             <h1 title={presenceOpen ? "Herizon" : goalsOpen ? "Work in progress" : transcript?.conversation.title ?? "How can I help?"}>{presenceOpen ? "Herizon" : goalsOpen ? "Work in progress" : transcript?.conversation.title ?? "How can I help?"}</h1></div>
+           <button className="quiet-button goals-toggle" type="button" aria-pressed={goalsOpen} onClick={() => { setPresenceOpen(false); setGoalsOpen((open) => !open); }}>Goals</button>
+           <button className="quiet-button presence-toggle" type="button" aria-pressed={presenceOpen} onClick={() => { setGoalsOpen(false); setGoalDraft(undefined); setPresenceOpen((open) => !open); }}>Presence</button>
++          <button
++            className="quiet-button tray-toggle"
++            type="button"
++            onClick={() => {
++              setPresenceOpen(false);
++              setMicroOpen(true);
++              void window.localIntelligence?.presence?.hideToTray?.();
++            }}
++          >
++            Tray
++          </button>
+           <ModelInspector catalog={catalog} selectedRoute={selectedRoute} onSelect={(route) => void chooseModel(route)}
+             defaultRoute={typeof settings.default_model === "string" ? settings.default_model : undefined}
+             generation={{ state: generation.state, actualModel: generation.actualModel, usage: generation.usage, sources: generation.sources, telemetry: generation.telemetry }}
+@@ -334,6 +502,11 @@ export default function App() {
+               online={connection.phase === "online"}
+               connectionLabel={connection.phase === "online" ? "Online" : connection.phase === "checking" ? "Checking" : "Offline"}
+               initialState={connection.phase === "offline" ? "offline" : switchingModel ? "model_loading" : "idle"}
++              onTranscript={(text) => { void sendMessage(text, []); }}
++              replyText={generation.text}
++              dialogue={dialogue}
++              route={selectedRoute}
++              displayName={selectedModel?.display_name}
+             />
+           ) : goalsOpen ? <GoalsPanel key={JSON.stringify(goalDraft)} initial={goalDraft} projectRoot={project && project !== "NOT_CHECKED" && typeof project.root === "string" ? project.root : undefined} onClose={() => { setGoalsOpen(false); setGoalDraft(undefined); }} /> : connection.phase === "offline" ? (
+             <section className="offline-state" aria-live="polite">
+@@ -362,11 +535,20 @@ export default function App() {
+           <Composer conversationId={activeId} selectedModel={selectedModel} busy={busy || connection.phase !== "online"} onSend={sendMessage} />
+           <p>Enter to send · Shift+Enter for a new line · Esc to stop · /ask for verified project context · /scan for scoped work</p>
+         </footer>}
+-        {!goalsOpen && !presenceOpen && (
++        {!goalsOpen && !presenceOpen && !microOpen && (
+           <HerizonCompanion
+             online={connection.phase === "online"}
+             state={switchingModel ? "model_loading" : ["generating", "reasoning", "loading"].includes(generation.state) ? "reasoning" : "idle"}
+             onOpen={() => { setGoalsOpen(false); setPresenceOpen(true); }}
++            onUndock={() => {
++              setMicroOpen(true);
++              setPresenceOpen(false);
++              void window.localIntelligence?.presence?.micro?.();
++            }}
++            onTranscript={(text) => { void sendMessage(text, []); }}
++            replyText={generation.text}
++            route={selectedRoute}
++            displayName={selectedModel?.display_name}
+           />
+         )}
+       </section>
+diff --git a/desktop/src/renderer/features/presence/AvatarStage.tsx b/desktop/src/renderer/features/presence/AvatarStage.tsx
+index 9f277b3..915208c 100644
+--- a/desktop/src/renderer/features/presence/AvatarStage.tsx
++++ b/desktop/src/renderer/features/presence/AvatarStage.tsx
+@@ -1,6 +1,5 @@
+-import { useEffect, useState } from "react";
++import { useEffect, useId, useRef, useState, type MouseEvent } from "react";
+ import {
+-  idleBreathScale,
+   presenceStateLabel,
+   speakingEnvelope,
+   type PresenceEmbodiment,
+@@ -12,15 +11,23 @@ export default function AvatarStage({
+   embodiment,
+   audioEnvelope,
+   reducedMotion = false,
+-  compact = false
++  compact = false,
++  accent = "solo",
++  labelName = "Herizon"
+ }: {
+   state: PresenceState;
+   embodiment: PresenceEmbodiment;
+   audioEnvelope?: number;
+   reducedMotion?: boolean;
+   compact?: boolean;
++  accent?: "solo" | "lead" | "review" | "scout";
++  labelName?: string;
+ }) {
++  const uid = useId().replace(/:/g, "");
++  const stageRef = useRef<HTMLDivElement>(null);
+   const [tick, setTick] = useState(0);
++  const [nod, setNod] = useState(false);
++
+   useEffect(() => {
+     if (reducedMotion) return;
+     let raf = 0;
+@@ -32,32 +39,63 @@ export default function AvatarStage({
+     return () => cancelAnimationFrame(raf);
+   }, [reducedMotion]);
+ 
+-  const breath = reducedMotion ? 1 : idleBreathScale(tick);
+   const speak = typeof audioEnvelope === "number"
+     ? audioEnvelope
+     : state === "speaking" && !reducedMotion
+       ? speakingEnvelope(tick)
+       : 0;
+-  const listen = state === "listening" && !reducedMotion ? 0.35 + Math.sin(tick / 180) * 0.15 : 0;
++  const listen = state === "listening" && !reducedMotion ? 0.4 + Math.sin(tick / 160) * 0.18 : 0;
+   const label = presenceStateLabel(state);
+   const modeClass = embodiment === "luminous-core" ? "avatar-luminous" : "avatar-bust";
+-  const visorOpen = 4 + speak * 14;
+-  const eyeGlow = 0.55 + listen + speak * 0.35;
++  const eyeGlow = 0.55 + listen + speak * 0.4;
++  const mouthOpen = speak > 0.04;
++  const visorOpen = mouthOpen ? 6 + speak * 14 : 2;
++  const blink = !reducedMotion && Math.sin(tick / 900) > 0.97 ? 0.12 : 1;
++
++  const look = (event: MouseEvent<HTMLDivElement>) => {
++    if (compact || reducedMotion || !stageRef.current) return;
++    const box = stageRef.current.getBoundingClientRect();
++    const nx = ((event.clientX - box.left) / Math.max(1, box.width)) * 2 - 1;
++    const ny = ((event.clientY - box.top) / Math.max(1, box.height)) * 2 - 1;
++    stageRef.current.style.setProperty("--look-x", nx.toFixed(3));
++    stageRef.current.style.setProperty("--look-y", ny.toFixed(3));
++  };
++
++  const resetLook = () => {
++    if (!stageRef.current) return;
++    stageRef.current.style.setProperty("--look-x", "0");
++    stageRef.current.style.setProperty("--look-y", "0");
++  };
++
++  const greet = () => {
++    if (compact || reducedMotion) return;
++    setNod(true);
++    window.setTimeout(() => setNod(false), 480);
++  };
+ 
+   return (
+     <div
+-      className={`avatar-stage ${modeClass} avatar-state-${state}${compact ? " avatar-compact" : ""}`}
++      ref={stageRef}
++      className={`avatar-stage avatar-accent-${accent} ${modeClass} avatar-state-${state}${compact ? " avatar-compact" : ""}${reducedMotion ? " avatar-reduced" : ""}${nod ? " avatar-nod" : ""}`}
+       data-embodiment={embodiment}
+       data-presence-state={state}
+-      aria-label={`Herizon presence, ${label}`}
++      data-testid={compact ? "avatar-stage-compact" : "avatar-stage"}
++      aria-label={`${labelName} presence, ${label}. Click to greet.`}
+       role="img"
++      onMouseMove={look}
++      onMouseLeave={resetLook}
++      onClick={greet}
+     >
+       <div className="avatar-glow" aria-hidden="true" />
++      {!compact && embodiment !== "luminous-core" && (
++        <div className="herizon-motes" aria-hidden="true">
++          <i /><i /><i /><i /><i /><i />
++        </div>
++      )}
+       {embodiment === "luminous-core" ? (
+         <div
+           className="luminous-core"
+           aria-hidden="true"
+-          style={{ transform: `scale(${breath + speak * 0.12})` }}
+           data-testid="luminous-core"
+         >
+           <span className="core-ring core-ring-outer" />
+@@ -65,69 +103,94 @@ export default function AvatarStage({
+           <span className="core-orb" style={{ opacity: 0.72 + speak * 0.28 }} />
+         </div>
+       ) : (
+-        <div
+-          className="bust-silhouette"
+-          aria-hidden="true"
+-          style={{ transform: `scale(${breath})` }}
+-          data-testid="bust-silhouette"
+-        >
+-          <svg viewBox="0 0 220 260" className="bust-svg" role="presentation">
++        <div className="bust-silhouette" aria-hidden="true" data-testid="bust-silhouette">
++          <svg viewBox="0 0 260 330" className="bust-svg" role="presentation">
+             <defs>
+-              <linearGradient id="herizonArmor" x1="0%" y1="0%" x2="0%" y2="100%">
+-                <stop offset="0%" stopColor="#1c3a44" />
+-                <stop offset="42%" stopColor="#0e1a22" />
+-                <stop offset="100%" stopColor="#070c10" />
++              <linearGradient id={`${uid}-shell`} x1="0%" y1="0%" x2="0%" y2="100%">
++                <stop offset="0%" stopColor="#1a4c58" />
++                <stop offset="38%" stopColor="#0c1d26" />
++                <stop offset="100%" stopColor="#05080c" />
++              </linearGradient>
++              <linearGradient id={`${uid}-plate`} x1="0%" y1="0%" x2="100%" y2="100%">
++                <stop offset="0%" stopColor="#2a6b76" />
++                <stop offset="55%" stopColor="#10242c" />
++                <stop offset="100%" stopColor="#071016" />
+               </linearGradient>
+-              <linearGradient id="herizonVisor" x1="0%" y1="0%" x2="100%" y2="0%">
+-                <stop offset="0%" stopColor="#0b3d44" />
+-                <stop offset="50%" stopColor="#62d4c7" />
+-                <stop offset="100%" stopColor="#0b3d44" />
++              <linearGradient id={`${uid}-visor`} x1="0%" y1="0%" x2="100%" y2="0%">
++                <stop offset="0%" stopColor="#08343c" />
++                <stop offset="35%" stopColor="currentColor" />
++                <stop offset="50%" stopColor="var(--accent-hot)" />
++                <stop offset="65%" stopColor="currentColor" />
++                <stop offset="100%" stopColor="#08343c" />
+               </linearGradient>
+-              <radialGradient id="herizonCore" cx="50%" cy="40%" r="50%">
+-                <stop offset="0%" stopColor="#dff7fb" />
+-                <stop offset="55%" stopColor="#62d4c7" />
+-                <stop offset="100%" stopColor="#14343c" />
++              <radialGradient id={`${uid}-core`} cx="50%" cy="40%" r="50%">
++                <stop offset="0%" stopColor="#f8fffd" />
++                <stop offset="45%" stopColor="currentColor" />
++                <stop offset="100%" stopColor="#12343c" />
+               </radialGradient>
+-              <filter id="herizonGlow" x="-20%" y="-20%" width="140%" height="140%">
+-                <feGaussianBlur stdDeviation="2.2" result="blur" />
++              <linearGradient id={`${uid}-fade`} x1="0%" y1="0%" x2="0%" y2="100%">
++                <stop offset="0%" stopColor="currentColor" stopOpacity="0.35" />
++                <stop offset="100%" stopColor="currentColor" stopOpacity="0" />
++              </linearGradient>
++              <filter id={`${uid}-glow`} x="-30%" y="-30%" width="160%" height="160%">
++                <feGaussianBlur stdDeviation="2.4" result="blur" />
+                 <feMerge>
+                   <feMergeNode in="blur" />
+                   <feMergeNode in="SourceGraphic" />
+                 </feMerge>
+               </filter>
++              <clipPath id={`${uid}-torso`}>
++                <path d="M42 318 C50 214 78 188 130 188 C182 188 210 214 218 318 Z" />
++              </clipPath>
+             </defs>
+-            <path
+-              d="M38 248 C44 168 72 148 110 148 C148 148 176 168 182 248 Z"
+-              fill="url(#herizonArmor)"
+-              stroke="#62d4c7"
+-              strokeOpacity="0.28"
+-              strokeWidth="1.4"
+-            />
+-            <path d="M62 176 H158" stroke="#f4b942" strokeWidth="2" strokeLinecap="round" opacity="0.85" />
+-            <path d="M78 188 v38 h28 M122 188 v38" stroke="#f1f5f7" strokeWidth="7" strokeLinecap="round" />
+-            <path
+-              d="M70 52 C74 28 90 16 110 16 C130 16 146 28 150 52 L158 92 C158 118 138 136 110 136 C82 136 62 118 62 92 Z"
+-              fill="url(#herizonArmor)"
+-              stroke="#62d4c7"
+-              strokeWidth="1.6"
+-            />
+-            <path d="M58 86 C78 78 142 78 162 86" fill="none" stroke="#62d4c7" strokeWidth="5" strokeLinecap="round" />
+-            <circle cx="164" cy="74" r="6" fill="#62d4c7" filter="url(#herizonGlow)" />
+-            <rect x="72" y="70" width="76" height="28" rx="8" fill="#051016" stroke="url(#herizonVisor)" strokeWidth="2" />
+-            <ellipse cx="92" cy="84" rx="7" ry="5" fill="#e8fffb" opacity={eyeGlow} data-testid="herizon-eye-left" />
+-            <ellipse cx="128" cy="84" rx="7" ry="5" fill="#e8fffb" opacity={eyeGlow} data-testid="herizon-eye-right" />
+-            <rect
+-              className="bust-mouth"
+-              x={110 - (8 + speak * 4)}
+-              y={108}
+-              width={16 + speak * 8}
+-              height={visorOpen}
+-              rx="3"
+-              fill="#62d4c7"
+-              opacity={0.8 + speak * 0.2}
+-              data-testid="viseme-mouth"
+-            />
+-            <circle cx="110" cy="200" r="11" fill="url(#herizonCore)" filter="url(#herizonGlow)" data-testid="bust-luminous-hint" />
++
++            <ellipse className="herizon-halo" cx="130" cy="118" rx="92" ry="92" fill="none" stroke="currentColor" strokeOpacity="0.18" strokeWidth="1.2" strokeDasharray="4 10" />
++            <ellipse className="herizon-halo herizon-halo-inner" cx="130" cy="118" rx="74" ry="74" fill="none" stroke="var(--accent-hot)" strokeOpacity="0.16" strokeWidth="0.8" strokeDasharray="2 14" />
++
++            <g className="herizon-torso">
++              <path d="M42 318 C50 214 78 188 130 188 C182 188 210 214 218 318 Z" fill={`url(#${uid}-shell)`} />
++              <g clipPath={`url(#${uid}-torso)`}>
++                <path className="herizon-scanlines" d="M40 210 H220 M40 226 H220 M40 242 H220 M40 258 H220 M40 274 H220 M40 290 H220 M40 306 H220" stroke={`url(#${uid}-fade)`} strokeWidth="1.1" />
++              </g>
++              <path d="M42 318 C50 214 78 188 130 188 C182 188 210 214 218 318 Z" fill="none" stroke="currentColor" strokeOpacity="0.35" strokeWidth="1.4" />
++              <path d="M78 214 C104 204 156 204 182 214" fill="none" stroke="var(--accent-hot)" strokeWidth="2" strokeLinecap="round" opacity="0.85" />
++              <path d="M96 236 C114 248 146 248 164 236" fill="none" stroke="currentColor" strokeWidth="1.2" opacity="0.45" />
++              <circle cx="130" cy="258" r={10 + speak * 4} fill={`url(#${uid}-core)`} filter={`url(#${uid}-glow)`} data-testid="bust-luminous-hint" />
++              <circle cx="130" cy="258" r={18 + speak * 6} fill="none" stroke="currentColor" strokeOpacity={0.25 + speak * 0.4} />
++            </g>
++
++            <path d="M54 196 L84 176 L176 176 L206 196 L176 206 L84 206 Z" fill={`url(#${uid}-plate)`} stroke="currentColor" strokeOpacity="0.45" strokeWidth="1.2" />
++            <path d="M88 182 H172" stroke="var(--accent-hot)" strokeWidth="1.1" opacity="0.55" />
++
++            <g className="herizon-look">
++              <path d="M78 54 C84 22 104 8 130 8 C156 8 176 22 182 54 L192 108 C192 146 166 168 130 168 C94 168 68 146 68 108 Z" fill={`url(#${uid}-shell)`} stroke="currentColor" strokeWidth="1.7" />
++              <path d="M92 38 C104 28 156 28 168 38" fill="none" stroke="var(--accent-hot)" strokeWidth="1.2" opacity="0.45" />
++              <path d="M70 98 C96 86 164 86 190 98" fill="none" stroke="currentColor" strokeWidth="6" strokeLinecap="round" opacity="0.55" />
++              <circle cx="196" cy="86" r="7" fill="currentColor" filter={`url(#${uid}-glow)`} />
++              <circle cx="196" cy="86" r="11" fill="none" stroke="var(--accent-hot)" strokeOpacity="0.5" />
++
++              <path d="M86 78 C110 68 150 68 174 78 L178 108 C178 124 158 136 130 136 C102 136 82 124 82 108 Z" fill="#041016" stroke={`url(#${uid}-visor)`} strokeWidth="2.2" />
++              <path className="herizon-scan" d="M90 96 H170" stroke="#e8fffb" strokeWidth="1.4" opacity={0.35 + listen * 0.4} />
++              <g className="herizon-eyes" style={{ transform: `scaleY(${blink})`, transformOrigin: "130px 102px" }}>
++                <ellipse cx={108 + speak} cy="102" rx="9" ry="7" fill="#e8fffb" opacity={eyeGlow} data-testid="herizon-eye-left" filter={`url(#${uid}-glow)`} />
++                <ellipse cx={152 - speak} cy="102" rx="9" ry="7" fill="#e8fffb" opacity={eyeGlow} data-testid="herizon-eye-right" filter={`url(#${uid}-glow)`} />
++                <circle cx={108 + speak} cy="102" r="2.2" fill="#062028" />
++                <circle cx={152 - speak} cy="102" r="2.2" fill="#062028" />
++              </g>
++              <rect
++                className="bust-mouth"
++                x={130 - (mouthOpen ? 9 + speak * 5 : 6)}
++                y={mouthOpen ? 142 : 148}
++                width={mouthOpen ? 18 + speak * 10 : 12}
++                height={visorOpen}
++                rx={mouthOpen ? 4 : 1}
++                fill="currentColor"
++                opacity={mouthOpen ? 0.78 + speak * 0.22 : 0.55}
++                data-testid="viseme-mouth"
++                data-mouth={mouthOpen ? "open" : "closed"}
++                filter={`url(#${uid}-glow)`}
++              />
++            </g>
+           </svg>
+         </div>
+       )}
+diff --git a/desktop/src/renderer/features/presence/HerizonCompanion.tsx b/desktop/src/renderer/features/presence/HerizonCompanion.tsx
+index ca5e695..f59f78f 100644
+--- a/desktop/src/renderer/features/presence/HerizonCompanion.tsx
++++ b/desktop/src/renderer/features/presence/HerizonCompanion.tsx
+@@ -1,30 +1,192 @@
+-import AvatarStage from "./AvatarStage";
++import { useEffect, useState } from "react";
++import TeamStage from "./TeamStage";
++import { useVoiceCapture } from "./useVoiceCapture";
++import { useVoiceOutput } from "./useVoiceOutput";
++import {
++  DISPLAY_ROSTER,
++  membersForDisplay,
++  readMiniAvatarPrefs,
++  recipeAvatarCount,
++  writeMiniAvatarPrefs,
++  type AvatarShowCount
++} from "./teamMembers";
+ import type { PresenceState } from "./presenceState";
+ 
+ export default function HerizonCompanion({
+   state = "idle",
+   online = true,
+-  onOpen
++  onOpen,
++  onTranscript,
++  onUndock,
++  undocked = false,
++  replyText = "",
++  route = "",
++  displayName = ""
+ }: {
+   state?: PresenceState;
+   online?: boolean;
+   onOpen(): void;
++  onTranscript?: (text: string) => void | Promise<void>;
++  onUndock?: () => void;
++  undocked?: boolean;
++  replyText?: string;
++  route?: string;
++  displayName?: string;
+ }) {
++  const voice = useVoiceCapture({ onTranscript });
++  const output = useVoiceOutput();
++  const [draft, setDraft] = useState("");
++  const recipeCount = recipeAvatarCount(route, displayName);
++  const prefs = undocked ? readMiniAvatarPrefs() : { count: 1 as AvatarShowCount, selectedId: "lead" };
++  const [count, setCount] = useState<AvatarShowCount>(undocked ? recipeCount : 1);
++  const [selectedId, setSelectedId] = useState(prefs.selectedId);
++  useEffect(() => {
++    setCount(recipeCount);
++    if (undocked) writeMiniAvatarPrefs(recipeCount, selectedId);
++  }, [recipeCount, undocked]);
++  const displayMembers = undocked ? membersForDisplay(count, selectedId) : undefined;
++  const avatarState: PresenceState = !online
++    ? "offline"
++    : voice.status === "transcribing"
++      ? "reasoning"
++      : voice.micOn
++        ? "listening"
++        : output.speaking
++          ? "speaking"
++          : state;
++  const teamMode = Boolean(undocked && (displayMembers?.length ?? 1) > 1);
++  useEffect(() => {
++    if (voice.heard.trim()) setDraft(voice.heard.trim());
++  }, [voice.heard]);
++  const typePlaceholder = voice.status === "transcribing"
++    ? "Transcribing…"
++    : voice.micOn
++      ? (voice.capturedMs > 120 ? `Hearing… ${(voice.capturedMs / 1000).toFixed(1)}s` : "Listening…")
++      : "Type…";
++  const workLabel = !online
++    ? "Offline"
++    : voice.status === "transcribing" || avatarState === "reasoning" || avatarState === "model_loading"
++      ? "Working"
++      : voice.micOn || avatarState === "listening"
++        ? "Listening"
++        : output.speaking || avatarState === "speaking"
++          ? "Speaking"
++          : "Idle";
++
++  const sendDraft = () => {
++    const text = draft.trim();
++    if (!text) return;
++    setDraft("");
++    void onTranscript?.(text);
++  };
++
++  const setShow = (next: AvatarShowCount) => {
++    setCount(next);
++    writeMiniAvatarPrefs(next, selectedId);
++  };
++
++  const setSelected = (id: string) => {
++    setSelectedId(id);
++    writeMiniAvatarPrefs(count, id);
++  };
++
+   return (
+-    <button
+-      type="button"
+-      className="herizon-companion"
+-      data-testid="herizon-companion"
+-      aria-label="Open Herizon presence"
+-      onClick={onOpen}
+-    >
+-      <AvatarStage
+-        state={online ? state : "offline"}
+-        embodiment="bust"
+-        compact
+-        reducedMotion={false}
+-      />
+-      <span className="herizon-companion-name">Herizon</span>
+-    </button>
++    <div className={`herizon-companion${undocked ? " herizon-companion-undocked" : ""}`} data-testid="herizon-companion">
++      <button
++        type="button"
++        className="herizon-companion-open"
++        aria-label={undocked ? "Open full Herizon presence" : "Undock Herizon micro window"}
++        onClick={undocked ? onOpen : () => { (onUndock ?? onOpen)(); }}
++      >
++        <TeamStage
++          route={route}
++          displayName={displayName}
++          state={avatarState}
++          compact={true}
++          replyText={replyText}
++          members={displayMembers}
++          showSlotBubbles={teamMode}
++          speakingRole={output.speaking ? output.speakRole : undefined}
++        />
++        {voice.micOn && (
++          <span className="herizon-companion-level" aria-hidden="true">
++            <i style={{ transform: `scaleY(${Math.min(1, 0.2 + voice.level * 8)})` }} />
++            <i style={{ transform: `scaleY(${Math.min(1, 0.15 + voice.level * 12)})` }} />
++            <i style={{ transform: `scaleY(${Math.min(1, 0.2 + voice.level * 8)})` }} />
++          </span>
++        )}
++      </button>
++      {undocked && (
++        <div className="herizon-avatar-picker" data-testid="herizon-avatar-picker" role="group" aria-label="Avatars to show">
++          {([1, 2, 3] as const).filter((value) => value <= recipeCount).map((value) => (
++            <button
++              key={value}
++              type="button"
++              aria-pressed={count === value}
++              data-testid={`herizon-avatar-count-${value}`}
++              onClick={() => setShow(value)}
++            >
++              {value}
++            </button>
++          ))}
++          {count === 1 && (
++            <select
++              aria-label="Which avatar"
++              data-testid="herizon-avatar-select"
++              value={selectedId}
++              onChange={(event) => setSelected(event.target.value)}
++            >
++              {DISPLAY_ROSTER.slice(0, recipeCount).map((member) => (
++                <option key={member.id} value={member.id}>{member.name}</option>
++              ))}
++            </select>
++          )}
++        </div>
++      )}
++      <form
++        className="herizon-companion-compose"
++        onSubmit={(event) => {
++          event.preventDefault();
++          sendDraft();
++        }}
++      >
++        <input
++          data-testid="herizon-companion-input"
++          aria-label="Message Herizon"
++          placeholder={typePlaceholder}
++          value={draft}
++          onChange={(event) => setDraft(event.target.value)}
++        />
++      </form>
++      <div className="herizon-companion-actions">
++        <button
++          type="button"
++          className={`herizon-companion-mic${voice.micOn ? " av-on" : " av-off"}`}
++          data-testid="herizon-companion-mic"
++          aria-pressed={voice.micOn}
++          aria-label={voice.micOn ? "Mic on" : "Mic off"}
++          onClick={(event) => {
++            event.stopPropagation();
++            voice.toggleMic();
++          }}
++        >
++          Mic {voice.micOn ? "on" : "off"}
++        </button>
++        <button
++          type="button"
++          className={output.voiceOn ? "av-on" : "av-off"}
++          data-testid="herizon-companion-voice"
++          aria-pressed={output.voiceOn}
++          onClick={() => output.setVoiceOn(!output.voiceOn)}
++        >
++          {output.voiceOn ? "Voice" : "Text"}
++        </button>
++      </div>
++      <button type="button" data-testid="herizon-companion-stop" onClick={output.stopTalking}>
++        Stop talking
++      </button>
++      <p className="herizon-companion-status" data-testid="herizon-companion-status">{workLabel}</p>
++      {voice.error && <p className="herizon-companion-error" role="status">{voice.error}</p>}
++    </div>
+   );
+ }
+diff --git a/desktop/src/renderer/features/presence/PresencePanel.tsx b/desktop/src/renderer/features/presence/PresencePanel.tsx
+index a5f931c..5574847 100644
+--- a/desktop/src/renderer/features/presence/PresencePanel.tsx
++++ b/desktop/src/renderer/features/presence/PresencePanel.tsx
+@@ -1,7 +1,9 @@
+ import { useCallback, useEffect, useMemo, useState } from "react";
+-import AvatarStage from "./AvatarStage";
++import TeamStage from "./TeamStage";
++import DialogueStage, { type DialogueTurn } from "./DialogueStage";
+ import DisplayPicker from "./DisplayPicker";
+-import HerizonLogo from "./HerizonLogo";
++import { useVoiceCapture } from "./useVoiceCapture";
++import { useVoiceOutput } from "./useVoiceOutput";
+ import {
+   applyBargeIn,
+   DEFAULT_PRESENCE_RUNTIME,
+@@ -27,7 +29,13 @@ export default function PresencePanel({
+   online = true,
+   connectionLabel,
+   forceReducedLoad = false,
+-  reducedMotion = false
++  reducedMotion = false,
++  detached = false,
++  onTranscript,
++  replyText,
++  dialogue = [],
++  route = "",
++  displayName = ""
+ }: {
+   onClose(): void;
+   initialState?: PresenceState;
+@@ -36,7 +44,15 @@ export default function PresencePanel({
+   connectionLabel?: string;
+   forceReducedLoad?: boolean;
+   reducedMotion?: boolean;
++  detached?: boolean;
++  onTranscript?: (text: string) => void | Promise<void>;
++  replyText?: string;
++  dialogue?: DialogueTurn[];
++  route?: string;
++  displayName?: string;
+ }) {
++  const voice = useVoiceCapture({ onTranscript });
++  const output = useVoiceOutput();
+   const preferredEmbodiment: PresenceEmbodiment = forceReducedLoad ? "luminous-core" : "bust";
+   const [runtime, setRuntime] = useState<PresenceRuntime>(() => ({
+     ...DEFAULT_PRESENCE_RUNTIME,
+@@ -47,10 +63,9 @@ export default function PresencePanel({
+     muted: initialState === "muted"
+   }));
+   const [clock, setClock] = useState(() => formatLocalTime(new Date()));
+-  const [micOn, setMicOn] = useState(initialState !== "muted");
+-  const [speakerOn, setSpeakerOn] = useState(true);
+   const [showPicker, setShowPicker] = useState(false);
+   const [displayMeta, setDisplayMeta] = useState({ restored: false, reason: "none-saved" });
++  const [draft, setDraft] = useState("");
+ 
+   useEffect(() => {
+     const timer = window.setInterval(() => setClock(formatLocalTime(new Date())), 1000);
+@@ -61,7 +76,9 @@ export default function PresencePanel({
+     setRuntime((current) => ({
+       ...current,
+       online,
+-      state: !online && current.state !== "offline" && current.state !== "failed" ? "offline" : current.state
++      state: !online
++        ? (current.state === "failed" ? current.state : "offline")
++        : current.state === "offline" ? "idle" : current.state
+     }));
+   }, [online]);
+ 
+@@ -89,7 +106,23 @@ export default function PresencePanel({
+     }));
+   };
+ 
++  useEffect(() => {
++    if (output.speaking) {
++      setState("speaking");
++      return;
++    }
++    if (replyText) {
++      setState("idle");
++      return;
++    }
++    if (!voice.micOn) return;
++    if (voice.status === "listening") setState("listening");
++    else if (voice.status === "transcribing") setState("reasoning");
++    else if (voice.status === "error") setState("failed");
++  }, [voice.micOn, voice.status, replyText, output.speaking]);
++
+   const bargeIn = () => {
++    output.stopTalking();
+     setRuntime((current) => {
+       const next = applyBargeIn(current);
+       if (!tasksUnchangedByBargeIn(current.tasks, next.tasks)) {
+@@ -97,7 +130,7 @@ export default function PresencePanel({
+       }
+       return next;
+     });
+-    setMicOn(true);
++    if (!voice.micOn && window.localIntelligence?.voice?.transcribe) voice.toggleMic();
+   };
+ 
+   const onDisplaySelect = useCallback((display: PresenceDisplayInfo | null, meta: { restored: boolean; reason: string }) => {
+@@ -117,57 +150,89 @@ export default function PresencePanel({
+   const linkLabel = connectionLabel
+     ?? (runtime.online ? "Online" : "Offline");
+ 
++  const turns = useMemo(() => {
++    const next = dialogue.slice(-8);
++    if (voice.heard && !next.some((turn) => turn.role === "user" && turn.text === voice.heard)) {
++      next.push({ id: "heard", role: "user", text: voice.heard, live: true });
++    }
++    if (replyText) {
++      const last = next.at(-1);
++      if (last?.role === "assistant") {
++        next[next.length - 1] = { ...last, text: replyText, live: true };
++      } else {
++        next.push({ id: "live-reply", role: "assistant", text: replyText, live: true });
++      }
++    }
++    return next;
++  }, [dialogue, voice.heard, replyText]);
++
+   return (
+     <section className="presence-panel" aria-label="Herizon presence">
+       <header className="presence-top-strip">
+         <div className="presence-identity">
+-          <HerizonLogo size={32} />
+           <div>
+             <strong>Herizon</strong>
+-            <span className="presence-identity-sub">Local presence · private desktop</span>
++            <span className="presence-identity-sub">Local presence</span>
+           </div>
+         </div>
+-        <time className="presence-clock" dateTime={new Date().toISOString()} data-testid="presence-local-time">{clock}</time>
+-        <span
+-          className={`presence-link presence-link-${runtime.online ? "online" : "offline"}`}
+-          data-testid="presence-online"
+-          role="status"
++        <div className="presence-meta">
++          <time className="presence-clock" dateTime={new Date().toISOString()} data-testid="presence-local-time">{clock}</time>
++          <span
++            className={`presence-link presence-link-${runtime.online ? "online" : "offline"}`}
++            data-testid="presence-online"
++            role="status"
++          >
++            {linkLabel}
++          </span>
++        </div>
++        <div
++          className={`presence-toolbar${detached ? " presence-toolbar-detached" : ""}`}
++          data-testid="presence-toolbar"
++          role="toolbar"
++          aria-label="Presence controls"
+         >
+-          {linkLabel}
+-        </span>
+-        <div className="presence-av-toggles">
+           <button
+             type="button"
+-            aria-pressed={micOn}
+-            className={micOn ? "av-on" : "av-off"}
+-            onClick={() => {
+-              setMicOn((value) => !value);
+-              setState(micOn ? "muted" : "listening");
+-            }}
++            aria-pressed={voice.micOn}
++            className={voice.micOn ? "av-on" : "av-off"}
++            data-testid="presence-mic"
++            onClick={voice.toggleMic}
+           >
+-            Mic {micOn ? "on" : "off"}
++            Mic {voice.micOn ? "on" : "off"}
+           </button>
+           <button
+             type="button"
+-            aria-pressed={speakerOn}
+-            className={speakerOn ? "av-on" : "av-off"}
+-            onClick={() => setSpeakerOn((value) => !value)}
++            aria-pressed={output.voiceOn}
++            className={output.voiceOn ? "av-on" : "av-off"}
++            data-testid="presence-voice-output"
++            onClick={() => output.setVoiceOn(!output.voiceOn)}
+           >
+-            Speaker {speakerOn ? "on" : "off"}
++            {output.voiceOn ? "Voice" : "Text"}
+           </button>
+-        </div>
+-        <div className="presence-top-actions">
+-          <button type="button" className="quiet-button" onClick={() => setShowPicker((open) => !open)}>
+-            {showPicker ? "Hide monitors" : "Monitors"}
++          <button type="button" data-testid="presence-stop-talking" onClick={output.stopTalking}>
++            Stop talking
+           </button>
+-          <button
+-            type="button"
+-            data-testid="presence-detach"
+-            onClick={() => { void window.localIntelligence?.presence?.detach?.(); onClose(); }}
+-          >
+-            Pop out
++          <button type="button" aria-pressed={showPicker} onClick={() => setShowPicker((open) => !open)}>
++            Monitors
+           </button>
+-          <button type="button" onClick={onClose}>Back to chat</button>
++          {detached ? (
++            <button
++              type="button"
++              data-testid="presence-attach"
++              onClick={() => { void window.localIntelligence?.presence?.attach?.(); }}
++            >
++              Pop in
++            </button>
++          ) : (
++            <button
++              type="button"
++              data-testid="presence-detach"
++              onClick={() => { void window.localIntelligence?.presence?.detach?.(); onClose(); }}
++            >
++              Pop out
++            </button>
++          )}
++          {!detached && <button type="button" onClick={onClose}>Back to chat</button>}
+         </div>
+       </header>
+ 
+@@ -190,18 +255,56 @@ export default function PresencePanel({
+         <p className="presence-state-chip" data-testid="presence-state-chip">
+           State: {presenceStateLabel(runtime.state)}
+         </p>
+-        <button type="button" className="barge-in" data-testid="barge-in" onClick={bargeIn}>
+-          Barge in
++        <button
++          type="button"
++          className="barge-in"
++          data-testid="barge-in"
++          title="Cut Herizon off and listen. Does not cancel queued work."
++          aria-label="Interrupt Herizon and listen"
++          onClick={bargeIn}
++        >
++          Interrupt
+         </button>
+       </aside>
+ 
+       <div className="presence-center">
+-        <AvatarStage
+-          state={runtime.state}
+-          embodiment={runtime.embodiment}
+-          audioEnvelope={runtime.state === "speaking" ? runtime.audioEnvelope || undefined : 0}
+-          reducedMotion={reducedMotion}
+-        />
++        <DialogueStage
++          split
++          turns={turns}
++          liveCaption={(
++            <div className="speech-live" data-testid="speech-live">
++              <span className="speech-live-meter" aria-hidden="true">
++                <i style={{ transform: `scaleY(${Math.min(1, 0.15 + voice.level * 16)})` }} />
++                <i style={{ transform: `scaleY(${Math.min(1, 0.12 + voice.level * 22)})` }} />
++                <i style={{ transform: `scaleY(${Math.min(1, 0.15 + voice.level * 16)})` }} />
++                <i style={{ transform: `scaleY(${Math.min(1, 0.1 + voice.level * 20)})` }} />
++              </span>
++              <p>
++                {!voice.micOn
++                  ? "Mic off — type below or turn Mic on"
++                  : voice.status === "transcribing"
++                    ? "Transcribing what you said…"
++                    : voice.error
++                      ? voice.error
++                      : voice.heard
++                        ? voice.heard
++                        : voice.capturedMs > 120
++                          ? `Hearing you… ${(voice.capturedMs / 1000).toFixed(1)}s`
++                          : "Mic live — speak now"}
++              </p>
++            </div>
++          )}
++        >
++          <TeamStage
++            route={route}
++            displayName={displayName}
++            state={output.speaking ? "speaking" : runtime.state}
++            speakingRole={output.speaking ? output.speakRole : undefined}
++            embodiment={runtime.embodiment}
++            reducedMotion={reducedMotion}
++            replyText={replyText}
++          />
++        </DialogueStage>
+         {showPicker && (
+           <DisplayPicker
+             selectedId={runtime.selectedDisplayId}
+@@ -224,16 +327,43 @@ export default function PresencePanel({
+         </div>
+       </aside>
+ 
+-      <footer className="presence-subtitles" aria-live="polite" data-testid="presence-subtitles">
+-        {runtime.subtitle || (
+-          runtime.state === "speaking"
+-            ? "Speaking…"
+-            : runtime.state === "listening"
+-              ? "Listening…"
+-              : runtime.state === "reasoning"
+-                ? "Reasoning…"
+-                : "—"
+-        )}
++      <footer className="presence-dock">
++        <p className="presence-subtitles" aria-live="polite" data-testid="presence-subtitles">
++          {voice.error
++            ? voice.error
++            : voice.micOn && voice.status === "listening"
++              ? "Listening — speak, then pause or click Mic off to send"
++              : replyText
++                ? replyText
++                : voice.heard
++                  ? `Heard: ${voice.heard}`
++                  : runtime.subtitle || (
++                    runtime.state === "speaking"
++                      ? "Speaking…"
++                      : runtime.state === "reasoning"
++                        ? "Transcribing…"
++                        : "Type below or turn the mic on"
++                  )}
++        </p>
++        <form
++          className="presence-compose"
++          onSubmit={(event) => {
++            event.preventDefault();
++            const text = draft.trim();
++            if (!text) return;
++            setDraft("");
++            void onTranscript?.(text);
++          }}
++        >
++          <input
++            data-testid="presence-compose-input"
++            aria-label="Message Herizon"
++            placeholder="Type to Herizon…"
++            value={draft}
++            onChange={(event) => setDraft(event.target.value)}
++          />
++          <button type="submit" data-testid="presence-compose-send">Send</button>
++        </form>
+       </footer>
+     </section>
+   );
+diff --git a/desktop/src/renderer/features/presence/presence.css b/desktop/src/renderer/features/presence/presence.css
+index bb079e0..4d8c118 100644
+--- a/desktop/src/renderer/features/presence/presence.css
++++ b/desktop/src/renderer/features/presence/presence.css
+@@ -1,24 +1,34 @@
+ .presence-panel {
+   display: grid;
+-  grid-template-columns: minmax(180px, 240px) minmax(0, 1fr) minmax(180px, 240px);
+-  grid-template-rows: auto minmax(0, 1fr) auto;
++  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
++  grid-template-rows: auto minmax(0, 1fr) minmax(120px, 28%) auto;
++  grid-template-areas:
++    "header header"
++    "stage stage"
++    "left right"
++    "footer footer";
+   gap: 0;
+   width: 100%;
+-  max-width: 1200px;
+-  margin: 0 auto;
+-  min-height: min(70vh, 720px);
+-  border: 1px solid var(--rule);
+-  border-radius: 12px;
++  max-width: none;
++  margin: 0;
++  min-width: 0;
++  min-height: 100%;
++  height: 100%;
++  border: 0;
++  border-radius: 0;
+   background: color-mix(in srgb, var(--graphite) 88%, #000);
+   overflow: hidden;
+ }
+ 
+ .presence-top-strip {
+-  grid-column: 1 / -1;
+-  display: flex;
+-  flex-wrap: wrap;
++  grid-area: header;
++  display: grid;
++  grid-template-columns: minmax(0, 1fr) auto;
++  grid-template-areas:
++    "identity meta"
++    "toolbar toolbar";
+   align-items: center;
+-  gap: 12px 18px;
++  gap: 10px 12px;
+   padding: 12px 16px;
+   border-bottom: 1px solid var(--rule);
+   background: var(--ink);
+@@ -29,6 +39,29 @@
+   align-items: center;
+   gap: 10px;
+   min-width: 0;
++  grid-area: identity;
++}
++
++.presence-meta {
++  grid-area: meta;
++  display: flex;
++  align-items: center;
++  gap: 8px;
++  flex-shrink: 0;
++}
++
++.presence-clock {
++  color: var(--frost);
++  font: 12px var(--font-code);
++  white-space: nowrap;
++}
++
++.presence-link {
++  padding: 3px 8px;
++  border-radius: 999px;
++  font-size: 11px;
++  border: 1px solid var(--rule);
++  white-space: nowrap;
+ }
+ 
+ .presence-identity strong {
+@@ -56,18 +89,6 @@
+   box-shadow: 0 0 18px color-mix(in srgb, var(--mineral) 35%, transparent);
+ }
+ 
+-.presence-clock {
+-  color: var(--frost);
+-  font: 12px var(--font-code);
+-}
+-
+-.presence-link {
+-  padding: 3px 8px;
+-  border-radius: 999px;
+-  font-size: 11px;
+-  border: 1px solid var(--rule);
+-}
+-
+ .presence-link-online {
+   color: var(--healthy);
+   border-color: color-mix(in srgb, var(--healthy) 40%, var(--rule));
+@@ -78,8 +99,6 @@
+   border-color: color-mix(in srgb, var(--danger) 40%, var(--rule));
+ }
+ 
+-.presence-av-toggles,
+-.presence-top-actions,
+ .display-picker-actions {
+   display: flex;
+   flex-wrap: wrap;
+@@ -87,16 +106,49 @@
+   margin-left: auto;
+ }
+ 
+-.presence-top-strip button,
++.presence-toolbar {
++  grid-area: toolbar;
++  display: grid;
++  grid-template-columns: repeat(2, minmax(0, 1fr));
++  gap: 8px;
++  width: 100%;
++  margin: 0;
++}
++
++.presence-toolbar button {
++  box-sizing: border-box;
++  width: 100%;
++  height: 38px;
++  min-width: 0;
++  min-height: 38px;
++  padding: 0 10px;
++  display: inline-flex;
++  align-items: center;
++  justify-content: center;
++  border: 1px solid var(--rule);
++  border-radius: 8px;
++  background: var(--elevated);
++  color: var(--frost);
++  cursor: pointer;
++  font-size: 13px;
++  line-height: 1;
++  white-space: nowrap;
++}
++
+ .display-picker button,
+ .presence-left-rail button {
+-  padding: 7px 11px;
++  box-sizing: border-box;
++  min-width: 7.25rem;
++  min-height: 34px;
++  padding: 0 12px;
+   border: 1px solid var(--rule);
+-  border-radius: 6px;
++  border-radius: 8px;
+   background: var(--elevated);
+   color: var(--frost);
+   cursor: pointer;
+   font-size: 12px;
++  line-height: 1;
++  white-space: nowrap;
+ }
+ 
+ .presence-top-strip button:disabled,
+@@ -116,15 +168,20 @@
+ 
+ .presence-left-rail,
+ .presence-right-rail {
+-  padding: 16px 14px;
+-  border-right: 1px solid var(--rule);
++  padding: 12px 14px;
++  min-width: 0;
+   min-height: 0;
+   overflow: auto;
++  border-top: 1px solid var(--rule);
++}
++
++.presence-left-rail {
++  grid-area: left;
++  border-right: 1px solid var(--rule);
+ }
+ 
+ .presence-right-rail {
+-  border-right: 0;
+-  border-left: 1px solid var(--rule);
++  grid-area: right;
+ }
+ 
+ .presence-left-rail h2,
+@@ -199,24 +256,192 @@
+ }
+ 
+ .presence-center {
++  grid-area: stage;
+   display: flex;
+   flex-direction: column;
+-  align-items: center;
+-  justify-content: center;
+-  gap: 16px;
+-  padding: 24px 16px;
++  align-items: stretch;
++  justify-content: stretch;
++  gap: 12px;
++  padding: 8px 12px;
+   min-width: 0;
++  min-height: 0;
++  overflow: hidden;
+   background:
+-    radial-gradient(ellipse at 50% 42%, color-mix(in srgb, var(--mineral) 12%, transparent), transparent 58%),
++    radial-gradient(ellipse at 50% 46%, color-mix(in srgb, var(--mineral) 16%, transparent), transparent 62%),
+     var(--ink);
+ }
+ 
++.presence-stage {
++  position: relative;
++  flex: 1;
++  display: grid;
++  place-items: center;
++  min-width: 0;
++  min-height: 0;
++  width: 100%;
++  overflow: hidden;
++}
++
++.presence-stage-split {
++  display: grid;
++  grid-template-columns: minmax(180px, 0.85fr) minmax(240px, 1.2fr);
++  align-items: stretch;
++  gap: 8px 16px;
++  place-items: stretch;
++}
++
++.dialogue-avatar {
++  position: relative;
++  z-index: 1;
++  display: grid;
++  place-items: center;
++  min-width: 0;
++}
++
++.dialogue-rail {
++  display: grid;
++  grid-template-rows: minmax(0, 1fr) auto minmax(0, 1fr);
++  min-width: 0;
++  min-height: 0;
++  gap: 10px;
++  padding: 4px 8px 4px 0;
++}
++
++.dialogue-col {
++  list-style: none;
++  margin: 0;
++  padding: 0;
++  display: flex;
++  flex-direction: column;
++  gap: 10px;
++  min-width: 0;
++  overflow: auto;
++}
++
++.presence-stage-split .dialogue-herizon {
++  justify-content: flex-start;
++  align-items: stretch;
++}
++
++.presence-stage-split .dialogue-you {
++  justify-content: flex-end;
++  align-items: stretch;
++}
++
++.speech-live {
++  display: grid;
++  grid-template-columns: auto minmax(0, 1fr);
++  align-items: center;
++  gap: 10px;
++  padding: 8px 10px;
++  border: 1px solid color-mix(in srgb, var(--mineral) 35%, var(--rule));
++  border-radius: 10px;
++  background: color-mix(in srgb, var(--ink) 70%, var(--graphite));
++}
++
++.speech-live p {
++  margin: 0;
++  min-width: 0;
++  color: var(--frost);
++  font-size: 13px;
++  line-height: 1.4;
++  overflow-wrap: anywhere;
++}
++
++.speech-live-meter {
++  display: flex;
++  align-items: flex-end;
++  gap: 3px;
++  height: 22px;
++}
++
++.speech-live-meter i {
++  display: block;
++  width: 4px;
++  height: 22px;
++  border-radius: 2px;
++  background: var(--mineral);
++  transform-origin: bottom;
++  opacity: 0.85;
++}
++
++.dialogue-bubble {
++  max-width: 100%;
++  padding: 10px 12px;
++  border-radius: 14px;
++  border: 1px solid color-mix(in srgb, var(--mineral) 28%, var(--rule));
++  background: color-mix(in srgb, var(--graphite) 82%, #000);
++  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
++}
++
++.dialogue-assistant {
++  border-bottom-right-radius: 4px;
++}
++
++.dialogue-user {
++  border-bottom-left-radius: 4px;
++  border-color: color-mix(in srgb, var(--frost) 18%, var(--rule));
++}
++
++.dialogue-live {
++  box-shadow: 0 0 18px color-mix(in srgb, var(--mineral) 28%, transparent);
++}
++
++.dialogue-who {
++  display: block;
++  margin-bottom: 4px;
++  font-size: 10px;
++  letter-spacing: 0.12em;
++  text-transform: uppercase;
++  color: var(--mineral);
++}
++
++.dialogue-user .dialogue-who { color: var(--muted); }
++
++.dialogue-bubble p {
++  margin: 0;
++  font-size: 13px;
++  line-height: 1.45;
++  overflow-wrap: anywhere;
++  color: var(--frost);
++}
++
++.dialogue-empty {
++  color: var(--muted);
++  font-size: 12px;
++  line-height: 1.4;
++  opacity: 0.8;
++}
++
+ .avatar-stage {
+   position: relative;
+   width: min(100%, 280px);
+   display: grid;
+   justify-items: center;
++  gap: 10px;
++  cursor: pointer;
++  color: var(--mineral);
++  --accent-hot: #f4b942;
++  --look-x: 0;
++  --look-y: 0;
++}
++.avatar-stage.avatar-accent-lead { --mineral: #3b82f6; --accent-hot: #93c5fd; color: #3b82f6; }
++.avatar-stage.avatar-accent-review { --mineral: #5b21b6; --accent-hot: #c4b5fd; color: #5b21b6; }
++.avatar-stage.avatar-accent-scout { --mineral: #0e7490; --accent-hot: #67e8f9; color: #22d3ee; }
++.avatar-team {
++  display: flex;
++  align-items: flex-end;
++  justify-content: center;
+   gap: 12px;
++  width: 100%;
++}
++.avatar-team .avatar-stage { width: min(46%, 200px); }
++.avatar-team[data-count="3"] .avatar-stage { width: min(30%, 160px); }
++.avatar-team-name {
++  color: var(--mineral);
++  font-size: 11px;
++  letter-spacing: 0.04em;
++  text-transform: uppercase;
+ }
+ 
+ .avatar-glow {
+@@ -243,10 +468,13 @@
+ .bust-silhouette,
+ .luminous-core {
+   position: relative;
+-  width: 200px;
+-  height: 240px;
+-  transform-origin: 50% 60%;
++  width: min(240px, 42vh, 100%);
++  height: auto;
++  aspect-ratio: 240 / 304;
++  max-height: 100%;
++  transform-origin: 50% 62%;
+   will-change: transform;
++  animation: herizon-idle 4.6s ease-in-out infinite;
+ }
+ 
+ .bust-svg {
+@@ -255,6 +483,76 @@
+   overflow: visible;
+ }
+ 
++.herizon-look {
++  transform-box: fill-box;
++  transform-origin: 50% 70%;
++  transform: translate(calc(var(--look-x, 0) * 10px), calc(var(--look-y, 0) * 7px)) rotate(calc(var(--look-x, 0) * 7deg));
++  transition: transform 90ms linear;
++}
++
++.herizon-halo {
++  transform-origin: 130px 118px;
++  animation: presence-spin 22s linear infinite;
++}
++
++.herizon-halo-inner {
++  animation-duration: 16s;
++  animation-direction: reverse;
++}
++
++.herizon-scan {
++  animation: herizon-scan 2.4s ease-in-out infinite;
++}
++
++.herizon-motes {
++  position: absolute;
++  inset: 6% 8% 18%;
++  pointer-events: none;
++}
++
++.herizon-motes i {
++  position: absolute;
++  width: 3px;
++  height: 3px;
++  border-radius: 50%;
++  background: #62d4c7;
++  opacity: 0.55;
++  box-shadow: 0 0 8px #62d4c7;
++  animation: herizon-mote 5.5s ease-in-out infinite;
++}
++
++.herizon-motes i:nth-child(1) { left: 12%; top: 22%; animation-delay: 0s; }
++.herizon-motes i:nth-child(2) { left: 78%; top: 18%; animation-delay: 0.7s; }
++.herizon-motes i:nth-child(3) { left: 18%; top: 58%; animation-delay: 1.4s; }
++.herizon-motes i:nth-child(4) { left: 84%; top: 62%; animation-delay: 2.1s; }
++.herizon-motes i:nth-child(5) { left: 8%; top: 40%; animation-delay: 2.8s; }
++.herizon-motes i:nth-child(6) { left: 90%; top: 36%; animation-delay: 3.5s; }
++
++.avatar-state-listening .bust-silhouette {
++  animation-name: herizon-listen;
++  animation-duration: 2.1s;
++}
++
++.avatar-state-speaking .bust-silhouette {
++  animation-name: herizon-speak;
++  animation-duration: 0.9s;
++}
++
++.avatar-nod .herizon-look {
++  animation: herizon-nod 0.48s ease;
++}
++
++.avatar-reduced .bust-silhouette,
++.avatar-reduced .herizon-halo,
++.avatar-reduced .herizon-scan,
++.avatar-reduced .herizon-motes i {
++  animation: none !important;
++}
++
++.avatar-compact .bust-silhouette {
++  animation-duration: 5.5s;
++}
++
+ .bust-core-hint {
+   position: absolute;
+   left: 50%;
+@@ -315,7 +613,7 @@
+ 
+ .evidence-placeholder {
+   margin-top: 8px;
+-  min-height: 120px;
++  min-height: 72px;
+   display: grid;
+   place-items: center;
+   border: 1px dashed var(--rule);
+@@ -325,16 +623,50 @@
+   background: color-mix(in srgb, var(--graphite) 60%, transparent);
+ }
+ 
+-.presence-subtitles {
+-  grid-column: 1 / -1;
+-  min-height: 48px;
+-  padding: 12px 18px;
++.presence-dock {
++  grid-area: footer;
++  display: grid;
++  gap: 8px;
++  padding: 10px 16px 14px;
+   border-top: 1px solid var(--rule);
++  background: color-mix(in srgb, var(--ink) 80%, var(--graphite));
++}
++
++.presence-subtitles {
++  min-height: 24px;
++  margin: 0;
+   text-align: center;
+   color: var(--frost);
+-  font-size: 14px;
++  font-size: 13px;
+   line-height: 1.45;
+-  background: color-mix(in srgb, var(--ink) 80%, var(--graphite));
++}
++
++.presence-compose {
++  display: grid;
++  grid-template-columns: minmax(0, 1fr) auto;
++  gap: 8px;
++}
++
++.presence-compose input {
++  min-width: 0;
++  height: 38px;
++  padding: 0 12px;
++  border: 1px solid var(--rule);
++  border-radius: 8px;
++  background: var(--elevated);
++  color: var(--frost);
++}
++
++.presence-compose button {
++  height: 38px;
++  min-width: 5.5rem;
++  padding: 0 14px;
++  border: 1px solid color-mix(in srgb, var(--mineral) 45%, var(--rule));
++  border-radius: 8px;
++  background: color-mix(in srgb, var(--mineral) 18%, var(--elevated));
++  color: var(--mineral);
++  cursor: pointer;
++  font-size: 13px;
+ }
+ 
+ .display-picker {
+@@ -433,6 +765,37 @@
+   to { transform: rotate(360deg); }
+ }
+ 
++@keyframes herizon-idle {
++  0%, 100% { transform: translateY(0) scale(1); }
++  50% { transform: translateY(-8px) scale(1.02); }
++}
++
++@keyframes herizon-listen {
++  0%, 100% { transform: translateY(2px) scale(1.04); }
++  50% { transform: translateY(-6px) scale(1.06); }
++}
++
++@keyframes herizon-speak {
++  0%, 100% { transform: translateY(0) rotate(-1.2deg); }
++  50% { transform: translateY(-5px) rotate(1.2deg); }
++}
++
++@keyframes herizon-nod {
++  0% { transform: translate(calc(var(--look-x, 0) * 10px), calc(var(--look-y, 0) * 7px)); }
++  40% { transform: translate(calc(var(--look-x, 0) * 10px), calc(var(--look-y, 0) * 7px + 10px)) rotate(8deg); }
++  100% { transform: translate(calc(var(--look-x, 0) * 10px), calc(var(--look-y, 0) * 7px)); }
++}
++
++@keyframes herizon-scan {
++  0%, 100% { transform: translateY(-6px); opacity: 0.15; }
++  50% { transform: translateY(10px); opacity: 0.7; }
++}
++
++@keyframes herizon-mote {
++  0%, 100% { transform: translateY(0); opacity: 0.2; }
++  50% { transform: translateY(-14px); opacity: 0.8; }
++}
++
+ .herizon-logo {
+   display: block;
+   border-radius: 8px;
+@@ -444,61 +807,373 @@
+   right: 18px;
+   bottom: 108px;
+   z-index: 8;
+-  width: 112px;
+-  padding: 8px 8px 6px;
++  width: 168px;
++  padding: 8px;
+   border: 1px solid var(--rule);
+   border-radius: 16px;
+   background: color-mix(in srgb, var(--graphite) 88%, #000);
+   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
++  color: var(--frost);
++  display: grid;
++  gap: 8px;
++  justify-items: stretch;
++}
++
++.herizon-companion-undocked {
++  position: static;
++  right: auto;
++  bottom: auto;
++  width: 100%;
++  height: 100%;
++  border-radius: 0;
++  box-shadow: none;
++  padding: 12px;
++  display: flex;
++  flex-direction: column;
++  align-items: stretch;
++  justify-content: flex-start;
++}
++
++.herizon-companion-bubble {
++  margin: 0;
++  padding: 8px 10px;
++  border-radius: 12px 12px 12px 4px;
++  border: 1px solid color-mix(in srgb, var(--mineral) 35%, var(--rule));
++  background: color-mix(in srgb, var(--ink) 75%, var(--graphite));
++  color: var(--frost);
++  font-size: 12px;
++  line-height: 1.4;
++  max-height: 7.5rem;
++  overflow: auto;
++}
++
++.herizon-companion-bubble-empty {
++  color: var(--muted);
++  border-style: dashed;
++}
++
++.herizon-companion-compose input {
++  width: 100%;
++  height: 32px;
++  padding: 0 10px;
++  border: 1px solid var(--rule);
++  border-radius: 8px;
++  background: var(--elevated);
++  color: var(--frost);
++  font-size: 12px;
++}
++
++.herizon-companion-open {
++  border: 0;
++  background: transparent;
++  color: inherit;
++  cursor: pointer;
++  padding: 0;
++  width: 100%;
++  display: grid;
++  justify-items: center;
++  justify-content: center;
++}
++
++.herizon-companion-undocked .herizon-companion-open {
++  flex: 1 1 auto;
++  min-height: 0;
++  width: 100%;
++  display: flex;
++  align-items: stretch;
++  justify-content: stretch;
++}
++
++.herizon-companion-undocked .avatar-team {
++  width: 100%;
++  height: 100%;
++  min-height: 0;
++  display: flex;
++  align-items: stretch;
++  justify-content: stretch;
++  gap: clamp(8px, 1.6vw, 24px);
++}
++
++.herizon-companion-undocked .avatar-team-slot {
++  flex: 1 1 0;
++  min-width: 0;
++  min-height: 0;
++  height: 100%;
++  display: flex;
++  flex-direction: column;
++  align-items: center;
++  gap: 6px;
++}
++
++.herizon-companion-undocked .avatar-team-bubble {
++  flex: 0 1 auto;
++  width: 100%;
++  min-height: 4.2rem;
++  max-height: 36%;
++  margin: 0;
++  padding: 8px 10px;
++  border-radius: 12px 12px 12px 4px;
++  border: 1px solid color-mix(in srgb, var(--mineral) 40%, var(--rule));
++  background: color-mix(in srgb, var(--ink) 78%, var(--graphite));
++  color: var(--frost);
++  font-size: 12px;
++  line-height: 1.35;
++  overflow: auto;
++  text-align: left;
++}
++
++.herizon-companion-undocked .avatar-team-bubble-empty {
++  color: var(--muted);
++  border-style: dashed;
++}
++
++.herizon-companion-undocked .avatar-team-slot .avatar-stage {
++  flex: 1 1 auto;
++  width: 100%;
++  max-width: none;
++  min-height: 0;
++  height: auto;
++  display: flex;
++  align-items: flex-end;
++  justify-content: center;
++}
++
++.herizon-companion-undocked .bust-silhouette,
++.herizon-companion-undocked .luminous-core {
++  width: auto;
++  height: 100%;
++  max-width: 100%;
++  max-height: 100%;
++  aspect-ratio: 240 / 304;
++}
++
++.herizon-companion-undocked .avatar-team[data-count="1"] .bust-silhouette {
++  width: min(72%, 52vmin);
++  height: auto;
++}
++.herizon-companion-undocked .avatar-team[data-count="2"] .bust-silhouette,
++.herizon-companion-undocked .avatar-team[data-count="3"] .bust-silhouette {
++  width: auto;
++  height: 100%;
++}
++
++.herizon-avatar-picker {
++  display: flex;
++  align-items: center;
++  justify-content: center;
++  gap: 6px;
++  flex: 0 0 auto;
++}
++
++.herizon-avatar-picker button,
++.herizon-avatar-picker select {
++  height: 28px;
++  min-width: 28px;
++  padding: 0 8px;
++  border: 1px solid var(--rule);
++  border-radius: 6px;
++  background: var(--elevated);
++  color: var(--frost);
+   cursor: pointer;
++  font-size: 12px;
++}
++
++.herizon-avatar-picker button[aria-pressed="true"] {
++  border-color: var(--mineral);
++  color: var(--mineral);
++}
++
++.herizon-companion-actions {
++  display: grid;
++  grid-template-columns: 1fr 1fr;
++  gap: 6px;
++}
++
++.herizon-companion-mic,
++.herizon-companion-actions button,
++.herizon-companion-undocked button[data-testid="herizon-companion-stop"],
++.herizon-companion > button[data-testid="herizon-companion-stop"] {
++  box-sizing: border-box;
++  width: 100%;
++  height: 32px;
++  min-height: 32px;
++  border: 1px solid var(--rule);
++  border-radius: 8px;
++  background: var(--elevated);
+   color: var(--frost);
++  cursor: pointer;
++  font-size: 12px;
++}
++
++.herizon-companion-error,
++.herizon-companion-heard {
++  margin: 0;
++  font-size: 10px;
++  line-height: 1.3;
++  text-align: center;
++  color: var(--muted);
++  overflow-wrap: anywhere;
++}
++
++.herizon-companion-error { color: var(--warning); }
++
++.herizon-companion-level {
++  display: flex;
++  align-items: flex-end;
++  justify-content: center;
++  gap: 3px;
++  height: 12px;
++  margin-top: 2px;
++}
++
++.herizon-companion-level i {
++  display: block;
++  width: 3px;
++  height: 12px;
++  border-radius: 1px;
++  background: var(--mineral);
++  transform-origin: bottom;
+ }
+ 
+-.herizon-companion .avatar-stage {
++.herizon-companion:not(.herizon-companion-undocked) .avatar-stage {
+   width: 96px;
++  margin: 0 auto;
+ }
+ 
+-.herizon-companion .bust-silhouette {
++.herizon-companion:not(.herizon-companion-undocked) .bust-silhouette {
+   width: 96px;
+-  height: 112px;
++  height: 122px;
+ }
+ 
+-.herizon-companion-name {
+-  display: block;
+-  margin-top: 2px;
++.herizon-companion:not(.herizon-companion-undocked):has(.avatar-team[data-count="2"]) {
++  width: 220px;
++}
++
++.herizon-companion:not(.herizon-companion-undocked):has(.avatar-team[data-count="3"]) {
++  width: 260px;
++}
++
++.herizon-companion:not(.herizon-companion-undocked) .avatar-team {
++  display: flex;
++  align-items: flex-end;
++  justify-content: center;
++  gap: 4px;
++  width: 100%;
++}
++
++.herizon-companion:not(.herizon-companion-undocked) .avatar-team .avatar-stage {
++  width: auto;
++  margin: 0;
++  flex: 1 1 0;
++  min-width: 0;
++}
++
++.herizon-companion:not(.herizon-companion-undocked) .avatar-team .bust-silhouette {
++  width: 100%;
++  height: auto;
++  max-height: 88px;
++}
++
++.herizon-companion-status {
++  margin: 0;
++  text-align: center;
+   font-size: 11px;
+-  letter-spacing: 0.08em;
++  letter-spacing: 0.04em;
+   text-transform: uppercase;
+-  color: var(--mineral);
++  color: var(--muted);
++}
++
++.app-shell.herizon-float .bust-silhouette,
++.app-shell.herizon-float .luminous-core {
++  width: min(58vmin, 100%);
+ }
+ 
+ .workspace { position: relative; }
+ 
+ .herizon-float {
+-  grid-template-columns: minmax(0, 1fr);
++  height: 100%;
++  min-height: 100vh;
+ }
+ 
+ .herizon-float .presence-panel {
++  grid-template-columns: minmax(0, 1fr);
++  grid-template-rows: auto minmax(0, 1fr) auto;
++  grid-template-areas:
++    "header"
++    "stage"
++    "footer";
+   max-width: none;
+   min-height: 100%;
++  height: 100%;
+   border: 0;
+   border-radius: 0;
+ }
+ 
++.app-shell.herizon-float .presence-toolbar,
++.presence-toolbar-detached {
++  grid-template-columns: repeat(2, minmax(0, 1fr));
++}
++
++.herizon-float .presence-center {
++  min-height: 0;
++}
++
+ .herizon-float .presence-left-rail,
+ .herizon-float .presence-right-rail {
+   display: none;
+ }
+ 
++@media (min-width: 900px) {
++  .presence-toolbar:not(.presence-toolbar-detached) {
++    grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
++  }
++}
++
++@media (min-width: 1400px) {
++  .presence-panel {
++    grid-template-columns: 220px minmax(0, 1fr) 220px;
++    grid-template-rows: auto minmax(0, 1fr) auto;
++    grid-template-areas:
++      "header header header"
++      "left stage right"
++      "footer footer footer";
++  }
++  .presence-left-rail,
++  .presence-right-rail {
++    border-top: 0;
++    max-height: none;
++  }
++  .presence-left-rail {
++    border-right: 1px solid var(--rule);
++  }
++  .presence-right-rail {
++    border-left: 1px solid var(--rule);
++  }
++}
++
+ @media (max-width: 900px) {
+   .presence-panel {
+-    grid-template-columns: 1fr;
+-    grid-template-rows: auto auto auto auto auto;
++    grid-template-columns: minmax(0, 1fr);
++    grid-template-rows: auto minmax(0, 1fr) auto auto auto;
++    grid-template-areas:
++      "header"
++      "stage"
++      "left"
++      "right"
++      "footer";
+   }
+   .presence-left-rail,
+   .presence-right-rail {
+     border: 0;
+     border-bottom: 1px solid var(--rule);
++    max-height: 160px;
++  }
++}
++
++@media (max-width: 560px) {
++  .presence-stage-split {
++    grid-template-columns: minmax(0, 1fr);
++    grid-template-rows: auto minmax(0, 1fr);
+   }
+ }
+ 
+@@ -506,7 +1181,11 @@
+   .bust-core-hint,
+   .core-orb,
+   .core-ring-outer,
+-  .core-ring-mid {
++  .core-ring-mid,
++  .bust-silhouette,
++  .herizon-halo,
++  .herizon-scan,
++  .herizon-motes i {
+     animation: none !important;
+   }
+ }
+diff --git a/desktop/src/renderer/styles/global.css b/desktop/src/renderer/styles/global.css
+index 9c93fb8..2dcdf27 100644
+--- a/desktop/src/renderer/styles/global.css
++++ b/desktop/src/renderer/styles/global.css
+@@ -6,6 +6,12 @@ button { color: inherit; }
+ :focus-visible { outline: 2px solid var(--mineral); outline-offset: 3px; }
+ .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+ .app-shell { display: grid; grid-template-columns: var(--sidebar-width) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); height: 100%; background: var(--ink); }
++.app-shell.herizon-float,
++.app-shell.herizon-micro {
++  grid-template-columns: minmax(0, 1fr);
++  width: 100%;
++  height: 100%;
++}
+ .sidebar { display: flex; flex-direction: column; min-width: 0; padding: 20px 16px 14px; background: var(--graphite); border-right: 1px solid var(--rule); }
+ .brand-lockup { display: flex; align-items: center; gap: 11px; min-height: 42px; padding: 0 4px 18px; }
+ .brand-lockup strong, .brand-lockup span { display: block; }
+@@ -22,7 +28,8 @@ button { color: inherit; }
+ .history-empty p { margin: 9px 0; color: #728093; font-size: 12px; line-height: 1.5; }
+ .sidebar-footer { margin-top: auto; padding: 12px 8px 0; border-top: 1px solid var(--rule); color: #728093; font-size: 11px; }
+ .workspace { display: grid; grid-template-rows: auto 34px minmax(0, 1fr) auto; min-width: 0; min-height: 0; height: 100%; overflow: hidden; background: var(--ink); }
+-.workspace.goals-open { grid-template-rows: auto 34px minmax(0, 1fr); }
++.workspace.goals-open,
++.workspace.presence-open { grid-template-rows: auto 34px minmax(0, 1fr); }
+ .topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 74px; min-width: 0; padding: 15px 28px 13px; border-bottom: 1px solid var(--rule); }
+ .topbar > div { min-width: 0; flex: 1; }
+ .topbar h1 { margin: 3px 0 0; font-size: 17px; font-weight: 580; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@@ -51,7 +58,13 @@ button { color: inherit; }
+ .composer-shell p { margin: 7px 4px 0; color: #667487; font-size: 10px; text-align: center; }
+ .goals-toggle { margin-left: auto; }
+ .presence-toggle { margin-left: 8px; }
+-.workspace.presence-open .conversation { display: flex; justify-content: center; padding-block: 20px; }
++.tray-toggle { margin-left: 8px; }
++.workspace.presence-open .conversation {
++  display: flex;
++  padding: 0;
++  overflow: hidden;
++}
++.workspace.presence-open .presence-panel { flex: 1; }
+ .generation-progress { padding: 8px 4px 12px; }
+ .generation-measurements { display: flex; flex-wrap: wrap; gap: 8px 18px; color: var(--muted); font-size: 11px; }
+ .generation-measurements strong { color: var(--mineral); font-weight: 550; }
+diff --git a/desktop/src/shared/contracts.ts b/desktop/src/shared/contracts.ts
+index 0abcd6f..35d6aae 100644
+--- a/desktop/src/shared/contracts.ts
++++ b/desktop/src/shared/contracts.ts
+@@ -258,10 +258,44 @@ export interface LocalIntelligenceApi {
+   };
+   localInference: { stop(): Promise<JsonObject> };
+   desktop: { status(): Promise<DesktopStatus> };
++  files: {
++    find(query: string, scope?: "project" | "desktop"): Promise<JsonObject>;
++    read(path: string, scope?: "project" | "desktop"): Promise<JsonObject>;
++    open(path: string, scope?: "project" | "desktop"): Promise<JsonObject>;
++  };
++  chat: {
++    send(content: string, attachmentIds?: string[]): Promise<{ ok: boolean }>;
++    onInbound(listener: (payload: { content: string; attachmentIds: string[] }) => void): () => void;
++  };
++  session: {
++    publish(payload: JsonObject): Promise<{ ok: boolean }>;
++    onEvent(listener: (payload: JsonObject) => void): () => void;
++  };
+   presence: {
+     displays(request?: PresenceDisplaysRequest): Promise<PresenceDisplaysResult>;
+     detach(): Promise<{ ok: boolean }>;
+     attach(): Promise<{ ok: boolean }>;
++    micro(): Promise<{ ok: boolean }>;
++    hideToTray(): Promise<{ ok: boolean }>;
++    showMain(): Promise<{ ok: boolean }>;
++    onDocked(listener: () => void): () => void;
++    onMicroClosed(listener: () => void): () => void;
++  };
++  voice: {
++    probe(): Promise<{ ok: boolean; reason?: string; error?: string }>;
++    transcribe(input: { pcm16leBase64: string; sampleRateHz: number }): Promise<{
++      ok: boolean; text?: string; error?: string;
++    }>;
++    speak(text: string, voice?: string): Promise<{ ok: boolean; error?: string }>;
++    stop(): Promise<{ ok: boolean }>;
++    arm(): Promise<{ ok: boolean }>;
++    output(): Promise<{ ok: boolean; enabled: boolean }>;
++    setOutput(enabled: boolean): Promise<{ ok: boolean; enabled: boolean }>;
++    onUtterance(listener: (payload: { text: string; role: string }) => void): () => void;
++    onOutput(listener: (payload: { enabled: boolean }) => void): () => void;
++    setListening(on: boolean): Promise<{ ok: boolean; listening: boolean }>;
++    onListening(listener: (payload: { listening: boolean; ownerId?: number | null }) => void): () => void;
++    onSpeaking(listener: (payload: { active: boolean }) => void): () => void;
+   };
+   operator: {
+     loadSelected(route: string): Promise<OperatorLifecycleReceipt>;
+@@ -310,9 +344,33 @@ export const IPC_CHANNELS = [
+   "local-intelligence:settings:update",
+   "local-intelligence:local-inference:stop",
+   "local-intelligence:desktop:status",
++  "local-intelligence:files:find",
++  "local-intelligence:files:read",
++  "local-intelligence:files:open",
++  "local-intelligence:chat:send",
++  "local-intelligence:chat:inbound",
++  "local-intelligence:session:publish",
++  "local-intelligence:session:event",
+   "local-intelligence:presence:displays",
+   "local-intelligence:presence:detach",
+   "local-intelligence:presence:attach",
++  "local-intelligence:presence:micro",
++  "local-intelligence:presence:hide-to-tray",
++  "local-intelligence:presence:show-main",
++  "local-intelligence:presence:docked",
++  "local-intelligence:voice:probe",
++  "local-intelligence:voice:transcribe",
++  "local-intelligence:voice:speak",
++  "local-intelligence:voice:stop",
++  "local-intelligence:voice:arm",
++  "local-intelligence:voice:output",
++  "local-intelligence:voice:set-output",
++  "local-intelligence:voice:utterance",
++  "local-intelligence:voice:output-changed",
++  "local-intelligence:voice:listening",
++  "local-intelligence:voice:speaking",
++  "local-intelligence:voice:set-listening",
++  "local-intelligence:presence:micro-closed",
+   "local-intelligence:operator:load-selected",
+   "local-intelligence:operator:unload-selected",
+   "local-intelligence:operator:unload-all",
+diff --git a/desktop/tests/main/native-lifecycle.test.ts b/desktop/tests/main/native-lifecycle.test.ts
+index 8912e62..1af3e45 100644
+--- a/desktop/tests/main/native-lifecycle.test.ts
++++ b/desktop/tests/main/native-lifecycle.test.ts
+@@ -20,10 +20,10 @@ describe("native lifecycle contracts", () => {
+   });
+ 
+   it("builds a tray with status but no model-residency action", () => {
+-    const actions = { show: vi.fn(), newChat: vi.fn(), quit: vi.fn() };
++    const actions = { show: vi.fn(), hideToTray: vi.fn(), newChat: vi.fn(), quit: vi.fn() };
+     const template = buildTrayMenu("Online · qwen", actions);
+-    expect(template.map((item) => item.label)).toEqual(["Show Local Intelligence", "New chat", "Gateway: Online · qwen", undefined, "Quit"]);
+-    expect(template[2].enabled).toBe(false);
++    expect(template.map((item) => item.label)).toEqual(["Show Local Intelligence", "Hide to tray", "New chat", "Gateway: Online · qwen", undefined, "Quit"]);
++    expect(template[3].enabled).toBe(false);
+     expect(JSON.stringify(template)).not.toMatch(/load|unload|stop local/i);
+   });
+ 
+diff --git a/desktop/tests/renderer/app-shell.test.tsx b/desktop/tests/renderer/app-shell.test.tsx
+index eb4894c..9bd89ca 100644
+--- a/desktop/tests/renderer/app-shell.test.tsx
++++ b/desktop/tests/renderer/app-shell.test.tsx
+@@ -93,7 +93,47 @@ describe("Local Intelligence shell", () => {
+     await waitFor(() => expect(input).toBeEnabled());
+     fireEvent.change(input, { target: { value: `/ask ${question}` } }); fireEvent.keyDown(input, { key: "Enter" });
+     await waitFor(() => expect(api.generations.start).toHaveBeenCalledWith(expect.objectContaining({
+-      qrag_retrieval: true, messages: [{ role: "user", content: question }]
++      qrag_retrieval: true, messages: [expect.objectContaining({ content: expect.stringContaining(question) })]
++    })));
++  });
++
++  it("uses Q-RAG and Desktop file find for resume searches without /ask", async () => {
++    const api = bridge();
++    const conversation = { id: "desk", title: "Desktop search", created_at: "2026-09-04T10:00:00Z",
++      updated_at: "2026-09-04T10:00:00Z", pinned: false, archived_at: null, active_branch_id: null };
++    api.conversations.create = vi.fn().mockResolvedValue({ conversation });
++    api.conversations.resume = vi.fn().mockResolvedValue({ conversation, messages: [] });
++    api.generations.start = vi.fn().mockResolvedValue({ id: "desk-job", state: "queued" });
++    api.generations.subscribe = vi.fn().mockImplementation((_id, onEvent: (event: { seq: number; type: string; data: Record<string, unknown> }) => void) => {
++      onEvent({ seq: 1, type: "delta", data: { content: "Found resumes." } });
++      onEvent({ seq: 2, type: "done", data: { state: "completed" } });
++      return vi.fn();
++    });
++    api.files = {
++      find: vi.fn().mockResolvedValue({
++        truth: "CONFIRMED",
++        hits: [{ path: "C:\\Users\\user\\Desktop\\Jarvis-resume.pdf", bytes: 2048, mtime: 1_700_000_000 }]
++      }),
++      read: vi.fn(),
++      open: vi.fn().mockResolvedValue({ ok: true, path: "C:\\Users\\user\\Desktop\\Jarvis-resume.pdf" })
++    };
++    window.localIntelligence = api; renderApp();
++    const input = screen.getByLabelText("Message Local Intelligence");
++    await waitFor(() => expect(input).toBeEnabled());
++    fireEvent.change(input, { target: { value: "Use the QRAG system and find all resumes on the desktop" } });
++    fireEvent.keyDown(input, { key: "Enter" });
++    await waitFor(() => expect(api.files.find).toHaveBeenCalledWith("resume", "desktop"));
++    await waitFor(() => expect(api.generations.start).toHaveBeenCalledWith(expect.objectContaining({
++      qrag_retrieval: true,
++      messages: [expect.objectContaining({ content: expect.stringContaining("Jarvis-resume.pdf") })]
++    })));
++    await waitFor(() => expect(input).toBeEnabled());
++    fireEvent.change(input, { target: { value: "yes, open it in adobe" } });
++    fireEvent.keyDown(input, { key: "Enter" });
++    await waitFor(() => expect(api.files.open).toHaveBeenCalledWith("C:\\Users\\user\\Desktop\\Jarvis-resume.pdf", "desktop"));
++    expect(api.files.read).not.toHaveBeenCalled();
++    await waitFor(() => expect(api.generations.start).toHaveBeenCalledWith(expect.objectContaining({
++      messages: [expect.objectContaining({ content: expect.stringContaining("OPENED this file") })]
+     })));
+   });
+ 
+@@ -138,7 +178,7 @@ describe("Local Intelligence shell", () => {
+     await act(async () => emit({ seq: 2, type: "done", data: { state: "completed" } }));
+     fireEvent.click(within(screen.getByTestId("conversation-away")).getByRole("button", { name: "Away conversation" }));
+     await waitFor(() => expect(api.conversations.resume).toHaveBeenCalledWith("away"));
+-    expect(screen.getAllByText("Finished while away")).toHaveLength(1);
++    expect(within(screen.getByRole("region", { name: "Conversation transcript" })).getAllByText("Finished while away")).toHaveLength(1);
+   });
+ 
+   it("shows a model-switch refusal outside the inspector without changing the selected model", async () => {
+@@ -214,16 +254,17 @@ describe("Local Intelligence shell", () => {
+     fireEvent.keyDown(input, { key: "Enter" });
+     await waitFor(() => expect(api.generations.subscribe).toHaveBeenCalled());
+     act(() => emit({ seq: 1, type: "delta", data: { content: "Stable answer" } }));
+-    const article = screen.getByText("Stable answer").closest("article");
++    const transcript = screen.getByRole("region", { name: "Conversation transcript" });
++    const article = within(transcript).getByText("Stable answer").closest("article");
+     act(() => emit({ seq: 2, type: "done", data: { state: "completed" } }));
+-    expect(screen.getByText("Stable answer").closest("article")).toBe(article);
++    expect(within(transcript).getByText("Stable answer").closest("article")).toBe(article);
+     expect(screen.queryByText("Loading conversation")).not.toBeInTheDocument();
+     await act(async () => resumed.resolve({ conversation, messages: [
+       { id: 11, role: "user", content: "Keep this", model: null, created_at: conversation.created_at },
+       { id: 12, role: "assistant", content: "Stable answer", model: null, created_at: conversation.created_at }
+     ] }));
+-    expect(screen.getAllByText("Stable answer")).toHaveLength(1);
+-    expect(screen.getByText("Stable answer").closest("article")).toBe(article);
++    expect(within(screen.getByRole("region", { name: "Conversation transcript" })).getAllByText("Stable answer")).toHaveLength(1);
++    expect(within(screen.getByRole("region", { name: "Conversation transcript" })).getByText("Stable answer").closest("article")).toBe(article);
+   });
+ 
+   it("opens a new draft immediately without a background create that can erase typing", async () => {
+diff --git a/desktop/tests/renderer/presence.test.tsx b/desktop/tests/renderer/presence.test.tsx
+index bb2baaa..648966a 100644
+--- a/desktop/tests/renderer/presence.test.tsx
++++ b/desktop/tests/renderer/presence.test.tsx
+@@ -66,7 +66,10 @@ function bridge(overrides: Partial<LocalIntelligenceApi> = {}): LocalIntelligenc
+     presence: {
+       displays: vi.fn().mockResolvedValue({ ok: true, displays: sampleDisplays }),
+       detach: vi.fn().mockResolvedValue({ ok: true }),
+-      attach: vi.fn().mockResolvedValue({ ok: true })
++      attach: vi.fn().mockResolvedValue({ ok: true }),
++      micro: vi.fn().mockResolvedValue({ ok: true }),
++      hideToTray: vi.fn().mockResolvedValue({ ok: true }),
++      showMain: vi.fn().mockResolvedValue({ ok: true })
+     },
+     operator: { loadSelected: vi.fn(), unloadSelected: vi.fn(), unloadAll: vi.fn() },
+     gateway: { start: vi.fn().mockResolvedValue({ ok: true }) },
+@@ -263,6 +266,7 @@ describe("Local Presence foundation", () => {
+     expect(await screen.findByRole("region", { name: "Herizon presence" })).toBeInTheDocument();
+     expect(screen.getByTestId("bust-silhouette")).toBeInTheDocument();
+     expect(screen.getAllByTestId("herizon-logo").length).toBeGreaterThan(0);
++    expect(within(screen.getByRole("region", { name: "Herizon presence" })).queryByTestId("herizon-logo")).not.toBeInTheDocument();
+     expect(screen.getByTestId("factory-evidence-placeholder")).toBeInTheDocument();
+     expect(screen.getByTestId("presence-subtitles")).toBeInTheDocument();
+     expect(screen.queryByLabelText("Message Local Intelligence")).not.toBeInTheDocument();
+@@ -282,10 +286,170 @@ describe("Local Presence foundation", () => {
+     expect(api.presence.detach).toHaveBeenCalled();
+   });
+ 
++  it("undocks only the micro companion from chat, never the medium presence window", async () => {
++    const api = bridge();
++    window.localIntelligence = api;
++    render(<App />);
++    fireEvent.click(screen.getByRole("button", { name: "Back to chat" }));
++    fireEvent.click(await screen.findByRole("button", { name: "Undock Herizon micro window" }));
++    expect(api.presence.micro).toHaveBeenCalled();
++    expect(api.presence.detach).not.toHaveBeenCalled();
++  });
++
++  it("sends the full Local Intelligence window to the tray", async () => {
++    const api = bridge();
++    window.localIntelligence = api;
++    render(<App />);
++    fireEvent.click(screen.getByRole("button", { name: "Tray" }));
++    expect(api.presence.hideToTray).toHaveBeenCalled();
++  });
++
++  it("exposes a Mic on control on the chat companion", async () => {
++    render(<App />);
++    fireEvent.click(screen.getByRole("button", { name: "Back to chat" }));
++    const mic = await screen.findByTestId("herizon-companion-mic");
++    expect(mic).toHaveAttribute("aria-pressed", "false");
++    expect(mic).toHaveTextContent(/Mic off/i);
++    fireEvent.click(mic);
++    expect(mic).toHaveAttribute("aria-pressed", "true");
++    expect(mic).toHaveTextContent(/Mic on/i);
++    expect(screen.queryByTestId("herizon-companion-bubble")).not.toBeInTheDocument();
++    expect(screen.getByTestId("herizon-companion-input")).toBeInTheDocument();
++  });
++
++  it("renders the micro window shell with type box and mic", () => {
++    window.location.hash = "herizon-micro";
++    try {
++      render(<App />);
++      expect(screen.getByTestId("herizon-companion")).toBeInTheDocument();
++      expect(screen.getByTestId("herizon-companion-input")).toBeInTheDocument();
++      expect(screen.getByTestId("herizon-companion-mic")).toBeInTheDocument();
++      expect(screen.queryByTestId("herizon-companion-bubble")).not.toBeInTheDocument();
++      expect(screen.getByTestId("herizon-avatar-picker")).toBeInTheDocument();
++      expect(screen.getByTestId("herizon-avatar-count-1")).toBeInTheDocument();
++      expect(screen.queryByTestId("herizon-avatar-count-3")).not.toBeInTheDocument();
++      expect(screen.getByTestId("herizon-companion-status")).toHaveTextContent(/Idle|Working|Listening|Speaking|Offline/i);
++      expect(screen.queryByTestId("presence-state-label")).not.toBeInTheDocument();
++    } finally {
++      window.location.hash = "";
++    }
++  });
++
++  it("shows two mini avatars for the two-model coding team, not three", async () => {
++    window.location.hash = "herizon-micro";
++    try {
++      window.localIntelligence = bridge({
++        models: {
++          list: vi.fn().mockResolvedValue({
++            data: [{
++              number: 9, group: "experimental", route: "farm/experimental:parallel_2x7b",
++              available: true, display_name: "Two-model coding team"
++            }]
++          })
++        },
++        settings: {
++          get: vi.fn().mockResolvedValue({
++            default_model: "farm/experimental:parallel_2x7b",
++            default_context: 16384,
++            temperature: 0.2
++          }),
++          update: vi.fn()
++        }
++      });
++      render(<App />);
++      await waitFor(() => expect(screen.getByTestId("herizon-avatar-count-2")).toBeInTheDocument());
++      expect(screen.queryByTestId("herizon-avatar-count-3")).not.toBeInTheDocument();
++      expect(screen.getByTestId("avatar-team")).toHaveAttribute("data-count", "2");
++    } finally {
++      window.location.hash = "";
++    }
++  });
++
++  it("tells the truth when local speech is not ready", async () => {
++    const probe = vi.fn().mockResolvedValue({ ok: false, error: "faster-whisper is not installed" });
++    window.localIntelligence = bridge({
++      voice: { probe, transcribe: vi.fn() }
++    });
++    render(<PresencePanel onClose={vi.fn()} reducedMotion />);
++    fireEvent.click(screen.getByTestId("presence-mic"));
++    expect(await screen.findByTestId("presence-subtitles")).toHaveTextContent(/faster-whisper/i);
++    expect(probe).toHaveBeenCalled();
++  });
++
++  it("renders the popped-out shell with Pop in instead of Pop out", () => {
++    window.location.hash = "herizon-float";
++    try {
++      render(<App />);
++      expect(screen.getByRole("button", { name: "Pop in" })).toBeInTheDocument();
++      expect(screen.queryByRole("button", { name: "Pop out" })).not.toBeInTheDocument();
++      expect(screen.queryByRole("button", { name: "Back to chat" })).not.toBeInTheDocument();
++      expect(screen.getByTestId("presence-toolbar").className).toMatch(/presence-toolbar-detached/);
++    } finally {
++      window.location.hash = "";
++    }
++  });
++
++  it("sends typed presence chat through the conversation path", () => {
++    const onTranscript = vi.fn();
++    render(<PresencePanel onClose={vi.fn()} reducedMotion onTranscript={onTranscript} />);
++    fireEvent.change(screen.getByTestId("presence-compose-input"), { target: { value: "Hello Herizon" } });
++    fireEvent.click(screen.getByTestId("presence-compose-send"));
++    expect(onTranscript).toHaveBeenCalledWith("Hello Herizon");
++  });
++
++  it("places conversation bubbles beside the avatar and keeps LI off the body", () => {
++    render(
++      <PresencePanel
++        onClose={vi.fn()}
++        reducedMotion
++        dialogue={[
++          { id: "u1", role: "user", text: "Status check" },
++          { id: "a1", role: "assistant", text: "All local systems are with you." }
++        ]}
++      />
++    );
++    expect(screen.getByTestId("presence-stage")).toBeInTheDocument();
++    expect(screen.getByTestId("speech-live")).toBeInTheDocument();
++    expect(screen.getByTestId("dialogue-you")).toHaveTextContent("Status check");
++    expect(screen.getByTestId("dialogue-herizon")).toHaveTextContent("All local systems are with you.");
++    expect(screen.getByTestId("bust-silhouette").textContent ?? "").not.toMatch(/\bLI\b/);
++  });
++
++  it("shows Pop in after detach and keeps the LI mark off the character", () => {
++    const attach = vi.fn().mockResolvedValue({ ok: true });
++    window.localIntelligence = bridge({
++      presence: {
++        displays: vi.fn().mockResolvedValue({ ok: true, displays: sampleDisplays }),
++        detach: vi.fn().mockResolvedValue({ ok: true }),
++        attach
++      }
++    });
++    render(<PresencePanel onClose={vi.fn()} detached reducedMotion />);
++    const toolbar = screen.getByTestId("presence-toolbar");
++    expect(toolbar.className).toMatch(/presence-toolbar-detached/);
++    expect(within(toolbar).getAllByRole("button")).toHaveLength(5);
++    expect(screen.getByRole("button", { name: "Stop talking" })).toBeInTheDocument();
++    expect(screen.getByRole("button", { name: "Pop in" })).toBeInTheDocument();
++    expect(screen.queryByRole("button", { name: "Pop out" })).not.toBeInTheDocument();
++    expect(screen.queryByRole("button", { name: "Back to chat" })).not.toBeInTheDocument();
++    expect(within(screen.getByRole("region", { name: "Herizon presence" })).queryByTestId("herizon-logo")).not.toBeInTheDocument();
++    expect(screen.getByTestId("bust-silhouette").textContent ?? "").not.toMatch(/\bLI\b/);
++    fireEvent.click(screen.getByTestId("presence-attach"));
++    expect(attach).toHaveBeenCalled();
++  });
++
+   it("registers the presence displays IPC channel for main/preload contracts", () => {
+     expect(IPC_CHANNELS).toContain("local-intelligence:presence:displays");
+     expect(IPC_CHANNELS).toContain("local-intelligence:presence:detach");
+     expect(IPC_CHANNELS).toContain("local-intelligence:presence:attach");
++    expect(IPC_CHANNELS).toContain("local-intelligence:voice:probe");
++    expect(IPC_CHANNELS).toContain("local-intelligence:voice:transcribe");
++    expect(IPC_CHANNELS).toContain("local-intelligence:voice:speak");
++    expect(IPC_CHANNELS).toContain("local-intelligence:voice:stop");
++    expect(IPC_CHANNELS).toContain("local-intelligence:voice:set-output");
++    expect(IPC_CHANNELS).toContain("local-intelligence:presence:micro");
++    expect(IPC_CHANNELS).toContain("local-intelligence:presence:hide-to-tray");
++    expect(IPC_CHANNELS).toContain("local-intelligence:presence:show-main");
+   });
+ 
+   it("renders layout regions: top strip, avatar, subtitles, objective queue, factory rail", () => {
+@@ -299,10 +463,15 @@ describe("Local Presence foundation", () => {
+     );
+     const panel = screen.getByRole("region", { name: "Herizon presence" });
+     expect(within(panel).getByText("Herizon")).toBeInTheDocument();
++    expect(within(panel).queryByTestId("herizon-logo")).not.toBeInTheDocument();
+     expect(screen.getByTestId("presence-local-time")).toBeInTheDocument();
+     expect(screen.getByTestId("presence-online")).toBeInTheDocument();
+     expect(screen.getByRole("button", { name: /Mic/i })).toBeInTheDocument();
+-    expect(screen.getByRole("button", { name: /Speaker/i })).toBeInTheDocument();
++    expect(screen.getByRole("button", { name: "Voice" })).toBeInTheDocument();
++    expect(screen.getByRole("button", { name: "Stop talking" })).toBeInTheDocument();
++    expect(screen.getByTestId("presence-compose-input")).toBeInTheDocument();
++    expect(within(screen.getByTestId("presence-toolbar")).getAllByRole("button")).toHaveLength(6);
++    expect(screen.getByRole("button", { name: "Pop out" })).toBeInTheDocument();
+     expect(screen.getByTestId("presence-objective")).toHaveTextContent("Hold the line");
+     expect(screen.getByRole("complementary", { name: "Factory evidence" })).toBeInTheDocument();
+     expect(screen.getByTestId("presence-state-label")).toHaveTextContent("Listening");
+diff --git a/docs/JARVIS_MVP_OPERATOR_GUIDE.md b/docs/JARVIS_MVP_OPERATOR_GUIDE.md
+index c446c68..63ef1d9 100644
+--- a/docs/JARVIS_MVP_OPERATOR_GUIDE.md
++++ b/docs/JARVIS_MVP_OPERATOR_GUIDE.md
+@@ -1,6 +1,16 @@
+ # JARVIS MVP operator guide
+ 
+-Status: **LOCAL CORE ACCEPTED / OVERALL PRACTICAL MVP PARTIAL**. The reviewed Local Intelligence source and package are installed with file-level rollback evidence. A real bounded local task, independent artifact/check verification, same-key replay/conflict, draining cancellation/reopen, task-specific Q-RAG/live-file checks, and the actual packaged Goals/viewport workflow have passed. The controlling MVP still requires demonstrated Qwen and Gemini subscription contributions plus one canonical Factory task; Factory remains `BLOCKED_SAFE`, and subscription-provider authentication/automation is not implied.
++Status: **LOCAL CORE ACCEPTED / OVERALL PRACTICAL MVP PARTIAL / HERIZON PRESENCE PARTIAL**. The reviewed Local Intelligence source and package are installed with file-level rollback evidence. A real bounded local task, independent artifact/check verification, same-key replay/conflict, draining cancellation/reopen, task-specific Q-RAG/live-file checks, and the actual packaged Goals/viewport workflow have passed. The controlling MVP still requires demonstrated Qwen and Gemini subscription contributions plus one canonical Factory task; Factory remains `BLOCKED_SAFE`, and subscription-provider authentication/automation is not implied.
++
++**September 7, 2026 — Herizon HUD:** Isolated Electron (`Start-Herizon.ps1`) adds voice, team avatars, and Desktop PDF-open. That is **not** Windows management, not email, not a business OS. See `C:\Users\user\Desktop\JARVIS.md` Revision 41 and `docs/HERIZON_PRESENCE_STATUS.md`. The installed `Local Intelligence.exe` package does **not** yet include this HUD.
++
++### Herizon companion (isolated, not packaged)
++
++- Launch: `C:\Users\user\Desktop\Start-Herizon.ps1` (isolated `desktop/`, live gateway on `:8077`).
++- Mini follows the **loaded recipe**: two-model coding team → two busts; three-model testing team → three.
++- Voice: Mic on, pause ~2s to send; transcript appears in the Type box. Stop talking kills Piper.
++- Files: Desktop find/read only. PDFs try Acrobat.exe. This is not Explorer and not an OS file manager.
++- Do not ask Herizon to manage windows, Settings, services, mail, or the company. Those tools are not connected.
+ 
+ ## Before beginning
+ 
+diff --git a/docs/herizon-linux/PLAN.md b/docs/herizon-linux/PLAN.md
+index c304d9a..8a7c4b7 100644
+--- a/docs/herizon-linux/PLAN.md
++++ b/docs/herizon-linux/PLAN.md
+@@ -18,6 +18,7 @@ the owner's private Linux track (JARVIS.md U19) for a later, separately activated i
+ | WSL operator environment | **RUNNABLE** on Ubuntu-24.04 via `scripts/start_herizon_linux.sh` and Desktop `Start-Herizon-Linux.ps1` |
+ | Bootable ISO / nightly | **NOT BUILT** |
+ | Hardware qualification | Current target is Windows + RTX 5070 Ti; Intel Arc is future |
++| Windows action / email / business OS | **NOT BUILT** — Herizon HUD (Rev 41) is chat+voice+Desktop PDF open only |
+ 
+ ## Next activation (do not start until the owner names the image job)
+ 
+diff --git a/docs/verification/2026-09-06-jarvis-mvp-acceptance.md b/docs/verification/2026-09-06-jarvis-mvp-acceptance.md
+index 4efcc08..fd28071 100644
+--- a/docs/verification/2026-09-06-jarvis-mvp-acceptance.md
++++ b/docs/verification/2026-09-06-jarvis-mvp-acceptance.md
+@@ -2,6 +2,8 @@
+ 
+ Status: **LOCAL CORE ACCEPTED / OVERALL PRACTICAL MVP PARTIAL**. The reviewed source and package are installed with rollback evidence. The real local task, verifier, replay/conflict, draining cancellation/reopen, Q-RAG/current-file, and actual packaged-renderer gates below have passed. The controlling acceptance still requires one useful Qwen contribution, one useful Gemini contribution, and one canonical Factory task; none has yet been invoked through this workflow.
+ 
++**Addendum 2026-09-07:** Isolated Herizon presence (voice/team/Desktop PDF) is **PARTIAL** and **not packaged**. Windows/OS/email/business actions are **NOT BUILT**. See Revision 41 of `C:\Users\user\Desktop\JARVIS.md` and `docs/verification/2026-09-07-herizon-presence.md`.
++
+ ## Scope and known revisions
+ 
+ | Item | Evidence revision / report | Isolated evidence |
+diff --git a/li/file_operations.py b/li/file_operations.py
+index 7dfad06..14c0a2b 100644
+--- a/li/file_operations.py
++++ b/li/file_operations.py
+@@ -4,7 +4,8 @@ from __future__ import annotations
+ from dataclasses import dataclass
+ from datetime import datetime, timezone
+ from pathlib import Path
+-import ctypes, difflib, hashlib, json, os, tempfile, uuid
++from xml.etree import ElementTree
++import ctypes, difflib, hashlib, io, json, os, re, tempfile, uuid, zipfile
+ from li.projects import is_windows_protected_or_broad
+ 
+ 
+@@ -12,6 +13,30 @@ def _sha(data: bytes) -> str:
+     return hashlib.sha256(data).hexdigest()
+ 
+ 
++def _docx_text(data: bytes) -> str:
++    with zipfile.ZipFile(io.BytesIO(data)) as archive:
++        xml = archive.read("word/document.xml")
++    root = ElementTree.fromstring(xml)
++    parts = [node.text for node in root.iter("{http://schemas.openxmlformats.org/wordprocessingml/2006/main}t") if node.text]
++    return "\n".join(parts)
++
++
++def _pdf_text(data: bytes) -> str:
++    try:
++        from pypdf import PdfReader
++        reader = PdfReader(io.BytesIO(data))
++        return "\n".join((page.extract_text() or "") for page in reader.pages)
++    except Exception:
++        chunks = re.findall(rb"\((?:\\.|[^\\)]){2,}\)", data)
++        parts = []
++        for raw in chunks:
++            piece = raw[1:-1].decode("latin-1", "ignore")
++            piece = piece.replace("\\n", "\n").replace("\\r", " ").replace("\\(", "(").replace("\\)", ")").replace("\\\\", "\\")
++            if sum(ch.isalpha() for ch in piece) >= 3:
++                parts.append(piece)
++        return " ".join(parts)
++
++
+ def _now() -> str:
+     return datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+ 
+@@ -31,11 +56,33 @@ class DesktopUnavailable(ValueError):
+     """The platform has no trusted Known-Folder Desktop result."""
+ 
+ 
++def windows_desktop_from_wsl(*, users_root: Path | None = None) -> Path:
++    """Map the Windows Desktop through the WSL drive mount.
++
++    Does not read USERPROFILE, HOME, or Desktop env aliases. Uses the WSL
++    username against /mnt/c/Users/<name>/Desktop, matching the token-path
++    convention in li.power.
++    """
++    users = Path(users_root) if users_root is not None else Path("/mnt/c/Users")
++    if not users.is_dir():
++        raise DesktopUnavailable("Desktop scope is unavailable on this host")
++    name = Path.home().name
++    if not name or name in {".", ".."} or any(separator in name for separator in "/\\"):
++        raise DesktopUnavailable("Desktop known folder unavailable")
++    candidate = users / name / "Desktop"
++    if candidate.is_dir():
++        return candidate
++    raise DesktopUnavailable("Desktop known folder unavailable")
++
++
+ class KnownFolderDesktop:
+     """Injectable Windows Known Folder adapter; never derives Desktop from env."""
+     def desktop(self) -> Path:
+-        if os.name != "nt":
+-            raise DesktopUnavailable("Desktop scope is unavailable on this host")
++        if os.name == "nt":
++            return self._windows_known_folder()
++        return windows_desktop_from_wsl()
++
++    def _windows_known_folder(self) -> Path:
+         class GUID(ctypes.Structure):
+             _fields_ = [("Data1", ctypes.c_ulong), ("Data2", ctypes.c_ushort),
+                         ("Data3", ctypes.c_ushort), ("Data4", ctypes.c_ubyte * 8)]
+@@ -61,11 +108,18 @@ class FindResult:
+     scope: tuple[str, ...] = (); candidates: int = 0; omitted: int = 0; visited: int = 0
+ 
+ 
++@dataclass(frozen=True)
++class ReadResult:
++    truth: str; path: str; content: str; bytes: int; mtime: float
++    truncated: bool; kind: str; reason: str = ""
++
++
+ class FileOperationService:
+     MAX_CONTENT_BYTES = 1_000_000
+     MAX_DIFF_CHARS = 4_000
+     MAX_FIND_FILES = 100
+     MAX_AUDIT_ENTRIES = 1_000
++    MAX_READ_CHARS = 12_000
+ 
+     def __init__(self, approved_roots, *, state_root: str | Path, desktop_adapter=None):
+         self.roots = tuple(self._validate_root(Path(p)) for p in approved_roots)
+@@ -96,7 +150,12 @@ class FileOperationService:
+         return path
+ 
+     def _desktop_root(self) -> Path:
+-        root = self._validate_root(Path(self.desktop_adapter.desktop()))
++        raw = Path(self.desktop_adapter.desktop())
++        try:
++            resolved = raw.resolve()
++        except OSError as exc:
++            raise DesktopUnavailable("Desktop known folder unavailable") from exc
++        root = self._validate_root(resolved)
+         if _inside(self.state_root, root) or _inside(root, self.state_root): raise ValueError("Desktop overlaps state root")
+         return root
+ 
+@@ -202,8 +261,10 @@ class FileOperationService:
+ 
+     def find(self, query: str, *, max_files: int = 100, desktop: bool = False) -> FindResult:
+         if not isinstance(query, str) or not query or not isinstance(max_files, int) or isinstance(max_files, bool) or not 1 <= max_files <= self.MAX_FIND_FILES: raise ValueError("invalid find request")
++        if desktop:
++            return self._find_desktop(query, max_files=max_files)
+         hits=[]; searched=0; visited=0; omitted=0; truncated=False
+-        roots = (self._desktop_root(),) if desktop else self.roots
++        roots = self.roots
+         for root in roots:
+             for base, dirs, names in os.walk(root, followlinks=False):
+                 safe_dirs=[]
+@@ -223,15 +284,166 @@ class FileOperationService:
+                     if self._protected(candidate) or candidate.is_symlink(): omitted += 1; continue
+                     if query.lower() not in str(candidate).lower(): continue
+                     try:
+-                        if candidate.stat().st_size > self.MAX_CONTENT_BYTES: omitted += 1; continue
++                        stat = candidate.stat()
++                        if stat.st_size > self.MAX_CONTENT_BYTES: omitted += 1; continue
+                         data = candidate.read_bytes()
+                     except OSError: omitted += 1; continue
+                     searched += 1
+-                    if len(data) <= self.MAX_CONTENT_BYTES and b"\0" not in data: hits.append({"path": str(candidate), "sha256": _sha(data), "bytes": len(data)})
++                    if len(data) <= self.MAX_CONTENT_BYTES and b"\0" not in data:
++                        hits.append({"path": str(candidate), "sha256": _sha(data), "bytes": len(data), "mtime": stat.st_mtime})
+                 if truncated: break
+             if truncated: break
+         return FindResult("CONFIRMED" if hits else "NOT_CHECKED" if truncated else "NO_MATCH", tuple(hits), searched, truncated, tuple(map(str, roots)), visited, omitted, visited)
+ 
++    def _desktop_file_hit(self, candidate: Path) -> dict | None:
++        try:
++            stat = candidate.stat()
++        except OSError:
++            return None
++        hit = {"path": str(candidate), "bytes": stat.st_size, "mtime": stat.st_mtime}
++        if stat.st_size > self.MAX_CONTENT_BYTES:
++            return hit
++        try:
++            data = candidate.read_bytes()
++        except OSError:
++            return hit
++        if b"\0" not in data:
++            hit["sha256"] = _sha(data)
++            hit["bytes"] = len(data)
++        return hit
++
++    def _find_desktop(self, query: str, *, max_files: int) -> FindResult:
++        """Name-first Desktop search so PDFs and Resume folders are not starved by decoy trees."""
++        needle = query.lower()
++        root = self._desktop_root()
++        hits: list[dict] = []
++        searched = visited = omitted = 0
++        truncated = False
++        visit_cap = max(max_files * 20, 400)
++
++        def add_file(candidate: Path) -> None:
++            nonlocal searched, visited, omitted, truncated
++            if len(hits) >= max_files or visited >= visit_cap:
++                truncated = True
++                return
++            visited += 1
++            if self._protected(candidate) or candidate.is_symlink():
++                omitted += 1
++                return
++            if needle not in str(candidate).lower():
++                return
++            hit = self._desktop_file_hit(candidate)
++            if hit is None:
++                omitted += 1
++                return
++            searched += 1
++            hits.append(hit)
++
++        try:
++            entries = list(os.scandir(root))
++        except OSError as exc:
++            raise ValueError("file operation unavailable") from exc
++        files: list[Path] = []
++        matching_dirs: list[Path] = []
++        for entry in entries:
++            path = Path(entry.path)
++            try:
++                is_symlink = entry.is_symlink()
++                is_dir = entry.is_dir(follow_symlinks=False)
++                is_file = entry.is_file(follow_symlinks=False)
++            except OSError:
++                omitted += 1
++                continue
++            if is_symlink or self._protected(path):
++                omitted += 1
++                continue
++            if is_file:
++                files.append(path)
++            elif is_dir and needle in entry.name.lower():
++                matching_dirs.append(path)
++        for path in files:
++            if truncated or len(hits) >= max_files:
++                truncated = True
++                break
++            add_file(path)
++        for directory in matching_dirs:
++            if truncated or len(hits) >= max_files:
++                truncated = True
++                break
++            visited += 1
++            if visited >= visit_cap:
++                truncated = True
++                break
++            for base, dirs, names in os.walk(directory, followlinks=False):
++                safe_dirs = []
++                for name in dirs:
++                    if truncated or len(hits) >= max_files or visited >= visit_cap:
++                        truncated = True
++                        break
++                    visited += 1
++                    nested = Path(base) / name
++                    if self._protected(nested) or nested.is_symlink():
++                        omitted += 1
++                    else:
++                        safe_dirs.append(name)
++                dirs[:] = safe_dirs
++                if truncated:
++                    break
++                for name in names:
++                    if truncated or len(hits) >= max_files or visited >= visit_cap:
++                        truncated = True
++                        break
++                    add_file(Path(base) / name)
++                if truncated:
++                    break
++        return FindResult("CONFIRMED" if hits else "NOT_CHECKED" if truncated else "NO_MATCH",
++                          tuple(hits), searched, truncated, (str(root),), visited, omitted, visited)
++
++    def read(self, path: str, *, desktop: bool = False, max_chars: int = 8_000) -> ReadResult:
++        if not isinstance(max_chars, int) or isinstance(max_chars, bool) or not 128 <= max_chars <= self.MAX_READ_CHARS:
++            raise ValueError("invalid read request")
++        target = self._path(path, exists=True, desktop=desktop)
++        if not target.is_file():
++            raise FileNotFoundError("file or checkpoint not found")
++        try:
++            stat = target.stat()
++        except OSError as exc:
++            raise ValueError("file operation unavailable") from exc
++        if stat.st_size > self.MAX_CONTENT_BYTES:
++            return ReadResult("NOT_CHECKED", str(target), "", stat.st_size, stat.st_mtime, False, "oversized",
++                              "file exceeds the read bound")
++        try:
++            data = target.read_bytes()
++        except OSError as exc:
++            raise ValueError("file operation unavailable") from exc
++        suffix = target.suffix.lower()
++        text, kind, reason = "", "text", ""
++        if suffix == ".docx":
++            try:
++                text, kind = _docx_text(data), "docx"
++            except Exception as exc:
++                return ReadResult("NOT_CHECKED", str(target), "", stat.st_size, stat.st_mtime, False, "docx",
++                                  f"docx extract failed: {type(exc).__name__}")
++        elif suffix == ".pdf":
++            text, kind = _pdf_text(data), "pdf"
++            if not text.strip():
++                return ReadResult("NOT_CHECKED", str(target), "", stat.st_size, stat.st_mtime, False, "pdf",
++                                  "no extractable PDF text")
++        elif b"\0" in data:
++            return ReadResult("NOT_CHECKED", str(target), "", stat.st_size, stat.st_mtime, False, "binary",
++                              "binary file")
++        else:
++            try:
++                text = data.decode("utf-8")
++            except UnicodeDecodeError:
++                text = data.decode("cp1252", "replace")
++        truncated = len(text) > max_chars
++        excerpt = text[:max_chars]
++        if not excerpt.strip():
++            return ReadResult("NOT_CHECKED", str(target), "", stat.st_size, stat.st_mtime, truncated, kind,
++                              reason or "empty file")
++        return ReadResult("CONFIRMED", str(target), excerpt, stat.st_size, stat.st_mtime, truncated, kind, reason)
++
+     def _tree(self, target: Path) -> tuple[str, int, bool, int]:
+         if target.is_file():
+             try:
+diff --git a/server/conversation_recipe.py b/server/conversation_recipe.py
+index 3ea5d54..613532d 100644
+--- a/server/conversation_recipe.py
++++ b/server/conversation_recipe.py
+@@ -27,14 +27,21 @@ async def run_conversation(recipe, messages: list[dict], emit=None):
+     all_loads_measured = True
+     contexts = getattr(recipe, "ctx_override", None) or {}
+     operating = getattr(recipe, "operating_profile", None)
+-    for index, model in enumerate(models):
+-        system = "You are a helpful assistant. This chat cannot run tools."
++    team_log = []
++    from li.herizon_identity import (
++        STAGE_SPEAKERS, collapse_repeated_paragraphs, conversation_run_indices,
++        herizon_stage_handoff, herizon_stage_system, repetition_detected,
++        strip_prompt_echo, strip_speaker_heading,
++    )
++    latest_user = next((str(message.get("content", "")) for message in reversed(messages) if message.get("role") == "user"), "")
++    run_indices = conversation_run_indices(latest_user, len(models))
++    for loop_i, index in enumerate(run_indices):
++        model = models[index]
++        system = herizon_stage_system(index, len(models), models)
+         turns = [dict(message) for message in messages]
+-        if index:
++        if loop_i:
+             turns.append({"role": "assistant", "content": answer})
+-            turns.append({"role": "user", "content":
+-                          "Revise the draft above to satisfy the preceding original user request, "
+-                          "using its supplied source material. Return only the final answer."})
++            turns.append({"role": "user", "content": herizon_stage_handoff(index, len(models))})
+         context = contexts.get(model, contexts.get("__all__", 16384))
+         stage_messages = leading_system_message([{"role": "system", "content": system}, *turns])
+         # Resolve the actual stage model off the event loop. Validated artifact
+@@ -62,11 +69,14 @@ async def run_conversation(recipe, messages: list[dict], emit=None):
+         client = LocalClient(model, num_ctx=context, keep_alive="30m", **generation)
+         if getattr(operating, "num_batch", None) is not None:
+             client.extra_options["num_batch"] = operating.num_batch
+-        if "qwen2.5" in client.tag.casefold():
+-            # These GGUFs advertise endoftext as EOS but render ChatML. Stop at
+-            # turn boundaries instead of generating fictitious later turns.
+-            client.extra_options["stop"] = ["<|im_end|>", "<|endoftext|>", "<|im_start|>"]
+-            client.extra_options["repeat_penalty"] = 1.1
++        speaker = STAGE_SPEAKERS[index] if index < len(STAGE_SPEAKERS) else f"Herizon {index + 1}"
++        stops = ["<|im_end|>", "<|endoftext|>", "<|im_start|>"]
++        for name in STAGE_SPEAKERS:
++            if name != speaker:
++                stops.append(f"\n{name}:")
++                stops.append(f"{name}:")
++        client.extra_options["stop"] = list(dict.fromkeys([*client.extra_options.get("stop", []), *stops]))
++        client.extra_options["repeat_penalty"] = max(float(client.extra_options.get("repeat_penalty", 1.0)), 1.18)
+         started = time.monotonic()
+         pieces, final, first_token_ms = [], None, None
+         stage_first_activity_ms, reasoning_seen = None, False
+@@ -83,7 +93,11 @@ async def run_conversation(recipe, messages: list[dict], emit=None):
+         try:
+             async for chunk in upstream:
+                 if chunk.get("error"):
+-                    raise RuntimeError("selected model runtime error: " + str(chunk["error"])[:400])
++                    err = str(chunk["error"])
++                    if pieces and "output limit" in err.lower():
++                        final = {"done": True, "done_reason": "stop"}
++                        break
++                    raise RuntimeError("selected model runtime error: " + err[:400])
+                 piece = (chunk.get("message") or {}).get("content", "")
+                 thinking = bool((chunk.get("message") or {}).get("thinking"))
+                 if (piece or thinking) and stage_first_activity_ms is None:
+@@ -100,14 +114,20 @@ async def run_conversation(recipe, messages: list[dict], emit=None):
+                 if piece:
+                     if first_token_ms is None:
+                         first_token_ms = (time.monotonic() - started) * 1000
+-                        if index == len(models) - 1:
++                        if visible_first_token_ms is None:
+                             visible_first_token_ms = (time.monotonic() - overall_started) * 1000
+                         emit("status", {"state": "generating" if index == len(models) - 1 else "reviewing",
+                                         **stage, "first_token_ms": visible_first_token_ms,
+                                         "stage_first_token_ms": first_token_ms})
+                     pieces.append(piece)
+-                    if index == len(models) - 1:
+-                        emit("delta", {"content": piece, **stage})
++                    joined = "".join(pieces)
++                    if repetition_detected(joined):
++                        collapsed = collapse_repeated_paragraphs(joined)
++                        pieces = [collapsed]
++                        emit("snapshot", {"content": collapsed, **stage})
++                        final = {"done": True, "done_reason": "stop"}
++                        break
++                    emit("delta", {"content": piece, **stage})
+                 if chunk.get("done"): final = chunk
+         finally:
+             close = getattr(upstream, "aclose", None)
+@@ -115,11 +135,43 @@ async def run_conversation(recipe, messages: list[dict], emit=None):
+                 await close()
+         if final is None:
+             raise RuntimeError("conversation stream ended without completion")
+-        if final.get("done_reason") == "length":
++        if final.get("done_reason") == "length" and not pieces:
+             raise RuntimeError("conversation reached its output limit; answer is incomplete")
+-        answer = "".join(pieces).strip()
++        answer = strip_speaker_heading(
++            collapse_repeated_paragraphs(strip_prompt_echo("".join(pieces).strip())), speaker)
++        used_think = operating.think if operating is not None else False
++        if not answer and used_think:
++            # Reasoning-only turns (common on short follow-ups) must still speak.
++            emit("status", {"state": "generating", **stage, "note": "Retrying audible reply"})
++            upstream = client.chat_stream(stage_messages, max_tokens=policy.budget.output_tokens, think=False)
++            try:
++                async for chunk in upstream:
++                    if chunk.get("error"):
++                        raise RuntimeError("selected model runtime error: " + str(chunk["error"])[:400])
++                    piece = (chunk.get("message") or {}).get("content", "")
++                    if piece:
++                        if first_token_ms is None:
++                            first_token_ms = (time.monotonic() - started) * 1000
++                            if visible_first_token_ms is None:
++                                visible_first_token_ms = (time.monotonic() - overall_started) * 1000
++                            emit("status", {"state": "generating" if index == len(models) - 1 else "reviewing",
++                                            **stage, "first_token_ms": visible_first_token_ms,
++                                            "stage_first_token_ms": first_token_ms})
++                        pieces.append(piece)
++                        emit("delta", {"content": piece, **stage})
++                    if chunk.get("done"):
++                        final = chunk
++            finally:
++                close = getattr(upstream, "aclose", None)
++                if close is not None:
++                    await close()
++            answer = strip_speaker_heading(
++                collapse_repeated_paragraphs(strip_prompt_echo("".join(pieces).strip())), speaker)
+         if not answer:
+-            raise RuntimeError("selected model returned no conversational content")
++            emit("status", {"state": "generating", **stage,
++                            "note": f"{speaker} returned no text; continuing with teammates"})
++        else:
++            team_log.append(f"{speaker}:\n{answer}" if len(models) > 1 else answer)
+         duration = final.get("eval_duration")
+         prompt_duration = final.get("prompt_eval_duration")
+         prompt_measured = isinstance(prompt_duration, (int, float)) and prompt_duration > 0
+@@ -144,6 +196,8 @@ async def run_conversation(recipe, messages: list[dict], emit=None):
+         emit("timing", timing)
+         stats.append({**timing, "input_tokens": final.get("prompt_eval_count"),
+                       "output_tokens": final.get("eval_count"), "wall_s": time.monotonic() - started})
+-    return RecipeResult(answer=answer, success=None, stats=stats, transcript=[], telemetry={},
++    if not team_log:
++        raise RuntimeError("selected model returned no conversational content")
++    return RecipeResult(answer="\n\n".join(team_log), success=None, stats=stats, transcript=[], telemetry={},
+                         models=models, residency=recipe.residency,
+                         notes={"mode": "conversation", "tools": False, "retained_residency": True})
+diff --git a/server/gateway.py b/server/gateway.py
+index 0fcdad9..456680c 100644
+--- a/server/gateway.py
++++ b/server/gateway.py
+@@ -1078,14 +1078,21 @@ def _project_store():
+     return ProjectStore(config.ROOT / "state" / "projects.sqlite3")
+ 
+ 
+-def _active_file_service():
++def _file_service(*, desktop: bool = False):
+     from li.file_operations import FileOperationService
+     store = _project_store()
+     try:
+-        project = store.current()
++        try:
++            roots = [store.current().root]
++        except KeyError:
++            if not desktop:
++                raise
++            workspace = Path(config.WORKSPACE_DIR)
++            workspace.mkdir(parents=True, exist_ok=True)
++            roots = [workspace]
+     finally:
+         store.close()
+-    return FileOperationService([project.root], state_root=config.ROOT / "state" / "file_operations")
++    return FileOperationService(roots, state_root=config.ROOT / "state" / "file_operations")
+ 
+ 
+ @app.get("/v1/projects")
+@@ -1128,7 +1135,7 @@ async def projects_select(request: Request) -> dict[str, object]:
+ async def _file_request(request: Request, operation: str) -> JSONResponse:
+     body = await _json_object(request)
+     allowed = {
+-        "find": {"query", "max_files", "scope"}, "audit": {"path", "scope"},
++        "find": {"query", "max_files", "scope"}, "audit": {"path", "scope"}, "read": {"path", "scope", "max_chars"},
+         "create": {"path", "content", "confirm", "scope"}, "amend": {"path", "old", "new", "expected_hash", "confirm", "scope"},
+         "restore": {"path", "checkpoint_id", "expected_hash", "confirm", "scope"},
+     }[operation]
+@@ -1136,16 +1143,17 @@ async def _file_request(request: Request, operation: str) -> JSONResponse:
+         raise HTTPException(422, "unknown file-operation fields")
+     if operation in {"create", "amend", "restore"} and body.get("confirm") is not True:
+         raise HTTPException(422, "confirm must be literal true")
+-    required = {"find": ("query",), "audit": ("path",), "create": ("path", "content"), "amend": ("path", "old", "new"), "restore": ("path", "checkpoint_id", "expected_hash")}[operation]
+-    if any(not isinstance(body.get(key), str) for key in required) or ("max_files" in body and (not isinstance(body["max_files"], int) or isinstance(body["max_files"], bool))):
++    required = {"find": ("query",), "audit": ("path",), "read": ("path",), "create": ("path", "content"), "amend": ("path", "old", "new"), "restore": ("path", "checkpoint_id", "expected_hash")}[operation]
++    if any(not isinstance(body.get(key), str) for key in required) or ("max_files" in body and (not isinstance(body["max_files"], int) or isinstance(body["max_files"], bool))) or ("max_chars" in body and (not isinstance(body["max_chars"], int) or isinstance(body["max_chars"], bool))):
+         raise HTTPException(422, "invalid file-operation field types")
+     if body.get("scope", "project") not in {"project", "desktop"}:
+         raise HTTPException(422, "scope must be project or desktop")
+     desktop = body.get("scope") == "desktop"
+     try:
+-        service = _active_file_service()
++        service = _file_service(desktop=desktop)
+         if operation == "find": result = await asyncio.to_thread(service.find, body.get("query"), max_files=body.get("max_files", 100), desktop=desktop)
+         elif operation == "audit": result = await asyncio.to_thread(service.audit, body.get("path"), desktop=desktop)
++        elif operation == "read": result = await asyncio.to_thread(service.read, body.get("path"), desktop=desktop, max_chars=body.get("max_chars", 8000))
+         elif operation == "create": result = await asyncio.to_thread(service.create, body.get("path"), body.get("content"), desktop=desktop)
+         elif operation == "amend": result = await asyncio.to_thread(service.amend, body.get("path"), body.get("old"), body.get("new"), expected_hash=body.get("expected_hash"), desktop=desktop)
+         else: result = await asyncio.to_thread(service.restore, body.get("path"), body.get("checkpoint_id"), expected_hash=body.get("expected_hash"), desktop=desktop)
+@@ -1166,6 +1174,8 @@ async def _file_request(request: Request, operation: str) -> JSONResponse:
+ 
+ @app.post("/v1/files/find")
+ async def files_find(request: Request) -> JSONResponse: return await _file_request(request, "find")
++@app.post("/v1/files/read")
++async def files_read(request: Request) -> JSONResponse: return await _file_request(request, "read")
+ @app.post("/v1/files/audit")
+ async def files_audit(request: Request) -> JSONResponse: return await _file_request(request, "audit")
+ @app.post("/v1/files/create")
+diff --git a/tests/test_conversation_recipe.py b/tests/test_conversation_recipe.py
+index 66d3fc9..f437f75 100644
+--- a/tests/test_conversation_recipe.py
++++ b/tests/test_conversation_recipe.py
+@@ -2,6 +2,198 @@ import asyncio
+ from types import SimpleNamespace
+ 
+ 
++def test_herizon_identity_is_injected_and_knows_local_files(monkeypatch):
++    from server.conversation_recipe import run_conversation
++    from farm import client
++    from li.herizon_identity import HERIZON_CHAT_SYSTEM
++    captured = []
++    class Client:
++        def __init__(self, key, **kwargs):
++            self.tag, self.extra_options = key, {}
++        async def chat_stream(self, messages, **kwargs):
++            captured.append(messages)
++            yield {"message": {"content": "I am Herizon."}, "done": True, "done_reason": "stop"}
++    monkeypatch.setattr(client, "LocalClient", Client)
++    recipe = SimpleNamespace(slots={"worker": "model"}, _require_fit=lambda: {}, residency="single")
++    asyncio.run(run_conversation(recipe, [{"role": "user", "content": "Who are you?"}]))
++    system = captured[0][0]["content"]
++    assert captured[0][0]["role"] == "system"
++    assert "Herizon" in system
++    assert "This chat cannot run tools." not in system
++    assert "Q-RAG" in system
++    assert "desktop" in system.lower()
++    assert "never say you lack a qrag system" in system.lower()
++    assert "5070" in system
++    assert ".manifest" in system.lower()
++    assert "offline" in system.lower()
++    assert HERIZON_CHAT_SYSTEM.splitlines()[0] in system
++    assert "never quote" in system.lower() or "never recite" in system.lower()
++    assert "do not invent" in system.lower()
++
++
++def test_team_system_states_real_gpu_and_how_many_bots(monkeypatch):
++    from server.conversation_recipe import run_conversation
++    from farm import client
++    captured = []
++    class Client:
++        def __init__(self, key, **kwargs):
++            self.tag, self.extra_options = key, {}
++        async def chat_stream(self, messages, **kwargs):
++            captured.append(messages)
++            yield {"message": {"content": "Three of us on the 5070 Ti."}, "done": True, "done_reason": "stop"}
++    monkeypatch.setattr(client, "LocalClient", Client)
++    recipe = SimpleNamespace(
++        slots={"a": "qwen3.5:4b", "b": "qwen3.5:4b-code", "c": "qwen2.5-coder:3b-instruct-q4_K_M"},
++        _require_fit=lambda: {}, residency="concurrent")
++    asyncio.run(run_conversation(recipe, [{"role": "user", "content": "How many AI are running?"}]))
++    system = captured[0][0]["content"]
++    assert "5070" in system
++    assert "slot 1 of 3" in system
++    assert "qwen3.5:4b" in system
++    assert "not a 70B" in system.lower() or "not a 70b" in system.lower()
++    assert "6900" in system
++
++
++def test_addressed_scout_runs_only_that_stage(monkeypatch):
++    from server.conversation_recipe import run_conversation
++    from farm import client
++    from li.herizon_identity import addressed_stage
++    used = []
++    class Client:
++        def __init__(self, key, **kwargs):
++            self.tag, self.extra_options = key, {}
++            used.append(key)
++        async def chat_stream(self, messages, **kwargs):
++            yield {"message": {"content": "Scout found the file."}, "done": True, "done_reason": "stop"}
++    monkeypatch.setattr(client, "LocalClient", Client)
++    recipe = SimpleNamespace(slots={"a": "lead-tag", "b": "review-tag", "c": "scout-tag"},
++                             _require_fit=lambda: {}, residency="single")
++    assert addressed_stage("Scout, look on the desktop", 3) == 2
++    result = asyncio.run(run_conversation(recipe, [{"role": "user", "content": "Scout, look on the desktop"}]))
++    assert used == ["scout-tag"]
++    assert "Scout found the file." in result.answer
++
++
++def test_empty_lead_does_not_abort_teammates(monkeypatch):
++    from server.conversation_recipe import run_conversation
++    from farm import client
++    used = []
++    class Client:
++        def __init__(self, key, **kwargs):
++            self.tag, self.extra_options = key, {}
++            used.append(key)
++        async def chat_stream(self, messages, **kwargs):
++            if self.tag == "lead-tag":
++                yield {"message": {"content": ""}, "done": True, "done_reason": "stop"}
++                return
++            yield {"message": {"content": "Reviewer checking in."}, "done": True, "done_reason": "stop"}
++    monkeypatch.setattr(client, "LocalClient", Client)
++    recipe = SimpleNamespace(slots={"a": "lead-tag", "b": "review-tag", "c": "scout-tag"},
++                             _require_fit=lambda: {}, residency="single")
++    result = asyncio.run(run_conversation(recipe, [{"role": "user", "content": "What model are you?"}]))
++    assert "lead-tag" in used and "review-tag" in used
++    assert "Reviewer checking in." in result.answer
++
++
++def test_talking_to_scout_runs_only_scout(monkeypatch):
++    from server.conversation_recipe import run_conversation
++    from farm import client
++    used = []
++    class Client:
++        def __init__(self, key, **kwargs):
++            self.tag, self.extra_options = key, {}
++            used.append(key)
++        async def chat_stream(self, messages, **kwargs):
++            yield {"message": {"content": "Scout here. I think we should look first."}, "done": True, "done_reason": "stop"}
++    monkeypatch.setattr(client, "LocalClient", Client)
++    recipe = SimpleNamespace(slots={"a": "lead-tag", "b": "review-tag", "c": "scout-tag"},
++                             _require_fit=lambda: {}, residency="single")
++    result = asyncio.run(run_conversation(recipe, [{"role": "user", "content": "So, what about you, Scout? What do you think?"}]))
++    assert used == ["scout-tag"]
++    assert "Scout here." in result.answer
++
++
++def test_yeah_reviewer_runs_only_reviewer(monkeypatch):
++    from server.conversation_recipe import run_conversation
++    from farm import client
++    from li.herizon_identity import addressed_stage, conversation_run_indices, strip_speaker_heading
++    used = []
++    class Client:
++        def __init__(self, key, **kwargs):
++            self.tag, self.extra_options = key, {}
++            used.append(key)
++        async def chat_stream(self, messages, **kwargs):
++            yield {"message": {"content": "Herizon Reviewer: Herizon Reviewer, all good."}, "done": True, "done_reason": "stop"}
++    monkeypatch.setattr(client, "LocalClient", Client)
++    recipe = SimpleNamespace(slots={"a": "lead-tag", "b": "review-tag", "c": "scout-tag"},
++                             _require_fit=lambda: {}, residency="single")
++    assert addressed_stage("Yeah reviewer what's going on", 3) == 1
++    assert addressed_stage("So, what about you, Scout? What do you think?", 3) == 2
++    assert addressed_stage("While I'm talking to Scout now.", 3) == 2
++    assert addressed_stage("Okay, what about the reviewer?", 3) == 1
++    assert conversation_run_indices("So, what about you, Scout? What do you think?", 3) == [2]
++    assert conversation_run_indices("Okay, what about the reviewer?", 3) == [1]
++    assert addressed_stage("Hey, Lee, how many AI are running?", 3) == 0
++    assert conversation_run_indices("What's going on", 3) == [0, 1, 2]
++    assert conversation_run_indices("work together on this", 3) == [0, 1, 2]
++    assert conversation_run_indices("review this complete source", 3) == [0, 1, 2]
++    assert conversation_run_indices("find the resume on the desktop", 3) == [0, 1, 2]
++    result = asyncio.run(run_conversation(recipe, [{"role": "user", "content": "Yeah reviewer what's going on"}]))
++    assert used == ["review-tag"]
++    assert result.answer.count("Herizon Reviewer:") == 1
++    assert "all good." in result.answer
++    assert strip_speaker_heading("Herizon Reviewer: Herizon Reviewer, all good.", "Herizon Reviewer") == "all good."
++
++
++def test_repeated_team_paragraphs_are_collapsed_once():
++    from li.herizon_identity import collapse_repeated_paragraphs, repetition_detected
++    paragraph = (
++        "The file that opened on your desktop was Resume_Jarvis_2026_Updated.pdf. "
++        "This is a PDF file. When you double-click a PDF on Windows, it opens in Adobe."
++    )
++    looping = "\n\n".join(
++        [f"Herizon Lead: {paragraph}", f"Herizon Reviewer: {paragraph}", f"Herizon Scout: {paragraph}"] * 4
++    )
++    assert repetition_detected(looping)
++    collapsed = collapse_repeated_paragraphs(looping)
++    assert collapsed.count("This is a PDF file") == 1
++    assert "Resume_Jarvis_2026_Updated.pdf" in collapsed
++
++
++def test_prompt_echo_is_stripped_to_a_short_herizon_reply():
++    from li.herizon_identity import strip_prompt_echo
++    dumped = (
++        "You are Herizon, the local presence for Local Intelligence on this Windows PC owned by JE Horizon LLC. "
++        "This chat does not leave the PC. Never say you lack a QRAG system. "
++        "Each local drive root carries a file inventory: .MANIFEST.paths.txt"
++    )
++    assert strip_prompt_echo(dumped) == "I'm Herizon. What should we work on?"
++    assert strip_prompt_echo("I'm Herizon.") == "I'm Herizon."
++
++
++def test_empty_thinking_turn_retries_without_think(monkeypatch):
++    from server.conversation_recipe import run_conversation
++    from farm import client
++    calls = []
++    class Client:
++        def __init__(self, key, **kwargs):
++            self.tag, self.extra_options = key, {}
++        async def chat_stream(self, messages, **kwargs):
++            calls.append(kwargs)
++            if kwargs.get("think"):
++                yield {"message": {"thinking": "private reasoning"}, "done": True, "done_reason": "stop"}
++                return
++            yield {"message": {"content": "I am Herizon, running locally."}, "done": True, "done_reason": "stop"}
++    monkeypatch.setattr(client, "LocalClient", Client)
++    profile = SimpleNamespace(think=True, temperature=0, seed=73, output_tokens=2048)
++    recipe = SimpleNamespace(slots={"worker": "model"}, _require_fit=lambda: {}, residency="single",
++                             operating_profile=profile)
++    result = asyncio.run(run_conversation(recipe, [{"role": "user", "content": "with your abilities."}]))
++    assert result.answer == "I am Herizon, running locally."
++    assert calls[0]["think"] is True
++    assert calls[1]["think"] is False
++
++
+ def test_operating_conversation_preserves_measured_reasoning_and_output_settings(monkeypatch):
+     from server.conversation_recipe import run_conversation
+     from farm import client
+@@ -75,10 +267,11 @@ def test_long_current_request_reaches_reviewer_once_without_journal_mutation(mon
+     recipe = SimpleNamespace(slots={"builder": "unknown-builder", "reviewer": "unknown-reviewer"},
+         _require_fit=lambda: {}, residency="concurrent", ctx_override={"__all__": 32768})
+     result = asyncio.run(run_conversation(recipe, messages))
+-    assert result.answer == "Complete draft."
++    assert "Complete draft." in result.answer
+     assert len(calls) == 2
+     assert sum(turn["content"].count(request) for turn in calls[1]) == 1
+-    assert calls[1][-2] == {"role": "assistant", "content": "Complete draft."}
++    assert calls[1][-2]["role"] == "assistant"
++    assert "Complete draft." in calls[1][-2]["content"]
+     assert messages == [{"role": "user", "content": request}]
+ 
+ 
+@@ -91,8 +284,8 @@ def test_conversation_uses_selected_components_without_tools_or_eviction(monkeyp
+             self.key, self.tag, self.extra_options = key, "Qwen2.5-Coder", {}
+         async def chat_stream(self, messages, **kwargs):
+             assert kwargs == {"max_tokens": 4096, "think": False}
+-            assert self.extra_options["stop"] == ["<|im_end|>", "<|endoftext|>", "<|im_start|>"]
+-            assert self.extra_options["repeat_penalty"] == 1.1
++            assert "<|im_end|>" in self.extra_options["stop"]
++            assert self.extra_options["repeat_penalty"] >= 1.1
+             calls.append((self.key, messages))
+             yield {"message": {"content": "Hello there."}, "done": True, "done_reason": "stop", "eval_count": 3, "prompt_eval_count": 5}
+     monkeypatch.setattr(client, "LocalClient", Client)
+@@ -100,11 +293,14 @@ def test_conversation_uses_selected_components_without_tools_or_eviction(monkeyp
+                              _require_fit=lambda: {"mode": "concurrent"}, residency="concurrent", ctx_override={"__all__": 16384})
+     messages = [{"role": "user", "content": "Say hello."}]
+     result = asyncio.run(run_conversation(recipe, messages))
+-    assert result.answer == "Hello there."
++    assert "Hello there." in result.answer
++    assert "Herizon Lead" in result.answer and "Herizon Reviewer" in result.answer
+     assert [key for key, _ in calls] == ["builder-tag", "critic-tag"]
+     assert result.notes["mode"] == "conversation"
+-    assert calls[1][1][-2] == {"role": "assistant", "content": "Hello there."}
++    assert calls[1][1][-2]["role"] == "assistant"
++    assert "Hello there." in calls[1][1][-2]["content"]
+     assert "Hello there." not in calls[1][1][-1]["content"]
++    assert "Teammate turn" in calls[1][1][-1]["content"]
+     assert sum(turn["content"].count("Say hello.") for turn in calls[1][1]) == 1
+     assert calls[0][1][-1] == messages[0]
+     assert messages == [{"role": "user", "content": "Say hello."}]
+@@ -149,11 +345,13 @@ def test_final_stage_streams_before_completion_and_closes_on_cancel(monkeypatch)
+                                  _require_fit=lambda: {}, residency="concurrent")
+         def emit(kind, data):
+             events.append((kind, data))
+-            if kind == "delta": first.set()
++            if kind == "delta" and data.get("content") == "Final ":
++                first.set()
+         task = asyncio.create_task(run_conversation(recipe, [{"role": "user", "content": "hello"}], emit=emit))
+         await asyncio.wait_for(first.wait(), .5)
+         assert not task.done()
+-        assert [data["content"] for kind, data in events if kind == "delta"] == ["Final "]
++        streamed = [data["content"] for kind, data in events if kind == "delta"]
++        assert "draft" in streamed and "Final " in streamed
+         task.cancel()
+         import pytest
+         with pytest.raises(asyncio.CancelledError): await task
+@@ -233,8 +431,8 @@ def test_team_timings_include_draft_latency_and_all_model_loads(monkeypatch):
+     asyncio.run(conversation_recipe.run_conversation(recipe, [{"role": "user", "content": "hello"}],
+                 emit=lambda kind, data: events.append((kind, data))))
+     timings = [data for kind, data in events if kind == "timing"]
+-    assert timings[0]["first_token_ms"] is None
+-    assert timings[-1]["first_token_ms"] == 8000
++    assert timings[0]["first_token_ms"] == 5000
++    assert timings[-1]["first_token_ms"] == 5000
+     assert timings[-1]["stage_first_token_ms"] == 2000
+     assert timings[-1]["loading_ms"] == 400
+ 
+diff --git a/tests/test_file_operations.py b/tests/test_file_operations.py
+index 9f749b8..e9382cf 100644
+--- a/tests/test_file_operations.py
++++ b/tests/test_file_operations.py
+@@ -164,6 +164,44 @@ def test_checkpoint_metadata_is_bound_to_content_addressed_identity(tmp_path):
+         service.restore("x.txt", first.checkpoint_id, expected_hash=second.after_hash)
+ 
+ 
++def test_read_returns_text_excerpt(tmp_path):
++    service, root = _service(tmp_path)
++    (root / "note.txt").write_text("hello from disk", encoding="utf-8")
++    found = service.read("note.txt")
++    assert found.truth == "CONFIRMED" and "hello from disk" in found.content
++
++
++def test_wsl_desktop_maps_windows_profile_without_reading_env(tmp_path, monkeypatch):
++    from pathlib import Path
++    from li.file_operations import DesktopUnavailable, windows_desktop_from_wsl
++    users = tmp_path / "Users"
++    desktop = users / "user" / "Desktop"
++    desktop.mkdir(parents=True)
++    monkeypatch.setattr(Path, "home", classmethod(lambda cls: Path("/home/user")))
++    assert windows_desktop_from_wsl(users_root=users) == desktop
++    with pytest.raises(DesktopUnavailable):
++        windows_desktop_from_wsl(users_root=tmp_path / "missing")
++
++
++def test_desktop_find_matches_names_first_and_includes_binary_pdfs(tmp_path):
++    from li.file_operations import FileOperationService
++    root = tmp_path / "project"; root.mkdir(); desktop = tmp_path / "desktop"; desktop.mkdir()
++    for index in range(80):
++        decoy = desktop / f"zz-decoy-{index:03d}"
++        decoy.mkdir()
++        (decoy / "noise.txt").write_text("no", encoding="utf-8")
++    (desktop / "Resume_Jarvis.pdf").write_bytes(b"%PDF-1.4\0resume")
++    resumes = desktop / "Resumes"; resumes.mkdir()
++    (resumes / "old-resume.docx").write_bytes(b"PK\0docx")
++    adapter = type("Desktop", (), {"desktop": lambda self: desktop})()
++    service = FileOperationService([root], state_root=tmp_path / "state", desktop_adapter=adapter)
++    found = service.find("resume", desktop=True, max_files=20)
++    names = {Path(hit["path"]).name for hit in found.hits}
++    assert "Resume_Jarvis.pdf" in names
++    assert "old-resume.docx" in names
++    assert found.truth == "CONFIRMED"
++
++
+ def test_desktop_find_uses_validated_adapter_root_and_audit_omits_unsafe_entries(tmp_path):
+     from li.file_operations import FileOperationService
+     root = tmp_path / "project"; root.mkdir(); desktop = tmp_path / "desktop"; desktop.mkdir()
+diff --git a/tests/test_gateway_security.py b/tests/test_gateway_security.py
+index a84f385..944e13c 100644
+--- a/tests/test_gateway_security.py
++++ b/tests/test_gateway_security.py
+@@ -263,8 +263,21 @@ def test_client_project_routes_replace_any_durable_project_store_with_tmp_store(
+ 
+ 
+ def test_desktop_scope_reports_explicit_not_checked_unavailable(monkeypatch, tmp_path):
++    from li.file_operations import DesktopUnavailable
+     client = _client(monkeypatch, tmp_path); client.get("/")
+     root = tmp_path / "registered"; root.mkdir()
+     client.post("/v1/projects/select", json={"root": str(root), "name": "Registered"})
++    monkeypatch.setattr("li.file_operations.KnownFolderDesktop.desktop",
++                        lambda self: (_ for _ in ()).throw(DesktopUnavailable("forced")))
+     response = client.post("/v1/files/find", json={"query": "x", "scope": "desktop"})
+     assert response.status_code == 503 and response.json()["detail"]["truth"] == "NOT_CHECKED"
++
++
++def test_desktop_find_without_active_project_does_not_404(monkeypatch, tmp_path):
++    from li.file_operations import DesktopUnavailable
++    client = _client(monkeypatch, tmp_path); client.get("/")
++    monkeypatch.setattr("li.file_operations.KnownFolderDesktop.desktop",
++                        lambda self: (_ for _ in ()).throw(DesktopUnavailable("forced")))
++    response = client.post("/v1/files/find", json={"query": "resume", "scope": "desktop"})
++    assert response.status_code == 503
++    assert response.json()["detail"]["truth"] == "NOT_CHECKED"

@@ -1,0 +1,11 @@
+# Lead Rescue artwork provenance
+
+Created with the built-in image-generation tool. Fictional illustrative scenes, not customers, testimonials or proof of product operation. Original generated PNGs are retained under the Codex generated_images directory and copied unchanged into images/. Google Ads assets are explicitly attested IS_SYNTHETIC.
+
+## Square prompt
+
+Create a square 1:1 photorealistic editorial advertising image for Lead Rescue, voice receptionist and lead-inbox software for blue-collar contractor business owners. A fictional middle-aged HVAC owner-operator in a clean practical navy work shirt sits at a compact workshop desk reviewing a smartphone held naturally while an open laptop faces away from camera. Subtle organized HVAC tools and a closed service van visible out of focus behind him. Focus on the business owner organizing incoming work, not performing home repairs. Authentic natural daylight, candid professional photography, lifelike hands, restrained navy and warm neutral palette. One person, centered within the middle 80 percent, tight useful composition. Absolutely no text, numbers, captions, logo, watermark, graphical overlay, fake UI, readable screen, badges, ratings or customer testimonials. This is an illustrative fictional scene, not a photo of an actual customer. Output one high-quality square image.
+
+## Landscape prompt
+
+Create a wide landscape 1.91:1 photorealistic editorial advertising image for Lead Rescue, voice receptionist and lead-inbox software for trade business owners. A fictional woman plumbing business owner in practical slate workwear at a tidy small workshop office, calmly wearing a discreet telephone headset beside a laptop and closed job folder. Laptop screen angled away so no interface is visible; neatly stored plumbing fittings subtly establish trade business context. Natural side-window light, realistic skin and hands, navy and warm neutral colors, documentary-quality commercial photography, subject and useful objects centered in middle 80 percent. No text, captions, logo, watermark, graphic overlays, fake app UI, visible customer data, ratings, testimonial, SMS display or claims. Do not imply she is a real user or employee of any brand. One complete scene, no collage. Output one high-quality landscape image suitable for 1200 by 628 pixel ad format.

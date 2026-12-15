@@ -1,0 +1,77 @@
+[
+  {
+    "resource_name": "customers/3166448003/customerAssets/334706981108~SITELINK",
+    "previous_status": "ENABLED",
+    "text": "Shop All Under $25"
+  },
+  {
+    "resource_name": "customers/3166448003/customerAssets/334792361759~SITELINK",
+    "previous_status": "ENABLED",
+    "text": "Under $10 Deals"
+  },
+  {
+    "resource_name": "customers/3166448003/customerAssets/334792361762~SITELINK",
+    "previous_status": "ENABLED",
+    "text": "Shop All Under $25"
+  },
+  {
+    "resource_name": "customers/3166448003/customerAssets/334792361765~SITELINK",
+    "previous_status": "ENABLED",
+    "text": "Best Sellers"
+  },
+  {
+    "resource_name": "customers/3166448003/customerAssets/334792361768~SITELINK",
+    "previous_status": "ENABLED",
+    "text": "Gifts Under $25"
+  },
+  {
+    "resource_name": "customers/3166448003/customerAssets/334907746921~SITELINK",
+    "previous_status": "ENABLED",
+    "text": "Small Space Solutions"
+  },
+  {
+    "resource_name": "customers/3166448003/customerAssets/335213384310~SITELINK",
+    "previous_status": "ENABLED",
+    "text": "Shop All Products"
+  },
+  {
+    "resource_name": "customers/3166448003/customerAssets/335213384313~SITELINK",
+    "previous_status": "ENABLED",
+    "text": "Under $25"
+  },
+  {
+    "resource_name": "customers/3166448003/customerAssets/335213384316~SITELINK",
+    "previous_status": "ENABLED",
+    "text": "Under $15"
+  },
+  {
+    "resource_name": "customers/3166448003/customerAssets/335213384319~SITELINK",
+    "previous_status": "ENABLED",
+    "text": "Under $10"
+  },
+  {
+    "resource_name": "customers/3166448003/customerAssets/335213384322~SITELINK",
+    "previous_status": "ENABLED",
+    "text": "Gift Ideas"
+  },
+  {
+    "resource_name": "customers/3166448003/customerAssets/335344659122~CALLOUT",
+    "previous_status": "ENABLED",
+    "text": "Under $25"
+  },
+  {
+    "resource_name": "customers/3166448003/customerAssets/335344659125~CALLOUT",
+    "previous_status": "ENABLED",
+    "text": "Trending Smart Finds"
+  },
+  {
+    "resource_name": "customers/3166448003/customerAssets/335344659128~CALLOUT",
+    "previous_status": "ENABLED",
+    "text": "Secure Checkout"
+  },
+  {
+    "resource_name": "customers/3166448003/customerAssets/335344659131~CALLOUT",
+    "previous_status": "ENABLED",
+    "text": "Limited Time Deals"
+  }
+]

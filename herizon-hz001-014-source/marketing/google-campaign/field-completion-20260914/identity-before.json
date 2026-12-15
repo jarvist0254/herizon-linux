@@ -1,0 +1,38 @@
+[
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/334578963354",
+      "textAsset": {
+        "text": "JE Horizon"
+      }
+    },
+    "campaignAsset": {
+      "resourceName": "customers/3166448003/campaignAssets/24227564609~334578963354~BUSINESS_NAME",
+      "fieldType": "BUSINESS_NAME",
+      "status": "PAUSED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/418694909702",
+      "imageAsset": {
+        "fullSize": {
+          "url": "https://tpc.googlesyndication.com/simgad/15325815738153918698"
+        }
+      }
+    },
+    "campaignAsset": {
+      "resourceName": "customers/3166448003/campaignAssets/24227564609~418694909702~BUSINESS_LOGO",
+      "fieldType": "BUSINESS_LOGO",
+      "status": "PAUSED"
+    }
+  }
+]

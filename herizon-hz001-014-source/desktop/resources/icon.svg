@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Local Intelligence">
+  <rect width="256" height="256" rx="52" fill="#101820"/>
+  <path d="M42 128c0-47 38-86 86-86s86 39 86 86-38 86-86 86" fill="none" stroke="#334352" stroke-width="10"/>
+  <path d="M58 128c0-39 31-70 70-70 28 0 53 17 64 41" fill="none" stroke="#62d4c7" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="194" cy="104" r="13" fill="#62d4c7"/>
+  <path d="M78 94v71h43M143 94v71" fill="none" stroke="#f1f5f7" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

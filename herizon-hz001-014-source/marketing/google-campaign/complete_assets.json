@@ -1,0 +1,212 @@
+{
+  "business_name": "JE Horizon",
+  "groups": {
+    "Lead Rescue | Contractor Follow-up": {
+      "headlines": [
+        "Lead Rescue Waitlist",
+        "Missed-Call Text-Back",
+        "Contractor Lead Follow-Up",
+        "One Inbox for New Leads",
+        "Built for Busy Contractors",
+        "Keep Missed Calls in View",
+        "AI Drafts. You Approve.",
+        "Follow Up From One Inbox",
+        "Explore Starter and Pro",
+        "Usage Caps You Can See",
+        "See the Text-Back Workflow",
+        "For Plumbing and HVAC Teams",
+        "Get Ready for Your Next Lead",
+        "Join the Contractor Waitlist",
+        "US Carrier Review Pending"
+      ],
+      "descriptions": [
+        "Join the waitlist for missed-call text-back for contractors. US carrier review is pending.",
+        "Lead follow-up software: a job inbox and AI drafts you approve. Join the waitlist.",
+        "On a job when the phone rings? See the planned text-back workflow. Join the waitlist.",
+        "Compare Starter and Pro, usage caps and the job inbox. No card to join the waitlist."
+      ],
+      "sitelinks": [
+        [
+          "Text-Back Workflow",
+          "https://leadrescue.jehorizon.com/#how",
+          "See how missed-call follow-up works",
+          "Explore caller reply to owner alert"
+        ],
+        [
+          "Starter and Pro Plans",
+          "https://leadrescue.jehorizon.com/#pricing",
+          "Compare features and usage caps",
+          "Read the current waitlist offer"
+        ],
+        [
+          "Contractor Questions",
+          "https://leadrescue.jehorizon.com/#faq",
+          "Check setup and carrier status",
+          "Get answers before joining"
+        ],
+        [
+          "Join the Waitlist",
+          "https://leadrescue.jehorizon.com/#waitlist",
+          "Register interest in Lead Rescue",
+          "No card required for the waitlist"
+        ],
+        [
+          "Missed-Call Calculator",
+          "https://leadrescue.jehorizon.com/#roi",
+          "Explore your own call assumptions",
+          "Estimates are not promised revenue"
+        ],
+        [
+          "About JE Horizon",
+          "https://jehorizon.com/about/",
+          "Meet the company behind the tools",
+          "Read about our software direction"
+        ]
+      ],
+      "callouts": [
+        "Contractor Waitlist",
+        "AI Drafts, You Approve",
+        "One Lead Inbox",
+        "Visible Usage Caps"
+      ]
+    },
+    "PyRe | Local Python Execution": {
+      "headlines": [
+        "PyRe Release Preview",
+        "Local Python Execution",
+        "Local Python Job Runner",
+        "Plan Your Python Workloads",
+        "Keep Durable Run Records",
+        "Explore the PyRe Harness",
+        "Python Resource Planning",
+        "Your Workload, Your Machine",
+        "Review Your Run History",
+        "Conservative CPU/GPU Routing",
+        "Start With CPU Execution",
+        "Bring Your Python Workload",
+        "Inspect the Execution Plan",
+        "A Harness for Local Runs",
+        "See What PyRe Is Building"
+      ],
+      "descriptions": [
+        "A local Python execution harness with resource planning. Release review is pending.",
+        "Plan local workloads and keep durable run records. Explore PyRe's release preview.",
+        "Local Python job runner with conservative CPU/GPU routing. Public package not posted yet.",
+        "Bring your own trusted Python workload. Read the harness details and release status."
+      ],
+      "sitelinks": [
+        [
+          "PyRe Overview",
+          "https://jehorizon.com/pyre/",
+          "Explore the local execution harness",
+          "Keep Python work on your machine"
+        ],
+        [
+          "How PyRe Runs",
+          "https://jehorizon.com/pyre/#how",
+          "Read the workload execution flow",
+          "Explore planning and run records"
+        ],
+        [
+          "PyRe Release Status",
+          "https://jehorizon.com/pyre/#release",
+          "Check current package readiness",
+          "See what remains before release"
+        ],
+        [
+          "Product Roadmap",
+          "https://jehorizon.com/roadmap/",
+          "Follow JE Horizon development",
+          "Read planned work and milestones"
+        ],
+        [
+          "About JE Horizon",
+          "https://jehorizon.com/about/",
+          "Meet the company behind PyRe",
+          "Learn about our software direction"
+        ],
+        [
+          "Privacy Information",
+          "https://jehorizon.com/privacy/",
+          "Read the company privacy policy",
+          "Understand website data handling"
+        ]
+      ],
+      "callouts": [
+        "Local Python Workloads",
+        "CPU-First Execution",
+        "Durable Run Records",
+        "Resource Planning"
+      ]
+    },
+    "FilePerch | Windows File Search": {
+      "headlines": [
+        "FilePerch Private Alpha",
+        "Local AI File Finder",
+        "Semantic File Search Windows",
+        "Find Files by Description",
+        "Describe the File You Recall",
+        "Check That a File Exists",
+        "Your Local Index, Searchable",
+        "Built for Windows Files",
+        "Search Beyond the Filename",
+        "See Paths You Can Inspect",
+        "Find the File You Remember",
+        "Explore Local Search Tools",
+        "Read the Lifetime Plan",
+        "Preview FilePerch Features",
+        "Meet FilePerch by JE Horizon"
+      ],
+      "descriptions": [
+        "Explore local AI file search for Windows. Describe what you recall. Private alpha preview.",
+        "Find files by description and check paths on disk. Explore FilePerch's private alpha.",
+        "Semantic file search for Windows, with local indexing. Public release review is pending.",
+        "Read the lifetime purchase plan, requirements and privacy details. No public checkout yet."
+      ],
+      "sitelinks": [
+        [
+          "Explore File Search",
+          "https://jehorizon.com/files/#abilities",
+          "Read the private alpha features",
+          "See search and file presence checks"
+        ],
+        [
+          "Local Search and Privacy",
+          "https://jehorizon.com/files/#privacy",
+          "Learn where file search runs",
+          "Read the local processing details"
+        ],
+        [
+          "Lifetime Purchase Plan",
+          "https://jehorizon.com/files/#pricing",
+          "Read the planned one-time offer",
+          "Public checkout is not open yet"
+        ],
+        [
+          "Windows Requirements",
+          "https://jehorizon.com/files/#requirements",
+          "Check the current setup notes",
+          "Read requirements before release"
+        ],
+        [
+          "FilePerch Release Status",
+          "https://jehorizon.com/files/#release",
+          "Check private alpha availability",
+          "Public package review is pending"
+        ],
+        [
+          "About JE Horizon",
+          "https://jehorizon.com/about/",
+          "Meet the team behind FilePerch",
+          "Learn about our software direction"
+        ]
+      ],
+      "callouts": [
+        "Private Alpha Preview",
+        "Local File Search",
+        "Check Files on Disk",
+        "Windows File Finder"
+      ]
+    }
+  }
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "group": "FilePerch | Windows File Search",
+    "sitelinks": 20,
+    "callouts": 20,
+    "structured_snippets": 1,
+    "snippet_values": 10,
+    "images": 4
+  },
+  {
+    "group": "Wittlet | Local Desktop Companion",
+    "sitelinks": 20,
+    "callouts": 20,
+    "structured_snippets": 1,
+    "snippet_values": 10,
+    "images": 12
+  },
+  {
+    "group": "PyRe | Local Python Execution",
+    "sitelinks": 20,
+    "callouts": 20,
+    "structured_snippets": 1,
+    "snippet_values": 10,
+    "images": 2
+  },
+  {
+    "group": "Lead Rescue | Contractor Follow-up",
+    "sitelinks": 20,
+    "callouts": 20,
+    "structured_snippets": 1,
+    "snippet_values": 10,
+    "images": 2
+  }
+]

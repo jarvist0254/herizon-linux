@@ -1,0 +1,2407 @@
+[
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~100389542",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "missed call"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~129007265",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "python"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~141031121",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "file recovery service"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~51668104255",
+      "status": "ENABLED",
+      "userInterest": {
+        "userInterestCategory": "customers/3166448003/userInterests/92507"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~52353842826",
+      "status": "ENABLED",
+      "userInterest": {
+        "userInterestCategory": "customers/3166448003/userInterests/80279"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~64432397884",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "data recovery near me"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~314770709885",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "fishing perch"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~350285166367",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "cloud storage hosting"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~2497621019513",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "find files by description"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~2498343053980",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "windows semantic file search"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~2501406119503",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "local file search software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~2501406119663",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "local file search software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~2501406119703",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "windows storage analysis software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~2501406119743",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "windows storage analysis software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~2501406119903",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "file search by description"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~2501406119943",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "file search by description"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~2501406119983",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "windows file organization software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~2501406120143",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "windows file organization software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~2501571789793",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "windows semantic file search"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~2565526204277",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "local ai file search windows"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~2565526204317",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "local ai file search windows"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~2565526204477",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "semantic file search windows"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~2565526204517",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "semantic file search windows"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~2565526204557",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "find files by description"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~2565526204717",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "fileperch"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~2565526204757",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "fileperch"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/199667767589~2565526204797",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "lead rescue"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~11408381",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "stock tips"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~15883520",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "get rich quick"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~105663461",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "cfd trading"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~107685275",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "binary options"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~147465755",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "forex signals"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~187886454",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "trading jobs"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~476640554",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "options analysis software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~47984193746",
+      "status": "ENABLED",
+      "userInterest": {
+        "userInterestCategory": "customers/3166448003/userInterests/80149"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~51668104495",
+      "status": "ENABLED",
+      "userInterest": {
+        "userInterestCategory": "customers/3166448003/userInterests/92601"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~297341329640",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "risk free trading"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~298401902820",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "crypto trading bot"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~302455321395",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "automated options trading software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~302871905256",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "automated options trading software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~335994696886",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "guaranteed profit"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~492134317392",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "options analysis software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~1425372088069",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "options trading automation"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~1731619146151",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "options trading automation"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~2498332679502",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "qovaryx"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~2498332679662",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "qovaryx"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~2498332679702",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "qovaryx options"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~2498332679742",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "qovaryx options"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~2498332679902",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "options strategy builder windows"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~2498332679942",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "options strategy builder windows"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~2498332679982",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "local stock analysis software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~2498332680142",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "local stock analysis software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~2498332680182",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "systematic options trading tools"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "name": "Qovaryx | Options Analysis & Automation"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200267071836~2498332680222",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "systematic options trading tools"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~13036530",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "plush toy"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~20946060",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "girlfriend"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~90817782",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "crack"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~136515757",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "animal adoption"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~138331153",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "keygen"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~292439069",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "torrent"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~11783784365",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "plumber near me"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~51668104255",
+      "status": "ENABLED",
+      "userInterest": {
+        "userInterestCategory": "customers/3166448003/userInterests/92507"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~52353842826",
+      "status": "ENABLED",
+      "userInterest": {
+        "userInterestCategory": "customers/3166448003/userInterests/80279"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~331178054147",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "dating chatbot"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~351978290102",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "ai girlfriend"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~465783175125",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "romantic chatbot"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2432778692593",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "offline ai writing assistant"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2500024055975",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "offline ai writing assistant"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2500503877848",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "wittlet"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2500503877888",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "wittlet"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2500503878048",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "local ai desktop companion"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2500503878088",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "local ai desktop companion"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2500503878128",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "windows ai desktop companion"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2500503878288",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "windows ai desktop companion"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2502155190675",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "cute desktop ai companion"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2502155190715",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "cute desktop ai companion"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2502155190875",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "local ai desktop pet"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2502155190915",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "local ai desktop pet"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2502155190955",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "offline desktop companion windows"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2502155191115",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "private ai desktop companion"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2502155191155",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "offline desktop companion windows"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2502155191195",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "private ai desktop companion"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2502155191355",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "cute desktop assistant"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2502155191395",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "cute desktop assistant"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2502155191435",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "wittlet companion"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/200877184235~2502155191595",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "wittlet companion"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~11621821",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "video game"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~24752982",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "cremation"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~45922481",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "python snake"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~57117170",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "funeral"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~100389542",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "missed call"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~195900158",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "python tutorial"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~4111158305",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "python course"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~51668104255",
+      "status": "ENABLED",
+      "userInterest": {
+        "userInterestCategory": "customers/3166448003/userInterests/92507"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~52353842826",
+      "status": "ENABLED",
+      "userInterest": {
+        "userInterestCategory": "customers/3166448003/userInterests/80279"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~295705364870",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "supergiant"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~299507311356",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "python jobs"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~299960065320",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "type checker"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~343795425778",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "python salary"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~2499240162162",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "python workload manager"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~2499240162362",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "python workload manager"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~2499240162402",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "local python task runner"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~2499240162442",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "local python task runner"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~2499240162602",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "windows python workbench"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~2499240162642",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "windows python workbench"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~2499240162682",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "python cpu gpu workload manager"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~2499240162842",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "python cpu gpu workload manager"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~2499240162922",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "python execution controller"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~2499240163082",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "python execution controller"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~2500562910205",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "local python execution harness"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~2500562910365",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "local python execution harness"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~2500562910405",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "python workload resource planning"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~2500562910445",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "python workload resource planning"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~2500562910605",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "python job runner local"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~2500562910645",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "python job runner local"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~2500562910685",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "pyre je horizon"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~2500562910845",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "pyre je horizon"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~2500562910885",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "facebook pyre"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/201618683964~2500562910925",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "fileperch"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~43322030",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "salary"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~95247932",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "apprenticeship"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~103891953",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "electrical contractor software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~129007265",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "python"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~131098245",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "hvac business software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~134529864",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "file finder"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~150932282",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "electrical contractor software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~180606058",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "contractor jobs"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~508266199",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "hvac business software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~728227371",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "pyre"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~1902504203",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "plumbing business software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2255367730",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "plumbing business software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~11783784365",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "plumber near me"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~13449911585",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "contractor crm software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~40995503496",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "electrician near me"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~52353842826",
+      "status": "ENABLED",
+      "userInterest": {
+        "userInterestCategory": "customers/3166448003/userInterests/80279"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~55807953544",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "hvac repair near me"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~59532234275",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "roof repair near me"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~103997905950",
+      "status": "ENABLED",
+      "userInterest": {
+        "userInterestCategory": "customers/3166448003/userInterests/92913"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~348410368701",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "contractor crm software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~388232651199",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "cmd command prompt"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~624927525787",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "roofing business crm"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~625793047562",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "roofing business crm"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2454931983793",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "missed call text back for contractors"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2479348912241",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "contractor lead follow up software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2483694463813",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "missed call text back for contractors"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2498254280302",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "contractor answering software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2498254280342",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "contractor answering software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2498254280542",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "hvac answering software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2498254280582",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "hvac answering software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2498254280622",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "plumbing answering software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2498254280782",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "plumbing answering software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2499154997736",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "contractor receptionist software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2499154997896",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "contractor receptionist software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2499154997936",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "contractor command center"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2499154997976",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "contractor command center"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2499907002371",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "contractor missed call software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2499907002411",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "contractor lead follow up software"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2499907002451",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "lead rescue je horizon"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2499907002611",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "lead rescue je horizon"
+      },
+      "negative": false
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2499907002651",
+      "status": "ENABLED",
+      "keyword": {
+        "matchType": "PHRASE",
+        "text": "fileperch"
+      },
+      "negative": true
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupCriterion": {
+      "resourceName": "customers/3166448003/adGroupCriteria/203043669587~2499907023331",
+      "status": "PAUSED",
+      "keyword": {
+        "matchType": "EXACT",
+        "text": "contractor missed call software"
+      },
+      "negative": false
+    }
+  }
+]

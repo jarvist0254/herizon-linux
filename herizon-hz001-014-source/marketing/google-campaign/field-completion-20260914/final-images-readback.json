@@ -1,0 +1,572 @@
+[
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421053745919",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      },
+      "name": "JEH-IMG-20260914 fileperch-fileperch-storage-reclaim-square"
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421053745919~AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "PENDING",
+      "primaryStatusReasons": [
+        "ASSET_UNDER_REVIEW"
+      ]
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421053757226",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      },
+      "name": "JEH-IMG-20260914 fileperch-fileperch-search-preview-square"
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421053757226~AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "PENDING",
+      "primaryStatusReasons": [
+        "ASSET_UNDER_REVIEW"
+      ]
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421159213909",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "628",
+          "widthPixels": "1200"
+        }
+      },
+      "name": "JEH-IMG-20260914 fileperch-fileperch-search-preview-landscape"
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421159213909~AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "PENDING",
+      "primaryStatusReasons": [
+        "ASSET_UNDER_REVIEW"
+      ]
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421159213948",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "628",
+          "widthPixels": "1200"
+        }
+      },
+      "name": "JEH-IMG-20260914 fileperch-fileperch-storage-reclaim-landscape"
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421159213948~AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "PENDING",
+      "primaryStatusReasons": [
+        "ASSET_UNDER_REVIEW"
+      ]
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421053737153",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      },
+      "name": "JEH-IMG-20260914 wittlet-scout-glacier-square"
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421053737153~AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "PENDING",
+      "primaryStatusReasons": [
+        "ASSET_UNDER_REVIEW"
+      ]
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421053749756",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      },
+      "name": "JEH-IMG-20260914 wittlet-conversation-square"
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421053749756~AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "PENDING",
+      "primaryStatusReasons": [
+        "ASSET_UNDER_REVIEW"
+      ]
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421053757370",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "628",
+          "widthPixels": "1200"
+        }
+      },
+      "name": "JEH-IMG-20260914 wittlet-conversation-landscape"
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421053757370~AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "PENDING",
+      "primaryStatusReasons": [
+        "ASSET_UNDER_REVIEW"
+      ]
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421159184065",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      },
+      "name": "JEH-IMG-20260914 wittlet-bolt-glacier-square"
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421159184065~AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "PENDING",
+      "primaryStatusReasons": [
+        "ASSET_UNDER_REVIEW"
+      ]
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421159199626",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      },
+      "name": "JEH-IMG-20260914 wittlet-bloom-glacier-square"
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421159199626~AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "PENDING",
+      "primaryStatusReasons": [
+        "ASSET_UNDER_REVIEW"
+      ]
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421159200352",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      },
+      "name": "JEH-IMG-20260914 wittlet-muse-glacier-square"
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421159200352~AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "PENDING",
+      "primaryStatusReasons": [
+        "ASSET_UNDER_REVIEW"
+      ]
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421237168242",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      },
+      "name": "JEH-IMG-20260914 wittlet-orbit-glacier-square"
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421237168242~AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "PENDING",
+      "primaryStatusReasons": [
+        "ASSET_UNDER_REVIEW"
+      ]
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421237170948",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      },
+      "name": "JEH-IMG-20260914 wittlet-ember-glacier-square"
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421237170948~AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "PENDING",
+      "primaryStatusReasons": [
+        "ASSET_UNDER_REVIEW"
+      ]
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421237172064",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      },
+      "name": "JEH-IMG-20260914 wittlet-sage-glacier-square"
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421237172064~AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "PENDING",
+      "primaryStatusReasons": [
+        "ASSET_UNDER_REVIEW"
+      ]
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421237172433",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      },
+      "name": "JEH-IMG-20260914 wittlet-jester-glacier-square"
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421237172433~AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "PENDING",
+      "primaryStatusReasons": [
+        "ASSET_UNDER_REVIEW"
+      ]
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421237173396",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      },
+      "name": "JEH-IMG-20260914 wittlet-nova-glacier-square"
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421237173396~AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "PENDING",
+      "primaryStatusReasons": [
+        "ASSET_UNDER_REVIEW"
+      ]
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421237173777",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      },
+      "name": "JEH-IMG-20260914 wittlet-sentinel-glacier-square"
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421237173777~AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "PENDING",
+      "primaryStatusReasons": [
+        "ASSET_UNDER_REVIEW"
+      ]
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421053753626",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      },
+      "name": "JEH-IMG-20260914 pyre-pyre-ui-preview-square"
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421053753626~AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "PENDING",
+      "primaryStatusReasons": [
+        "ASSET_UNDER_REVIEW"
+      ]
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421159213873",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "628",
+          "widthPixels": "1200"
+        }
+      },
+      "name": "JEH-IMG-20260914 pyre-pyre-ui-preview-landscape"
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421159213873~AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "PENDING",
+      "primaryStatusReasons": [
+        "ASSET_UNDER_REVIEW"
+      ]
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421055012396",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "907",
+          "widthPixels": "1734"
+        }
+      },
+      "name": "JEH-IMG-20260914 lead-rescue-office-landscape",
+      "syntheticContentInfo": {
+        "advertiserAttestation": {
+          "status": "IS_SYNTHETIC"
+        }
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421055012396~AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "PENDING",
+      "primaryStatusReasons": [
+        "ASSET_UNDER_REVIEW"
+      ]
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421238485491",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1254",
+          "widthPixels": "1254"
+        }
+      },
+      "name": "JEH-IMG-20260914 lead-rescue-owner-square",
+      "syntheticContentInfo": {
+        "advertiserAttestation": {
+          "status": "IS_SYNTHETIC"
+        }
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421238485491~AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "PENDING",
+      "primaryStatusReasons": [
+        "ASSET_UNDER_REVIEW"
+      ]
+    }
+  }
+]

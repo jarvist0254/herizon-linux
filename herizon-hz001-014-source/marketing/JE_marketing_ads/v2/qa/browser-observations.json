@@ -1,0 +1,11 @@
+{
+  "observed_date": "2026-09-06",
+  "method": "Direct browser UI observation during this task; no form submission or payment",
+  "observations": [
+    {"surface":"Twilio toll-free registration", "state":"In review", "detail":"Console explicitly says this number cannot send messages until registration is approved.", "sms_acceptance":false},
+    {"url":"https://leadrescue.jehorizon.com/legal/privacy.html", "resolved_path":"/legal/privacy", "browser_renders":true, "detail":"Draft for review, outdated Path A $32 monthly tier; correction staged. Policy accuracy remains unverified.", "http_status":"NOT_MEASURED"},
+    {"url":"https://leadrescue.jehorizon.com/legal/terms.html", "resolved_path":"/legal/terms", "browser_renders":true, "detail":"September 6 terms show Line $29/$49 and future trial/card/date terms; billing and cancellation behavior not exercised.", "http_status":"NOT_MEASURED"},
+    {"surface":"Gemini signed-in home", "state":"Reachable", "detail":"Exact video entitlement and remaining allowance not established. No generation submitted."}
+  ],
+  "shell_http_check_limit":"public-url-checks.json preserves failed TLS requests. Those failures do not establish a public outage, and browser rendering does not establish an HTTP 200 measurement."
+}

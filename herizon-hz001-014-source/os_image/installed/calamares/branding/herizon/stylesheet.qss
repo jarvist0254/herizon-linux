@@ -1,0 +1,49 @@
+/* Calamares keeps destructive warning text red; give it sufficient contrast. */
+QWidget {
+    background-color: #09131e;
+    color: #e3edf2;
+}
+QPushButton, QLineEdit, QComboBox {
+    background-color: #122334;
+    border: 1px solid #8aa6b5;
+    border-radius: 3px;
+    padding: 2px 5px;
+    selection-background-color: #76cbd4;
+    selection-color: #09131e;
+}
+QPushButton:hover {
+    background-color: #183543;
+}
+QLineEdit {
+    placeholder-text-color: #a8bac4;
+}
+QPushButton:focus, QLineEdit:focus, QComboBox:focus {
+    border-color: #f4c465;
+}
+QPushButton:disabled {
+    color: #8298a3;
+    border-color: #405764;
+}
+QCheckBox::indicator, QRadioButton::indicator {
+    width: 14px;
+    height: 14px;
+    border: 1px solid #8aa6b5;
+    background-color: #122334;
+}
+QCheckBox::indicator {
+    border-radius: 3px;
+}
+QRadioButton::indicator {
+    border-radius: 7px;
+}
+QRadioButton::indicator:checked {
+    background-color: #76cbd4;
+    border-color: #76cbd4;
+}
+QCheckBox::indicator:checked {
+    background-color: #76cbd4;
+    image: url(/etc/calamares/branding/herizon/checkmark.svg);
+}
+QCheckBox:focus::indicator, QRadioButton:focus::indicator {
+    border-color: #f4c465;
+}

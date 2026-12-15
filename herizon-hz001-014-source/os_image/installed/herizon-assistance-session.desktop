@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Herizon assistance session
+Comment=Start local assistance for this XFCE session
+Exec=/usr/lib/herizon/assistance-session
+TryExec=/usr/lib/herizon/assistance-session
+OnlyShowIn=XFCE;
+Terminal=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
+DBusActivatable=false

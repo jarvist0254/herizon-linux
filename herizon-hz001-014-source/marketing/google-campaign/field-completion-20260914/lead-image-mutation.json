@@ -1,0 +1,34 @@
+{
+  "mutateOperationResponses": [
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/200877184235~421053735188~AD_IMAGE"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/200877184235~421053748286~AD_IMAGE"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421238485491"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/203043669587~421238485491~AD_IMAGE"
+      }
+    },
+    {
+      "assetResult": {
+        "resourceName": "customers/3166448003/assets/421055012396"
+      }
+    },
+    {
+      "adGroupAssetResult": {
+        "resourceName": "customers/3166448003/adGroupAssets/203043669587~421055012396~AD_IMAGE"
+      }
+    }
+  ]
+}

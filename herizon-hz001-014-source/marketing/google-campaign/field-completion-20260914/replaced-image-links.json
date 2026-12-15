@@ -1,0 +1,58 @@
+[
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421053735188",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "628",
+          "widthPixels": "1200"
+        }
+      },
+      "name": "JEH-IMG-20260914 wittlet-muse-glacier-landscape"
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421053735188~AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "PENDING",
+      "primaryStatusReasons": [
+        "ASSET_UNDER_REVIEW"
+      ]
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421053748286",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "628",
+          "widthPixels": "1200"
+        }
+      },
+      "name": "JEH-IMG-20260914 wittlet-orbit-glacier-landscape"
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421053748286~AD_IMAGE",
+      "status": "ENABLED",
+      "primaryStatus": "PENDING",
+      "primaryStatusReasons": [
+        "ASSET_UNDER_REVIEW"
+      ]
+    }
+  }
+]

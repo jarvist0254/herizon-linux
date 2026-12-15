@@ -1,0 +1,37 @@
+{
+  "verified_at": "2026-09-08T08:10:03.387257+00:00",
+  "campaign_id": "24227564609",
+  "result": "FULL_COPY_AND_ASSETS_VERIFIED_PAUSED",
+  "ads": [
+    {
+      "group": "FilePerch | Windows File Search",
+      "headlines": 15,
+      "descriptions": 4,
+      "sitelinks": 6,
+      "callouts": 4,
+      "status": "PAUSED",
+      "google_ad_strength": "PENDING",
+      "google_action_items": []
+    },
+    {
+      "group": "PyRe | Local Python Execution",
+      "headlines": 15,
+      "descriptions": 4,
+      "sitelinks": 6,
+      "callouts": 4,
+      "status": "PAUSED",
+      "google_ad_strength": "PENDING",
+      "google_action_items": []
+    },
+    {
+      "group": "Lead Rescue | Contractor Follow-up",
+      "headlines": 15,
+      "descriptions": 4,
+      "sitelinks": 6,
+      "callouts": 4,
+      "status": "PAUSED",
+      "google_ad_strength": "PENDING",
+      "google_action_items": []
+    }
+  ]
+}

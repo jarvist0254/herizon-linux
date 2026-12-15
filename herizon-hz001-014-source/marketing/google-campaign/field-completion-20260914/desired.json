@@ -1,0 +1,779 @@
+{
+  "Lead Rescue | Contractor Follow-up": {
+    "headlines": [
+      "Lead Rescue Waitlist",
+      "Voice-First Contractor Desk",
+      "Built for Busy Contractors",
+      "For Plumbing and HVAC Teams",
+      "Contractor Lead Follow-Up",
+      "One Inbox for New Leads",
+      "Explore Starter and Pro",
+      "AI Drafts You Can Review",
+      "Keep Missed Calls in View",
+      "For Roofing Business Owners",
+      "More Time for the Job",
+      "Voice Plans With Usage Caps",
+      "Customer SMS Is an Add-On",
+      "Join the Contractor Waitlist",
+      "Explore Your Receptionist"
+    ],
+    "descriptions": [
+      "Explore voice-first Starter and Pro for trade businesses. Join the Lead Rescue waitlist.",
+      "Keep leads and AI drafts in one desk. Compare voice minutes, features and usage caps.",
+      "Customer SMS needs a separate Business Line, approved registration and customer consent.",
+      "Built for plumbing, HVAC and roofing owners. Join the waitlist; no card required."
+    ],
+    "sitelinks": [
+      [
+        "How the Desk Works",
+        "https://leadrescue.jehorizon.com/#how",
+        "Explore contractor lead handling",
+        "Read the planned workflow"
+      ],
+      [
+        "Starter and Pro Plans",
+        "https://leadrescue.jehorizon.com/#pricing",
+        "Compare voice plans and usage caps",
+        "Customer texting is an add-on"
+      ],
+      [
+        "Contractor Questions",
+        "https://leadrescue.jehorizon.com/#faq",
+        "Read setup and availability notes",
+        "Check before joining"
+      ],
+      [
+        "Join the Waitlist",
+        "https://leadrescue.jehorizon.com/#waitlist",
+        "Register your business interest",
+        "No card required to join"
+      ],
+      [
+        "Missed-Call Calculator",
+        "https://leadrescue.jehorizon.com/#roi",
+        "Enter your own call assumptions",
+        "Estimates are not income promises"
+      ],
+      [
+        "App Availability",
+        "https://leadrescue.jehorizon.com/#apps",
+        "Check desktop and mobile plans",
+        "Store releases are not live yet"
+      ],
+      [
+        "Compare Contractor Tools",
+        "https://leadrescue.jehorizon.com/#compare",
+        "Compare the listed product scope",
+        "Read availability differences"
+      ],
+      [
+        "About JE Horizon",
+        "https://jehorizon.com/about/",
+        "Meet the software company",
+        "Learn about our approach"
+      ],
+      [
+        "Product Support",
+        "https://jehorizon.com/support/",
+        "Contact JE Horizon support",
+        "Get help with your product"
+      ],
+      [
+        "Send a Support Request",
+        "https://jehorizon.com/support/#message",
+        "Describe your software question",
+        "Use the secure support form"
+      ],
+      [
+        "Support Questions",
+        "https://jehorizon.com/support/#faq",
+        "Read answers to common questions",
+        "Find help before you subscribe"
+      ],
+      [
+        "Support Request Details",
+        "https://jehorizon.com/support/#include",
+        "See what to include for support",
+        "Help us understand your issue"
+      ],
+      [
+        "Product Status",
+        "https://jehorizon.com/status.html",
+        "Check current product status",
+        "Read availability information"
+      ],
+      [
+        "Development Roadmap",
+        "https://jehorizon.com/roadmap/",
+        "See the product development plan",
+        "Distinguish plans from releases"
+      ],
+      [
+        "Explore JE Products",
+        "https://jehorizon.com/#products",
+        "Compare our software products",
+        "Find tools for your workflow"
+      ],
+      [
+        "Software Privacy",
+        "https://jehorizon.com/legal/privacy.html",
+        "Read how information is handled",
+        "Understand your privacy choices"
+      ],
+      [
+        "Terms of Service",
+        "https://jehorizon.com/legal/terms.html",
+        "Review terms before subscribing",
+        "Read the software service terms"
+      ],
+      [
+        "Cookie Choices",
+        "https://jehorizon.com/legal/cookies.html",
+        "Read website cookie information",
+        "Understand tracking choices"
+      ],
+      [
+        "JE Horizon Principles",
+        "https://jehorizon.com/#principles",
+        "Learn about our software approach",
+        "Understand our design priorities"
+      ],
+      [
+        "Contact JE Horizon",
+        "https://jehorizon.com/#contact",
+        "Find company contact options",
+        "Ask about our software products"
+      ]
+    ],
+    "callouts": [
+      "Contractor Waitlist",
+      "Voice-First Starter",
+      "Review AI Drafts",
+      "Visible Usage Caps",
+      "For Trade Business Owners",
+      "Plumbing Team Workflows",
+      "HVAC Team Workflows",
+      "Roofing Team Workflows",
+      "Starter and Pro Plans",
+      "One Lead Inbox",
+      "60 Starter Voice Minutes",
+      "120 Pro Voice Minutes",
+      "Pro Team Seats",
+      "Voice Usage Hard Caps",
+      "No Card for Waitlist",
+      "Business Line Is Optional",
+      "Separate SMS Registration",
+      "Customer Consent Required",
+      "Drafts Before Sending",
+      "Voice-First Receptionist"
+    ],
+    "url": "https://leadrescue.jehorizon.com/",
+    "path1": "lead-rescue",
+    "path2": "contractors",
+    "audiences": [
+      80279,
+      92913
+    ],
+    "extra_keywords": [
+      "contractor answering software",
+      "hvac answering software",
+      "plumbing answering software"
+    ],
+    "snippet": [
+      "Types",
+      [
+        "Plumbing businesses",
+        "HVAC businesses",
+        "Roofing businesses",
+        "Electrical businesses",
+        "Landscaping businesses",
+        "Cleaning businesses",
+        "Painting businesses",
+        "Handyman businesses",
+        "General contractors",
+        "Trade owner-operators"
+      ]
+    ]
+  },
+  "PyRe | Local Python Execution": {
+    "headlines": [
+      "PyRe by JE Horizon",
+      "Local Python Execution",
+      "Python Workload Controller",
+      "Plan Your Python Workloads",
+      "Keep Durable Run Records",
+      "Your Workload, Your Machine",
+      "Python Resource Planning",
+      "Conservative CPU/GPU Routing",
+      "Review Your Run History",
+      "CPU-First Execution",
+      "Bring Your Python Workload",
+      "Inspect the Execution Plan",
+      "Windows Python Workbench",
+      "Explore PyRe Subscriptions",
+      "Wittlet Included With PyRe"
+    ],
+    "descriptions": [
+      "Run trusted Python workloads locally with resource planning and durable run records.",
+      "Explore conservative CPU/GPU routing. Acceleration requires compatible code and hardware.",
+      "Inspect execution plans, supervise local jobs and review receipts in a Windows workbench.",
+      "Compare PyRe subscriptions and system requirements. Wittlet desktop companion is included."
+    ],
+    "sitelinks": [
+      [
+        "PyRe Overview",
+        "https://jehorizon.com/pyre/",
+        "Explore features and requirements",
+        "Find the right local workflow"
+      ],
+      [
+        "PyRe Plans",
+        "https://jehorizon.com/pyre/#pricing",
+        "Read current subscription options",
+        "Check terms before subscribing"
+      ],
+      [
+        "Wittlet Included",
+        "https://jehorizon.com/wittlet/",
+        "Meet the desktop companion",
+        "Included with this subscription"
+      ],
+      [
+        "About JE Horizon",
+        "https://jehorizon.com/about/",
+        "Read about our software products",
+        "Find company and support details"
+      ],
+      [
+        "Desktop Workbench",
+        "https://jehorizon.com/pyre/#preview",
+        "See the Python control interface",
+        "Review the desktop preview"
+      ],
+      [
+        "How PyRe Works",
+        "https://jehorizon.com/pyre/#how",
+        "Explore planning and supervision",
+        "Read about local execution"
+      ],
+      [
+        "Local Run Workflow",
+        "https://jehorizon.com/pyre/#run",
+        "Inspect the workload run process",
+        "Learn about execution receipts"
+      ],
+      [
+        "GPU Compatibility",
+        "https://jehorizon.com/pyre/#gpu-status",
+        "Check supported accelerator paths",
+        "Compatible code is required"
+      ],
+      [
+        "PyRe Release Details",
+        "https://jehorizon.com/pyre/#release",
+        "Read current release information",
+        "Check before downloading"
+      ],
+      [
+        "Product Support",
+        "https://jehorizon.com/support/",
+        "Contact JE Horizon support",
+        "Get help with your product"
+      ],
+      [
+        "Send a Support Request",
+        "https://jehorizon.com/support/#message",
+        "Describe your software question",
+        "Use the secure support form"
+      ],
+      [
+        "Support Questions",
+        "https://jehorizon.com/support/#faq",
+        "Read answers to common questions",
+        "Find help before you subscribe"
+      ],
+      [
+        "Support Request Details",
+        "https://jehorizon.com/support/#include",
+        "See what to include for support",
+        "Help us understand your issue"
+      ],
+      [
+        "Product Status",
+        "https://jehorizon.com/status.html",
+        "Check current product status",
+        "Read availability information"
+      ],
+      [
+        "Development Roadmap",
+        "https://jehorizon.com/roadmap/",
+        "See the product development plan",
+        "Distinguish plans from releases"
+      ],
+      [
+        "Explore JE Products",
+        "https://jehorizon.com/#products",
+        "Compare our software products",
+        "Find tools for your workflow"
+      ],
+      [
+        "Software Privacy",
+        "https://jehorizon.com/legal/privacy.html",
+        "Read how information is handled",
+        "Understand your privacy choices"
+      ],
+      [
+        "Terms of Service",
+        "https://jehorizon.com/legal/terms.html",
+        "Review terms before subscribing",
+        "Read the software service terms"
+      ],
+      [
+        "Cookie Choices",
+        "https://jehorizon.com/legal/cookies.html",
+        "Read website cookie information",
+        "Understand tracking choices"
+      ],
+      [
+        "JE Horizon Principles",
+        "https://jehorizon.com/#principles",
+        "Learn about our software approach",
+        "Understand our design priorities"
+      ]
+    ],
+    "callouts": [
+      "Local Python Workloads",
+      "CPU-First Execution",
+      "Durable Run Records",
+      "Wittlet Included",
+      "Resource Planning",
+      "Conservative GPU Routing",
+      "Windows Workbench",
+      "Execution Receipts",
+      "Sequential Runs",
+      "Parallel Runs",
+      "Local Process Supervision",
+      "Inspect Execution Plans",
+      "CPU Allocation Gauges",
+      "GPU Allocation Gauges",
+      "Workload Run History",
+      "Compatible GPU Workloads",
+      "Bring Trusted Python Code",
+      "Monthly or Annual Plans",
+      "Device-Bound License",
+      "Offline License Checks"
+    ],
+    "url": "https://jehorizon.com/pyre/",
+    "path1": "pyre",
+    "path2": "python",
+    "audiences": [
+      80279,
+      92507
+    ],
+    "extra_keywords": [],
+    "snippet": [
+      "Types",
+      [
+        "CPU execution",
+        "NVIDIA CUDA workloads",
+        "AMD ROCm workloads",
+        "Intel XPU workloads",
+        "Sequential execution",
+        "Parallel execution",
+        "Resource plans",
+        "Execution receipts",
+        "Process supervision",
+        "Local run records"
+      ]
+    ]
+  },
+  "FilePerch | Windows File Search": {
+    "headlines": [
+      "FilePerch by JE Horizon",
+      "Local File Search for Windows",
+      "Find Files by Description",
+      "Search Beyond the Filename",
+      "Your Local Index, Searchable",
+      "Built for Windows Files",
+      "Review Before File Changes",
+      "Explore Safe Reclaim",
+      "Inspect Local File Paths",
+      "Find the File You Remember",
+      "Local Storage Workbench",
+      "Verified Archive Copies",
+      "Explore Subscription Plans",
+      "Wittlet Included",
+      "Your Files Stay on Your PC"
+    ],
+    "descriptions": [
+      "Search Windows files by description. Explore FilePerch subscriptions and requirements.",
+      "Review cleanup candidates before changes. Safe Reclaim uses the Windows Recycle Bin.",
+      "Plan archive copies with integrity receipts. The copy workflow preserves source files.",
+      "Local file search and storage tools for Windows. Wittlet desktop companion is included."
+    ],
+    "sitelinks": [
+      [
+        "FilePerch Overview",
+        "https://jehorizon.com/files/",
+        "Explore features and requirements",
+        "Find the right local workflow"
+      ],
+      [
+        "FilePerch Plans",
+        "https://jehorizon.com/files/#pricing",
+        "Read current subscription options",
+        "Check terms before subscribing"
+      ],
+      [
+        "Wittlet Included",
+        "https://jehorizon.com/wittlet/",
+        "Meet the desktop companion",
+        "Included with this subscription"
+      ],
+      [
+        "About JE Horizon",
+        "https://jehorizon.com/about/",
+        "Read about our software products",
+        "Find company and support details"
+      ],
+      [
+        "File Search Features",
+        "https://jehorizon.com/files/#abilities",
+        "Explore local file search tools",
+        "Read about supported operations"
+      ],
+      [
+        "FilePerch Screenshots",
+        "https://jehorizon.com/files/#gallery",
+        "See the Windows workbench",
+        "Explore search and reclaim views"
+      ],
+      [
+        "Local Processing",
+        "https://jehorizon.com/files/#privacy",
+        "Read local processing details",
+        "Understand file privacy"
+      ],
+      [
+        "Windows Requirements",
+        "https://jehorizon.com/files/#requirements",
+        "Check your Windows compatibility",
+        "Review hardware requirements"
+      ],
+      [
+        "FilePerch Release Details",
+        "https://jehorizon.com/files/#release",
+        "Read current release information",
+        "Check before installation"
+      ],
+      [
+        "Product Support",
+        "https://jehorizon.com/support/",
+        "Contact JE Horizon support",
+        "Get help with your product"
+      ],
+      [
+        "Send a Support Request",
+        "https://jehorizon.com/support/#message",
+        "Describe your software question",
+        "Use the secure support form"
+      ],
+      [
+        "Support Questions",
+        "https://jehorizon.com/support/#faq",
+        "Read answers to common questions",
+        "Find help before you subscribe"
+      ],
+      [
+        "Support Request Details",
+        "https://jehorizon.com/support/#include",
+        "See what to include for support",
+        "Help us understand your issue"
+      ],
+      [
+        "Product Status",
+        "https://jehorizon.com/status.html",
+        "Check current product status",
+        "Read availability information"
+      ],
+      [
+        "Development Roadmap",
+        "https://jehorizon.com/roadmap/",
+        "See the product development plan",
+        "Distinguish plans from releases"
+      ],
+      [
+        "Explore JE Products",
+        "https://jehorizon.com/#products",
+        "Compare our software products",
+        "Find tools for your workflow"
+      ],
+      [
+        "Software Privacy",
+        "https://jehorizon.com/legal/privacy.html",
+        "Read how information is handled",
+        "Understand your privacy choices"
+      ],
+      [
+        "Terms of Service",
+        "https://jehorizon.com/legal/terms.html",
+        "Review terms before subscribing",
+        "Read the software service terms"
+      ],
+      [
+        "Cookie Choices",
+        "https://jehorizon.com/legal/cookies.html",
+        "Read website cookie information",
+        "Understand tracking choices"
+      ],
+      [
+        "JE Horizon Principles",
+        "https://jehorizon.com/#principles",
+        "Learn about our software approach",
+        "Understand our design priorities"
+      ]
+    ],
+    "callouts": [
+      "Local File Search",
+      "Review Before Changes",
+      "Verified Archive Copies",
+      "Wittlet Included",
+      "Windows File Workbench",
+      "Search by Description",
+      "Local Metadata Indexing",
+      "Everything IPC Search",
+      "Manifest Search Fallback",
+      "Safe Reclaim Preview",
+      "Recycle Bin Cleanup",
+      "Source Files Preserved",
+      "SHA-256 Copy Receipts",
+      "Local Storage Assistant",
+      "Directory Autocomplete",
+      "Offline License Checks",
+      "Windows 10 and 11",
+      "Monthly or Annual Plans",
+      "Hardware-Bound License",
+      "Local Semantic Ranking"
+    ],
+    "url": "https://jehorizon.com/files/",
+    "path1": "fileperch",
+    "path2": "file-search",
+    "audiences": [
+      80279,
+      92507
+    ],
+    "extra_keywords": [],
+    "snippet": [
+      "Types",
+      [
+        "Local file search",
+        "Semantic ranking",
+        "Filename search",
+        "Storage analysis",
+        "Safe Reclaim previews",
+        "Recycle Bin cleanup",
+        "Archive copy plans",
+        "Copy integrity receipts",
+        "Directory autocomplete",
+        "Manifest search"
+      ]
+    ]
+  },
+  "Wittlet | Local Desktop Companion": {
+    "url": "https://jehorizon.com/wittlet/",
+    "path1": "wittlet",
+    "path2": "desktop-ai",
+    "headlines": [
+      "Wittlet Desktop Companion",
+      "A Little Wit on Your Desktop",
+      "Local AI for Windows",
+      "Your Desktop, More Personal",
+      "Find the Words With Wittlet",
+      "Draft and Rewrite Locally",
+      "No Cloud AI Required",
+      "Runs on Your CPU",
+      "Choose Your Companion",
+      "Ten Character Personalities",
+      "Review Edits Before Saving",
+      "Work With Files You Choose",
+      "Local Conversations",
+      "Explore Wittlet Plans",
+      "Meet Wittlet by JE Horizon"
+    ],
+    "descriptions": [
+      "Meet a small Windows AI companion for conversations, writing and files you choose.",
+      "Draft emails and rewrite text with local AI. No cloud AI service or API keys required.",
+      "Choose a personality and colorway. Tuck Wittlet into the tray when you need more space.",
+      "Review supported document edits before saving. File access requires your permission."
+    ],
+    "callouts": [
+      "Local AI Conversations",
+      "No API Keys Required",
+      "Runs on Your CPU",
+      "You Approve File Access",
+      "Windows Desktop Companion",
+      "Ten Personalities",
+      "Eight Colorways",
+      "Tray-Friendly Interface",
+      "Email Drafting",
+      "Paragraph Rewriting",
+      "Permission-Based Files",
+      "Filename Keyword Search",
+      "Review Before Saving",
+      "Conflict Checks",
+      "Backup Before Edits",
+      "No Cloud AI Required",
+      "Local Conversation Memory",
+      "Choose Your Character",
+      "Monthly or Annual Plans",
+      "Included With FilePerch"
+    ],
+    "sitelinks": [
+      [
+        "Meet Wittlet",
+        "https://jehorizon.com/wittlet/",
+        "See the Windows desktop companion",
+        "Explore conversations and writing"
+      ],
+      [
+        "Choose a Character",
+        "https://jehorizon.com/wittlet/#personalize",
+        "Explore ten companion characters",
+        "Find a personality you like"
+      ],
+      [
+        "Wittlet Plans",
+        "https://jehorizon.com/wittlet/#pricing",
+        "Compare subscription options",
+        "Read terms before subscribing"
+      ],
+      [
+        "Windows Setup",
+        "https://jehorizon.com/wittlet/#specs",
+        "Check your PC requirements",
+        "Read the local setup details"
+      ],
+      [
+        "Local Conversations",
+        "https://jehorizon.com/wittlet/#meet",
+        "See writing and conversation tools",
+        "Explore the desktop experience"
+      ],
+      [
+        "Local AI on Your PC",
+        "https://jehorizon.com/wittlet/#local-title",
+        "Read how local processing works",
+        "No cloud AI service required"
+      ],
+      [
+        "Install Wittlet",
+        "https://jehorizon.com/wittlet/#install",
+        "Follow the Windows setup steps",
+        "Check before installation"
+      ],
+      [
+        "Wittlet Download",
+        "https://jehorizon.com/wittlet/#download",
+        "Read release and download details",
+        "Check current version information"
+      ],
+      [
+        "About JE Horizon",
+        "https://jehorizon.com/about/",
+        "Meet the software company",
+        "Learn about our approach"
+      ],
+      [
+        "Product Support",
+        "https://jehorizon.com/support/",
+        "Contact JE Horizon support",
+        "Get help with your product"
+      ],
+      [
+        "Send a Support Request",
+        "https://jehorizon.com/support/#message",
+        "Describe your software question",
+        "Use the secure support form"
+      ],
+      [
+        "Support Questions",
+        "https://jehorizon.com/support/#faq",
+        "Read answers to common questions",
+        "Find help before you subscribe"
+      ],
+      [
+        "Support Request Details",
+        "https://jehorizon.com/support/#include",
+        "See what to include for support",
+        "Help us understand your issue"
+      ],
+      [
+        "Product Status",
+        "https://jehorizon.com/status.html",
+        "Check current product status",
+        "Read availability information"
+      ],
+      [
+        "Development Roadmap",
+        "https://jehorizon.com/roadmap/",
+        "See the product development plan",
+        "Distinguish plans from releases"
+      ],
+      [
+        "Explore JE Products",
+        "https://jehorizon.com/#products",
+        "Compare our software products",
+        "Find tools for your workflow"
+      ],
+      [
+        "Software Privacy",
+        "https://jehorizon.com/legal/privacy.html",
+        "Read how information is handled",
+        "Understand your privacy choices"
+      ],
+      [
+        "Terms of Service",
+        "https://jehorizon.com/legal/terms.html",
+        "Review terms before subscribing",
+        "Read the software service terms"
+      ],
+      [
+        "Cookie Choices",
+        "https://jehorizon.com/legal/cookies.html",
+        "Read website cookie information",
+        "Understand tracking choices"
+      ],
+      [
+        "JE Horizon Principles",
+        "https://jehorizon.com/#principles",
+        "Learn about our software approach",
+        "Understand our design priorities"
+      ]
+    ],
+    "audiences": [
+      92507,
+      80279
+    ],
+    "extra_keywords": [
+      "wittlet",
+      "local ai desktop companion",
+      "windows ai desktop companion",
+      "offline ai writing assistant"
+    ],
+    "snippet": [
+      "Styles",
+      [
+        "Orbit",
+        "Bloom",
+        "Bolt",
+        "Ember",
+        "Jester",
+        "Muse",
+        "Nova",
+        "Sage",
+        "Scout",
+        "Sentinel"
+      ]
+    ]
+  }
+}

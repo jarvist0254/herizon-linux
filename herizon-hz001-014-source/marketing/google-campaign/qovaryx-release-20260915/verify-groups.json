@@ -1,0 +1,157 @@
+[
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "status": "PAUSED",
+      "targetingSetting": {
+        "targetRestrictions": [
+          {
+            "targetingDimension": "AGE_RANGE",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "GENDER",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "PARENTAL_STATUS",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "INCOME_RANGE",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "AUDIENCE",
+            "bidOnly": true
+          }
+        ]
+      },
+      "name": "FilePerch | Windows File Search"
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200267071836",
+      "status": "PAUSED",
+      "targetingSetting": {
+        "targetRestrictions": [
+          {
+            "targetingDimension": "AUDIENCE",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "AGE_RANGE",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "GENDER",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "PARENTAL_STATUS",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "INCOME_RANGE",
+            "bidOnly": true
+          }
+        ]
+      },
+      "name": "Qovaryx | Options Analysis & Automation"
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "status": "PAUSED",
+      "targetingSetting": {
+        "targetRestrictions": [
+          {
+            "targetingDimension": "AUDIENCE",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "AGE_RANGE",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "GENDER",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "PARENTAL_STATUS",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "INCOME_RANGE",
+            "bidOnly": true
+          }
+        ]
+      },
+      "name": "Wittlet | Local Desktop Companion"
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "status": "PAUSED",
+      "targetingSetting": {
+        "targetRestrictions": [
+          {
+            "targetingDimension": "AGE_RANGE",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "GENDER",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "PARENTAL_STATUS",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "INCOME_RANGE",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "AUDIENCE",
+            "bidOnly": true
+          }
+        ]
+      },
+      "name": "PyRe | Local Python Execution"
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "status": "PAUSED",
+      "targetingSetting": {
+        "targetRestrictions": [
+          {
+            "targetingDimension": "AGE_RANGE",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "GENDER",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "PARENTAL_STATUS",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "INCOME_RANGE",
+            "bidOnly": true
+          },
+          {
+            "targetingDimension": "AUDIENCE",
+            "bidOnly": true
+          }
+        ]
+      },
+      "name": "Lead Rescue | Contractor Follow-up"
+    }
+  }
+]

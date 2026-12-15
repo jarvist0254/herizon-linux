@@ -1,0 +1,98 @@
+{
+  "state": "PASS",
+  "heads": {
+    "answerability": {
+      "label": "supported",
+      "score": 0.9965248703956604,
+      "score_calibration": "uncalibrated",
+      "advisory_only": true,
+      "input_truncated": false
+    },
+    "autofill_match": {
+      "label": "match",
+      "score": 0.868929386138916,
+      "score_calibration": "uncalibrated",
+      "advisory_only": true,
+      "input_truncated": false
+    },
+    "compatibility": {
+      "label": "unqualified",
+      "score": 0.9951289892196655,
+      "score_calibration": "uncalibrated",
+      "advisory_only": true,
+      "input_truncated": false
+    },
+    "document_kind": {
+      "label": "guide",
+      "score": 0.6979407072067261,
+      "score_calibration": "uncalibrated",
+      "advisory_only": true,
+      "input_truncated": false
+    },
+    "entity_kind": {
+      "label": "gpu",
+      "score": 0.9873729348182678,
+      "score_calibration": "uncalibrated",
+      "advisory_only": true,
+      "input_truncated": false
+    },
+    "error": {
+      "label": "dependency",
+      "score": 0.99346524477005,
+      "score_calibration": "uncalibrated",
+      "advisory_only": true,
+      "input_truncated": false
+    },
+    "field_mapper": {
+      "label": "gpu",
+      "score": 0.9241684675216675,
+      "score_calibration": "uncalibrated",
+      "advisory_only": true,
+      "input_truncated": false
+    },
+    "intent": {
+      "label": "system_inspection",
+      "score": 0.9897428154945374,
+      "score_calibration": "uncalibrated",
+      "advisory_only": true,
+      "input_truncated": false
+    },
+    "plan_family": {
+      "label": "inspect_system",
+      "score": 0.9740417003631592,
+      "score_calibration": "uncalibrated",
+      "advisory_only": true,
+      "input_truncated": false
+    },
+    "query_route": {
+      "label": "system_snapshot",
+      "score": 0.9984486103057861,
+      "score_calibration": "uncalibrated",
+      "advisory_only": true,
+      "input_truncated": false
+    },
+    "recovery": {
+      "label": "review_dependency",
+      "score": 0.9978590607643127,
+      "score_calibration": "uncalibrated",
+      "advisory_only": true,
+      "input_truncated": false
+    },
+    "relevance": {
+      "label": "relevant",
+      "score": 0.9979491829872131,
+      "score_calibration": "uncalibrated",
+      "advisory_only": true,
+      "input_truncated": false
+    }
+  },
+  "answers": {
+    "What platform is this console based on?": "Debian 13",
+    "Does the live image include a graphical desktop?": "No"
+  },
+  "seconds": 5.515999999828637,
+  "verified": [
+    "grounded",
+    "semantic"
+  ]
+}

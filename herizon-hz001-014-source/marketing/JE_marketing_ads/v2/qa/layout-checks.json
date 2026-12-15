@@ -1,0 +1,244 @@
+{
+  "checked_at": "2026-09-06T10:48:40.858Z",
+  "method": "Offline Chromium SVG text bounds; no external requests permitted.",
+  "checks": [
+    {
+      "file": "waitlist/line-square.svg",
+      "text_nodes": 14,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "waitlist/line-feed.svg",
+      "text_nodes": 14,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "waitlist/line-story.svg",
+      "text_nodes": 15,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "waitlist/line-wide.svg",
+      "text_nodes": 15,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "waitlist/desk-starter-feed.svg",
+      "text_nodes": 14,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "waitlist/desk-pro-feed.svg",
+      "text_nodes": 14,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "trial-HOLD/line-square.svg",
+      "text_nodes": 14,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "trial-HOLD/line-feed.svg",
+      "text_nodes": 14,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "trial-HOLD/line-story.svg",
+      "text_nodes": 16,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "trial-HOLD/line-wide.svg",
+      "text_nodes": 15,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\waitlist\\line-square-scene-1.svg",
+      "text_nodes": 14,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\waitlist\\line-square-scene-2.svg",
+      "text_nodes": 14,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\waitlist\\line-square-scene-3.svg",
+      "text_nodes": 14,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\waitlist\\line-square-scene-4.svg",
+      "text_nodes": 14,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\waitlist\\line-story-scene-1.svg",
+      "text_nodes": 14,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\waitlist\\line-story-scene-2.svg",
+      "text_nodes": 15,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\waitlist\\line-story-scene-3.svg",
+      "text_nodes": 14,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\waitlist\\line-story-scene-4.svg",
+      "text_nodes": 15,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\waitlist\\line-wide-scene-1.svg",
+      "text_nodes": 14,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\waitlist\\line-wide-scene-2.svg",
+      "text_nodes": 15,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\waitlist\\line-wide-scene-3.svg",
+      "text_nodes": 14,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\waitlist\\line-wide-scene-4.svg",
+      "text_nodes": 15,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\trial-HOLD\\line-square-scene-1.svg",
+      "text_nodes": 14,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\trial-HOLD\\line-square-scene-2.svg",
+      "text_nodes": 14,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\trial-HOLD\\line-square-scene-3.svg",
+      "text_nodes": 14,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\trial-HOLD\\line-square-scene-4.svg",
+      "text_nodes": 14,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\trial-HOLD\\line-story-scene-1.svg",
+      "text_nodes": 15,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\trial-HOLD\\line-story-scene-2.svg",
+      "text_nodes": 16,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\trial-HOLD\\line-story-scene-3.svg",
+      "text_nodes": 15,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\trial-HOLD\\line-story-scene-4.svg",
+      "text_nodes": 16,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\trial-HOLD\\line-wide-scene-1.svg",
+      "text_nodes": 14,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\trial-HOLD\\line-wide-scene-2.svg",
+      "text_nodes": 15,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\trial-HOLD\\line-wide-scene-3.svg",
+      "text_nodes": 14,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    },
+    {
+      "file": "source\\frames\\trial-HOLD\\line-wide-scene-4.svg",
+      "text_nodes": 15,
+      "outside": [],
+      "collisions": [],
+      "pass": true
+    }
+  ]
+}

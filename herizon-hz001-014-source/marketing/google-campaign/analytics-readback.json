@@ -1,0 +1,26 @@
+{
+  "property": "properties/525908317",
+  "display_name": "je horizon",
+  "streams": [
+    {
+      "name": "properties/525908317/dataStreams/13662911171",
+      "display_name": "jehorizon",
+      "url": "https://jehorizon.com",
+      "measurement_id": "G-4GZEL4PVYX"
+    }
+  ],
+  "google_ads_links": [
+    {
+      "customer_id": "3166448003",
+      "ads_personalization_enabled": true
+    }
+  ],
+  "key_events": [
+    "purchase",
+    "first_visit",
+    "page_view",
+    "session_start",
+    "scroll",
+    "user_engagement"
+  ]
+}

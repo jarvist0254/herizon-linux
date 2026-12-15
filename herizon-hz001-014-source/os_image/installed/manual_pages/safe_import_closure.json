@@ -1,0 +1,66 @@
+{
+  "collector": {
+    "path": "E:\\JE_Horizon\\docs\\iron-continuity\\20261009-cycle01\\herizon\\hz01-native-delivery\\candidate\\host_resource.py",
+    "sha256": "e2f84ea203c7bb43fc523a24efb51971b907acdb2b828bd88e00bfc9f57eef91"
+  },
+  "entrypoint": {
+    "path": "E:\\JE_Horizon\\docs\\iron-continuity\\20261009-cycle01\\herizon\\hz01-native-delivery\\candidate\\host_resource_probe.py",
+    "sha256": "c5612082d47d3d371d239a9e214217c3358ff515b20871a16e67c0e9b92eb4ef"
+  },
+  "excluded_project_modules": [
+    "authority.py",
+    "native_controls.py",
+    "write_boundary_adapter.py"
+  ],
+  "explicit_probe_effects": {
+    "collector_call": "The readonly probe explicitly calls collect_host_resource. Separately, guarded_apply.check_authority calls the same sampler at the authorized fixture and candidate effect boundary, and native_child validates the returned boundary receipt.",
+    "collector_reads": [
+      "HOST_BINDING_CONFIG.json",
+      "PRODUCTION_CONFIG_PIN.json",
+      "HZ01_HOST_BINDING_AND_NAMESPACE_DIAGNOSIS_GRANT.json"
+    ],
+    "collector_writes": "None.",
+    "d_scratch_or_namespace": "No access or initialization by the standalone probe or sampler.",
+    "probe_report_path": "E:\\JE_Horizon\\docs\\iron-continuity\\20261009-cycle01\\herizon\\hz01-native-delivery\\candidate\\HOST_RESOURCE_READONLY_PROBE.json",
+    "report_write": "Only after explicit script execution; resolve fixed sibling path inside main, create exclusive with O_NOFOLLOW and mode 0600, fsync; no mkdir or alternate path."
+  },
+  "fixed_config": {
+    "path": "E:\\JE_Horizon\\docs\\iron-continuity\\20261009-cycle01\\herizon\\hz01-native-delivery\\candidate\\HOST_BINDING_CONFIG.json",
+    "sha256": "93f690021fadc5d87178dcd92aca577a56585329a77ec514950dbceaebe96a69"
+  },
+  "import_time_effects": "No file reads/writes, directory creation, process launch, namespace setup, CLI/harness invocation, or path resolution. Imports and constant/function definitions only.",
+  "independent_review": "NOT_CHECKED",
+  "probe_execution": "NOT_RUN_PENDING_INDEPENDENT_REVIEW",
+  "project_import_closure": [
+    "host_resource_probe.py",
+    "host_resource.py",
+    "guarded_apply.py",
+    "native_child.py",
+    "protocol.py",
+    "authority.py"
+  ],
+  "schema": "herizon.hz01.host-resource-safe-import-closure/v1",
+  "standard_library_imports": [
+    "argparse",
+    "copy",
+    "ctypes",
+    "errno",
+    "datetime",
+    "hashlib",
+    "json",
+    "math",
+    "os",
+    "pathlib",
+    "re",
+    "secrets",
+    "selectors",
+    "shutil",
+    "signal",
+    "stat",
+    "subprocess",
+    "sys",
+    "time"
+  ],
+  "static_ast_parse": "PASS for changed Python source; parsed without importing or executing candidate source.",
+  "status": "PREPARED_FOR_INDEPENDENT_REVIEW"
+}

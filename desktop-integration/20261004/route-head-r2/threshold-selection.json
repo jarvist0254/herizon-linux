@@ -1,0 +1,78 @@
+{
+  "state": "completed",
+  "promotion": "development_only",
+  "source_manifest_sha256": "daf87c20836c3efe0aea1bce066b34d58810615613d70105614ff4a49f285b21",
+  "new_manifest_sha256": "9aee3202f581ec7687cb72979c200c0998d659eac11629334c0a3de582444753",
+  "weights_unchanged": true,
+  "weight_sha256": "a29b4018e490b75df2458aa5c6abd779b8686a563876084d8160de5740e75feb",
+  "validation_rows_sha256": "a4619b2e859cee0b0f5ddc15fe7a0848a4a8b5d0bd57d2740c5deb4130244e73",
+  "validation_count": 315,
+  "validation_per_label": {
+    "apps": 45,
+    "autofill": 45,
+    "diagnose": 45,
+    "documents": 45,
+    "intent": 45,
+    "refuse": 45,
+    "system": 45
+  },
+  "threshold_rule": "maximum validation coverage subject to >=90% selective accuracy; lowest threshold wins coverage ties",
+  "minimum_selective_accuracy": 0.9,
+  "selected": {
+    "threshold": 0.0,
+    "coverage": 1.0,
+    "accuracy": 1.0,
+    "admitted": 315
+  },
+  "classifier_validation": {
+    "count": 315,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "per_class": {
+      "apps": {
+        "support": 45,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "autofill": {
+        "support": 45,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "diagnose": {
+        "support": 45,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "documents": {
+        "support": 45,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "intent": {
+        "support": 45,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "refuse": {
+        "support": 45,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "system": {
+        "support": 45,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "qualification_data_read": false,
+  "qualification_threshold_tuning": false
+}

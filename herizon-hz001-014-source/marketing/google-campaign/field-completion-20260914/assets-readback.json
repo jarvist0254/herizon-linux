@@ -1,0 +1,4694 @@
+[
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157697946",
+      "structuredSnippetAsset": {
+        "header": "Types",
+        "values": [
+          "Local file search",
+          "Semantic ranking",
+          "Filename search",
+          "Storage analysis",
+          "Safe Reclaim previews",
+          "Recycle Bin cleanup",
+          "Archive copy plans",
+          "Copy integrity receipts",
+          "Directory autocomplete",
+          "Manifest search"
+        ]
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421157697946~STRUCTURED_SNIPPET",
+      "fieldType": "STRUCTURED_SNIPPET",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235616870",
+      "structuredSnippetAsset": {
+        "header": "Styles",
+        "values": [
+          "Orbit",
+          "Bloom",
+          "Bolt",
+          "Ember",
+          "Jester",
+          "Muse",
+          "Nova",
+          "Sage",
+          "Scout",
+          "Sentinel"
+        ]
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421235616870~STRUCTURED_SNIPPET",
+      "fieldType": "STRUCTURED_SNIPPET",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235693622",
+      "structuredSnippetAsset": {
+        "header": "Types",
+        "values": [
+          "CPU execution",
+          "NVIDIA CUDA workloads",
+          "AMD ROCm workloads",
+          "Intel XPU workloads",
+          "Sequential execution",
+          "Parallel execution",
+          "Resource plans",
+          "Execution receipts",
+          "Process supervision",
+          "Local run records"
+        ]
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421235693622~STRUCTURED_SNIPPET",
+      "fieldType": "STRUCTURED_SNIPPET",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235702244",
+      "structuredSnippetAsset": {
+        "header": "Types",
+        "values": [
+          "Plumbing businesses",
+          "HVAC businesses",
+          "Roofing businesses",
+          "Electrical businesses",
+          "Landscaping businesses",
+          "Cleaning businesses",
+          "Painting businesses",
+          "Handyman businesses",
+          "General contractors",
+          "Trade owner-operators"
+        ]
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421235702244~STRUCTURED_SNIPPET",
+      "fieldType": "STRUCTURED_SNIPPET",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052211683",
+      "finalUrls": [
+        "https://jehorizon.com/files/#requirements"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/files/#requirements"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Windows Requirements",
+        "description1": "Check your Windows compatibility",
+        "description2": "Review hardware requirements"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421052211683~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052211716",
+      "finalUrls": [
+        "https://jehorizon.com/legal/cookies.html"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/legal/cookies.html"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Cookie Choices",
+        "description1": "Read website cookie information",
+        "description2": "Understand tracking choices"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421052211716~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052230118",
+      "finalUrls": [
+        "https://jehorizon.com/files/#release"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/files/#release"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "FilePerch Release Details",
+        "description1": "Read current release information",
+        "description2": "Check before installation"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421052230118~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052248928",
+      "finalUrls": [
+        "https://jehorizon.com/files/#abilities"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/files/#abilities"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "File Search Features",
+        "description1": "Explore local file search tools",
+        "description2": "Read about supported operations"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421052248928~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052255939",
+      "finalUrls": [
+        "https://jehorizon.com/files/#gallery"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/files/#gallery"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "FilePerch Screenshots",
+        "description1": "See the Windows workbench",
+        "description2": "Explore search and reclaim views"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421052255939~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052256068",
+      "finalUrls": [
+        "https://jehorizon.com/support/#message"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/support/#message"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Send a Support Request",
+        "description1": "Describe your software question",
+        "description2": "Use the secure support form"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421052256068~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052256206",
+      "finalUrls": [
+        "https://jehorizon.com/legal/privacy.html"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/legal/privacy.html"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Software Privacy",
+        "description1": "Read how information is handled",
+        "description2": "Understand your privacy choices"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421052256206~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421153878604",
+      "finalUrls": [
+        "https://jehorizon.com/files/"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/files/"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "FilePerch Overview",
+        "description1": "Explore features and requirements",
+        "description2": "Find the right local workflow"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421153878604~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421153878610",
+      "finalUrls": [
+        "https://jehorizon.com/files/#pricing"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/files/#pricing"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "FilePerch Plans",
+        "description1": "Read current subscription options",
+        "description2": "Check terms before subscribing"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421153878610~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421153880935",
+      "finalUrls": [
+        "https://jehorizon.com/wittlet/"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/wittlet/"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Wittlet Included",
+        "description1": "Meet the desktop companion",
+        "description2": "Included with this subscription"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421153880935~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157667256",
+      "finalUrls": [
+        "https://jehorizon.com/#products"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/#products"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Explore JE Products",
+        "description1": "Compare our software products",
+        "description2": "Find tools for your workflow"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421157667256~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157667259",
+      "finalUrls": [
+        "https://jehorizon.com/#principles"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/#principles"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "JE Horizon Principles",
+        "description1": "Learn about our software approach",
+        "description2": "Understand our design priorities"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421157667259~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157693413",
+      "finalUrls": [
+        "https://jehorizon.com/support/"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/support/"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Product Support",
+        "description1": "Contact JE Horizon support",
+        "description2": "Get help with your product"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421157693413~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157697892",
+      "finalUrls": [
+        "https://jehorizon.com/support/#faq"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/support/#faq"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Support Questions",
+        "description1": "Read answers to common questions",
+        "description2": "Find help before you subscribe"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421157697892~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157697898",
+      "finalUrls": [
+        "https://jehorizon.com/support/#include"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/support/#include"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Support Request Details",
+        "description1": "See what to include for support",
+        "description2": "Help us understand your issue"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421157697898~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157697904",
+      "finalUrls": [
+        "https://jehorizon.com/status.html"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/status.html"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Product Status",
+        "description1": "Check current product status",
+        "description2": "Read availability information"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421157697904~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157697910",
+      "finalUrls": [
+        "https://jehorizon.com/roadmap/"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/roadmap/"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Development Roadmap",
+        "description1": "See the product development plan",
+        "description2": "Distinguish plans from releases"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421157697910~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421231844202",
+      "finalUrls": [
+        "https://jehorizon.com/about/"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/about/"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "About JE Horizon",
+        "description1": "Read about our software products",
+        "description2": "Find company and support details"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421231844202~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235343009",
+      "finalUrls": [
+        "https://jehorizon.com/legal/terms.html"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/legal/terms.html"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Terms of Service",
+        "description1": "Review terms before subscribing",
+        "description2": "Read the software service terms"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421235343009~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235658270",
+      "finalUrls": [
+        "https://jehorizon.com/files/#privacy"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/files/#privacy"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Local Processing",
+        "description1": "Read local processing details",
+        "description2": "Understand file privacy"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421235658270~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421048508096",
+      "finalUrls": [
+        "https://jehorizon.com/wittlet/#pricing"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/wittlet/#pricing"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Wittlet Plans",
+        "description1": "Compare subscription options",
+        "description2": "Read terms before subscribing"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421048508096~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052211722",
+      "finalUrls": [
+        "https://jehorizon.com/wittlet/#meet"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/wittlet/#meet"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Local Conversations",
+        "description1": "See writing and conversation tools",
+        "description2": "Explore the desktop experience"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421052211722~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052241158",
+      "finalUrls": [
+        "https://jehorizon.com/support/#faq"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/support/#faq"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Support Questions",
+        "description1": "Read answers to common questions",
+        "description2": "Find help before you subscribe"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421052241158~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052249192",
+      "finalUrls": [
+        "https://jehorizon.com/wittlet/#local-title"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/wittlet/#local-title"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Local AI on Your PC",
+        "description1": "Read how local processing works",
+        "description2": "No cloud AI service required"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421052249192~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052249228",
+      "finalUrls": [
+        "https://jehorizon.com/wittlet/#download"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/wittlet/#download"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Wittlet Download",
+        "description1": "Read release and download details",
+        "description2": "Check current version information"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421052249228~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052249246",
+      "finalUrls": [
+        "https://jehorizon.com/about/"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/about/"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "About JE Horizon",
+        "description1": "Meet the software company",
+        "description2": "Learn about our approach"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421052249246~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052249255",
+      "finalUrls": [
+        "https://jehorizon.com/support/"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/support/"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Product Support",
+        "description1": "Contact JE Horizon support",
+        "description2": "Get help with your product"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421052249255~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052249267",
+      "finalUrls": [
+        "https://jehorizon.com/status.html"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/status.html"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Product Status",
+        "description1": "Check current product status",
+        "description2": "Read availability information"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421052249267~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052249351",
+      "finalUrls": [
+        "https://jehorizon.com/legal/terms.html"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/legal/terms.html"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Terms of Service",
+        "description1": "Review terms before subscribing",
+        "description2": "Read the software service terms"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421052249351~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421153866409",
+      "finalUrls": [
+        "https://jehorizon.com/wittlet/#personalize"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/wittlet/#personalize"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Choose a Character",
+        "description1": "Explore ten companion characters",
+        "description2": "Find a personality you like"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421153866409~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421153866436",
+      "finalUrls": [
+        "https://jehorizon.com/wittlet/#specs"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/wittlet/#specs"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Windows Setup",
+        "description1": "Check your PC requirements",
+        "description2": "Read the local setup details"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421153866436~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421153881013",
+      "finalUrls": [
+        "https://jehorizon.com/wittlet/"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/wittlet/"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Meet Wittlet",
+        "description1": "See the Windows desktop companion",
+        "description2": "Explore conversations and writing"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421153881013~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157694679",
+      "finalUrls": [
+        "https://jehorizon.com/support/#include"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/support/#include"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Support Request Details",
+        "description1": "See what to include for support",
+        "description2": "Help us understand your issue"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421157694679~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157698039",
+      "finalUrls": [
+        "https://jehorizon.com/roadmap/"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/roadmap/"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Development Roadmap",
+        "description1": "See the product development plan",
+        "description2": "Distinguish plans from releases"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421157698039~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235658447",
+      "finalUrls": [
+        "https://jehorizon.com/#products"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/#products"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Explore JE Products",
+        "description1": "Compare our software products",
+        "description2": "Find tools for your workflow"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421235658447~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235677278",
+      "finalUrls": [
+        "https://jehorizon.com/wittlet/#install"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/wittlet/#install"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Install Wittlet",
+        "description1": "Follow the Windows setup steps",
+        "description2": "Check before installation"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421235677278~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235677350",
+      "finalUrls": [
+        "https://jehorizon.com/legal/privacy.html"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/legal/privacy.html"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Software Privacy",
+        "description1": "Read how information is handled",
+        "description2": "Understand your privacy choices"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421235677350~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235677368",
+      "finalUrls": [
+        "https://jehorizon.com/legal/cookies.html"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/legal/cookies.html"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Cookie Choices",
+        "description1": "Read website cookie information",
+        "description2": "Understand tracking choices"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421235677368~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235681685",
+      "finalUrls": [
+        "https://jehorizon.com/support/#message"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/support/#message"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Send a Support Request",
+        "description1": "Describe your software question",
+        "description2": "Use the secure support form"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421235681685~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235692914",
+      "finalUrls": [
+        "https://jehorizon.com/#principles"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/#principles"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "JE Horizon Principles",
+        "description1": "Learn about our software approach",
+        "description2": "Understand our design priorities"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421235692914~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421048496114",
+      "finalUrls": [
+        "https://jehorizon.com/pyre/#pricing"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/pyre/#pricing"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "PyRe Plans",
+        "description1": "Read current subscription options",
+        "description2": "Check terms before subscribing"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421048496114~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052249825",
+      "finalUrls": [
+        "https://jehorizon.com/pyre/#how"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/pyre/#how"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "How PyRe Works",
+        "description1": "Explore planning and supervision",
+        "description2": "Read about local execution"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421052249825~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052249858",
+      "finalUrls": [
+        "https://jehorizon.com/pyre/#gpu-status"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/pyre/#gpu-status"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "GPU Compatibility",
+        "description1": "Check supported accelerator paths",
+        "description2": "Compatible code is required"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421052249858~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052249924",
+      "finalUrls": [
+        "https://jehorizon.com/#principles"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/#principles"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "JE Horizon Principles",
+        "description1": "Learn about our software approach",
+        "description2": "Understand our design priorities"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421052249924~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052266829",
+      "finalUrls": [
+        "https://jehorizon.com/support/"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/support/"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Product Support",
+        "description1": "Contact JE Horizon support",
+        "description2": "Get help with your product"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421052266829~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052266976",
+      "finalUrls": [
+        "https://jehorizon.com/legal/terms.html"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/legal/terms.html"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Terms of Service",
+        "description1": "Review terms before subscribing",
+        "description2": "Read the software service terms"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421052266976~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421153866217",
+      "finalUrls": [
+        "https://jehorizon.com/pyre/"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/pyre/"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "PyRe Overview",
+        "description1": "Explore features and requirements",
+        "description2": "Find the right local workflow"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421153866217~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421153880740",
+      "finalUrls": [
+        "https://jehorizon.com/wittlet/"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/wittlet/"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Wittlet Included",
+        "description1": "Meet the desktop companion",
+        "description2": "Included with this subscription"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421153880740~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421153886935",
+      "finalUrls": [
+        "https://jehorizon.com/about/"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/about/"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "About JE Horizon",
+        "description1": "Read about our software products",
+        "description2": "Find company and support details"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421153886935~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157667583",
+      "finalUrls": [
+        "https://jehorizon.com/legal/cookies.html"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/legal/cookies.html"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Cookie Choices",
+        "description1": "Read website cookie information",
+        "description2": "Understand tracking choices"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421157667583~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157698759",
+      "finalUrls": [
+        "https://jehorizon.com/support/#faq"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/support/#faq"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Support Questions",
+        "description1": "Read answers to common questions",
+        "description2": "Find help before you subscribe"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421157698759~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157698765",
+      "finalUrls": [
+        "https://jehorizon.com/status.html"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/status.html"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Product Status",
+        "description1": "Check current product status",
+        "description2": "Read availability information"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421157698765~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235677686",
+      "finalUrls": [
+        "https://jehorizon.com/pyre/#preview"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/pyre/#preview"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Desktop Workbench",
+        "description1": "See the Python control interface",
+        "description2": "Review the desktop preview"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421235677686~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235677716",
+      "finalUrls": [
+        "https://jehorizon.com/pyre/#run"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/pyre/#run"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Local Run Workflow",
+        "description1": "Inspect the workload run process",
+        "description2": "Learn about execution receipts"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421235677716~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235677749",
+      "finalUrls": [
+        "https://jehorizon.com/support/#message"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/support/#message"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Send a Support Request",
+        "description1": "Describe your software question",
+        "description2": "Use the secure support form"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421235677749~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235690745",
+      "finalUrls": [
+        "https://jehorizon.com/#products"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/#products"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Explore JE Products",
+        "description1": "Compare our software products",
+        "description2": "Find tools for your workflow"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421235690745~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235693388",
+      "finalUrls": [
+        "https://jehorizon.com/pyre/#release"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/pyre/#release"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "PyRe Release Details",
+        "description1": "Read current release information",
+        "description2": "Check before downloading"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421235693388~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235693481",
+      "finalUrls": [
+        "https://jehorizon.com/legal/privacy.html"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/legal/privacy.html"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Software Privacy",
+        "description1": "Read how information is handled",
+        "description2": "Understand your privacy choices"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421235693481~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235698416",
+      "finalUrls": [
+        "https://jehorizon.com/support/#include"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/support/#include"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Support Request Details",
+        "description1": "See what to include for support",
+        "description2": "Help us understand your issue"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421235698416~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235698422",
+      "finalUrls": [
+        "https://jehorizon.com/roadmap/"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/roadmap/"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Development Roadmap",
+        "description1": "See the product development plan",
+        "description2": "Distinguish plans from releases"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421235698422~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052174621",
+      "finalUrls": [
+        "https://jehorizon.com/status.html"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/status.html"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Product Status",
+        "description1": "Check current product status",
+        "description2": "Read availability information"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421052174621~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052267687",
+      "finalUrls": [
+        "https://jehorizon.com/legal/cookies.html"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/legal/cookies.html"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Cookie Choices",
+        "description1": "Read website cookie information",
+        "description2": "Understand tracking choices"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421052267687~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052268407",
+      "finalUrls": [
+        "https://jehorizon.com/support/#faq"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/support/#faq"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Support Questions",
+        "description1": "Read answers to common questions",
+        "description2": "Find help before you subscribe"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421052268407~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421153878187",
+      "finalUrls": [
+        "https://leadrescue.jehorizon.com/#how"
+      ],
+      "finalMobileUrls": [
+        "https://leadrescue.jehorizon.com/#how"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "How the Desk Works",
+        "description1": "Explore contractor lead handling",
+        "description2": "Read the planned workflow"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421153878187~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421153880314",
+      "finalUrls": [
+        "https://leadrescue.jehorizon.com/#pricing"
+      ],
+      "finalMobileUrls": [
+        "https://leadrescue.jehorizon.com/#pricing"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Starter and Pro Plans",
+        "description1": "Compare voice plans and usage caps",
+        "description2": "Customer texting is an add-on"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421153880314~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421153886665",
+      "finalUrls": [
+        "https://leadrescue.jehorizon.com/#waitlist"
+      ],
+      "finalMobileUrls": [
+        "https://leadrescue.jehorizon.com/#waitlist"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Join the Waitlist",
+        "description1": "Register your business interest",
+        "description2": "No card required to join"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421153886665~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157667646",
+      "finalUrls": [
+        "https://leadrescue.jehorizon.com/#compare"
+      ],
+      "finalMobileUrls": [
+        "https://leadrescue.jehorizon.com/#compare"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Compare Contractor Tools",
+        "description1": "Compare the listed product scope",
+        "description2": "Read availability differences"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421157667646~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157667727",
+      "finalUrls": [
+        "https://jehorizon.com/legal/terms.html"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/legal/terms.html"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Terms of Service",
+        "description1": "Review terms before subscribing",
+        "description2": "Read the software service terms"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421157667727~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421231843503",
+      "finalUrls": [
+        "https://leadrescue.jehorizon.com/#faq"
+      ],
+      "finalMobileUrls": [
+        "https://leadrescue.jehorizon.com/#faq"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Contractor Questions",
+        "description1": "Read setup and availability notes",
+        "description2": "Check before joining"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421231843503~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235624811",
+      "finalUrls": [
+        "https://jehorizon.com/legal/privacy.html"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/legal/privacy.html"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Software Privacy",
+        "description1": "Read how information is handled",
+        "description2": "Understand your privacy choices"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421235624811~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235691009",
+      "finalUrls": [
+        "https://leadrescue.jehorizon.com/#apps"
+      ],
+      "finalMobileUrls": [
+        "https://leadrescue.jehorizon.com/#apps"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "App Availability",
+        "description1": "Check desktop and mobile plans",
+        "description2": "Store releases are not live yet"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421235691009~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235693976",
+      "finalUrls": [
+        "https://jehorizon.com/#contact"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/#contact"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Contact JE Horizon",
+        "description1": "Find company contact options",
+        "description2": "Ask about our software products"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421235693976~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235698491",
+      "finalUrls": [
+        "https://leadrescue.jehorizon.com/#roi"
+      ],
+      "finalMobileUrls": [
+        "https://leadrescue.jehorizon.com/#roi"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Missed-Call Calculator",
+        "description1": "Enter your own call assumptions",
+        "description2": "Estimates are not income promises"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421235698491~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235698572",
+      "finalUrls": [
+        "https://jehorizon.com/support/"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/support/"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Product Support",
+        "description1": "Contact JE Horizon support",
+        "description2": "Get help with your product"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421235698572~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235698620",
+      "finalUrls": [
+        "https://jehorizon.com/#products"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/#products"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Explore JE Products",
+        "description1": "Compare our software products",
+        "description2": "Find tools for your workflow"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421235698620~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235701995",
+      "finalUrls": [
+        "https://jehorizon.com/support/#include"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/support/#include"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Support Request Details",
+        "description1": "See what to include for support",
+        "description2": "Help us understand your issue"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421235701995~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235702031",
+      "finalUrls": [
+        "https://jehorizon.com/roadmap/"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/roadmap/"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Development Roadmap",
+        "description1": "See the product development plan",
+        "description2": "Distinguish plans from releases"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421235702031~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235703822",
+      "finalUrls": [
+        "https://jehorizon.com/about/"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/about/"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "About JE Horizon",
+        "description1": "Meet the software company",
+        "description2": "Learn about our approach"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421235703822~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235703924",
+      "finalUrls": [
+        "https://jehorizon.com/support/#message"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/support/#message"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "Send a Support Request",
+        "description1": "Describe your software question",
+        "description2": "Use the secure support form"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421235703924~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235703987",
+      "finalUrls": [
+        "https://jehorizon.com/#principles"
+      ],
+      "finalMobileUrls": [
+        "https://jehorizon.com/#principles"
+      ],
+      "trackingUrlTemplate": "{lpurl}",
+      "sitelinkAsset": {
+        "linkText": "JE Horizon Principles",
+        "description1": "Learn about our software approach",
+        "description2": "Understand our design priorities"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421235703987~SITELINK",
+      "fieldType": "SITELINK",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421048496399",
+      "calloutAsset": {
+        "calloutText": "Local File Search"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421048496399~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421048496423",
+      "calloutAsset": {
+        "calloutText": "Wittlet Included"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421048496423~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052223527",
+      "calloutAsset": {
+        "calloutText": "Everything IPC Search"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421052223527~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052249114",
+      "calloutAsset": {
+        "calloutText": "Safe Reclaim Preview"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421052249114~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052249126",
+      "calloutAsset": {
+        "calloutText": "Offline License Checks"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421052249126~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052249132",
+      "calloutAsset": {
+        "calloutText": "Local Semantic Ranking"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421052249132~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052256323",
+      "calloutAsset": {
+        "calloutText": "Monthly or Annual Plans"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421052256323~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421153880950",
+      "calloutAsset": {
+        "calloutText": "Review Before Changes"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421153880950~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421153887064",
+      "calloutAsset": {
+        "calloutText": "Verified Archive Copies"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421153887064~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157667262",
+      "calloutAsset": {
+        "calloutText": "Windows File Workbench"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421157667262~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157697931",
+      "calloutAsset": {
+        "calloutText": "SHA-256 Copy Receipts"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421157697931~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157697934",
+      "calloutAsset": {
+        "calloutText": "Local Storage Assistant"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421157697934~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157697937",
+      "calloutAsset": {
+        "calloutText": "Directory Autocomplete"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421157697937~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235616711",
+      "calloutAsset": {
+        "calloutText": "Search by Description"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421235616711~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235658366",
+      "calloutAsset": {
+        "calloutText": "Recycle Bin Cleanup"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421235658366~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235658375",
+      "calloutAsset": {
+        "calloutText": "Hardware-Bound License"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421235658375~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235677260",
+      "calloutAsset": {
+        "calloutText": "Local Metadata Indexing"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421235677260~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235677266",
+      "calloutAsset": {
+        "calloutText": "Source Files Preserved"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421235677266~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235681337",
+      "calloutAsset": {
+        "calloutText": "Manifest Search Fallback"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421235681337~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235689509",
+      "calloutAsset": {
+        "calloutText": "Windows 10 and 11"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421235689509~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421048496534",
+      "calloutAsset": {
+        "calloutText": "No API Keys Required"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421048496534~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421048496543",
+      "calloutAsset": {
+        "calloutText": "You Approve File Access"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421048496543~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421048508138",
+      "calloutAsset": {
+        "calloutText": "Runs on Your CPU"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421048508138~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052211839",
+      "calloutAsset": {
+        "calloutText": "Choose Your Character"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421052211839~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052249669",
+      "calloutAsset": {
+        "calloutText": "No Cloud AI Required"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421052249669~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052257532",
+      "calloutAsset": {
+        "calloutText": "Paragraph Rewriting"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421052257532~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052266610",
+      "calloutAsset": {
+        "calloutText": "Filename Keyword Search"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421052266610~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421153887205",
+      "calloutAsset": {
+        "calloutText": "Local AI Conversations"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421153887205~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157667406",
+      "calloutAsset": {
+        "calloutText": "Email Drafting"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421157667406~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157694910",
+      "calloutAsset": {
+        "calloutText": "Windows Desktop Companion"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421157694910~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157694991",
+      "calloutAsset": {
+        "calloutText": "Tray-Friendly Interface"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421157694991~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157698189",
+      "calloutAsset": {
+        "calloutText": "Ten Personalities"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421157698189~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157698492",
+      "calloutAsset": {
+        "calloutText": "Local Conversation Memory"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421157698492~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157698576",
+      "calloutAsset": {
+        "calloutText": "Monthly or Annual Plans"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421157698576~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235624760",
+      "calloutAsset": {
+        "calloutText": "Eight Colorways"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421235624760~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235658633",
+      "calloutAsset": {
+        "calloutText": "Review Before Saving"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421235658633~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235677581",
+      "calloutAsset": {
+        "calloutText": "Backup Before Edits"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421235677581~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235690484",
+      "calloutAsset": {
+        "calloutText": "Conflict Checks"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421235690484~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235693328",
+      "calloutAsset": {
+        "calloutText": "Included With FilePerch"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421235693328~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235694774",
+      "calloutAsset": {
+        "calloutText": "Permission-Based Files"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421235694774~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421048496195",
+      "calloutAsset": {
+        "calloutText": "Durable Run Records"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421048496195~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052174594",
+      "calloutAsset": {
+        "calloutText": "Bring Trusted Python Code"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421052174594~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052174597",
+      "calloutAsset": {
+        "calloutText": "Offline License Checks"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421052174597~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052211896",
+      "calloutAsset": {
+        "calloutText": "CPU Allocation Gauges"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421052211896~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052249936",
+      "calloutAsset": {
+        "calloutText": "Windows Workbench"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421052249936~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052249942",
+      "calloutAsset": {
+        "calloutText": "Sequential Runs"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421052249942~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421153878487",
+      "calloutAsset": {
+        "calloutText": "Local Python Workloads"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421153878487~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421153878496",
+      "calloutAsset": {
+        "calloutText": "CPU-First Execution"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421153878496~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157698786",
+      "calloutAsset": {
+        "calloutText": "Conservative GPU Routing"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421157698786~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421157698792",
+      "calloutAsset": {
+        "calloutText": "Execution Receipts"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421157698792~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421231843968",
+      "calloutAsset": {
+        "calloutText": "Wittlet Included"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421231843968~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235616918",
+      "calloutAsset": {
+        "calloutText": "GPU Allocation Gauges"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421235616918~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235616921",
+      "calloutAsset": {
+        "calloutText": "Workload Run History"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421235616921~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235616924",
+      "calloutAsset": {
+        "calloutText": "Device-Bound License"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421235616924~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235690808",
+      "calloutAsset": {
+        "calloutText": "Parallel Runs"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421235690808~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235694918",
+      "calloutAsset": {
+        "calloutText": "Resource Planning"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421235694918~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235694972",
+      "calloutAsset": {
+        "calloutText": "Monthly or Annual Plans"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421235694972~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235698428",
+      "calloutAsset": {
+        "calloutText": "Local Process Supervision"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421235698428~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235698452",
+      "calloutAsset": {
+        "calloutText": "Compatible GPU Workloads"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421235698452~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235701869",
+      "calloutAsset": {
+        "calloutText": "Inspect Execution Plans"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421235701869~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421048495922",
+      "calloutAsset": {
+        "calloutText": "Voice-First Starter"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421048495922~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421048495982",
+      "calloutAsset": {
+        "calloutText": "Visible Usage Caps"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421048495982~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052211986",
+      "calloutAsset": {
+        "calloutText": "Separate SMS Registration"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421052211986~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052250224",
+      "calloutAsset": {
+        "calloutText": "Plumbing Team Workflows"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421052250224~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052250245",
+      "calloutAsset": {
+        "calloutText": "HVAC Team Workflows"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421052250245~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052250260",
+      "calloutAsset": {
+        "calloutText": "Pro Team Seats"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421052250260~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052250263",
+      "calloutAsset": {
+        "calloutText": "Business Line Is Optional"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421052250263~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421052268512",
+      "calloutAsset": {
+        "calloutText": "Voice Usage Hard Caps"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421052268512~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421153880476",
+      "calloutAsset": {
+        "calloutText": "Contractor Waitlist"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421153880476~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421153880548",
+      "calloutAsset": {
+        "calloutText": "Review AI Drafts"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421153880548~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235624814",
+      "calloutAsset": {
+        "calloutText": "For Trade Business Owners"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421235624814~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235677974",
+      "calloutAsset": {
+        "calloutText": "Roofing Team Workflows"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421235677974~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235677977",
+      "calloutAsset": {
+        "calloutText": "Starter and Pro Plans"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421235677977~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235677980",
+      "calloutAsset": {
+        "calloutText": "One Lead Inbox"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421235677980~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235694162",
+      "calloutAsset": {
+        "calloutText": "120 Pro Voice Minutes"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421235694162~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235698680",
+      "calloutAsset": {
+        "calloutText": "Drafts Before Sending"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421235698680~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235698695",
+      "calloutAsset": {
+        "calloutText": "Voice-First Receptionist"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421235698695~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235704035",
+      "calloutAsset": {
+        "calloutText": "60 Starter Voice Minutes"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421235704035~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235704056",
+      "calloutAsset": {
+        "calloutText": "No Card for Waitlist"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421235704056~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421235704059",
+      "calloutAsset": {
+        "calloutText": "Customer Consent Required"
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421235704059~CALLOUT",
+      "fieldType": "CALLOUT",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421053745919",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421053745919~AD_IMAGE",
+      "fieldType": "AD_IMAGE",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421053757226",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421053757226~AD_IMAGE",
+      "fieldType": "AD_IMAGE",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421159213909",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "628",
+          "widthPixels": "1200"
+        }
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421159213909~AD_IMAGE",
+      "fieldType": "AD_IMAGE",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421159213948",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "628",
+          "widthPixels": "1200"
+        }
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/199667767589~421159213948~AD_IMAGE",
+      "fieldType": "AD_IMAGE",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421053737153",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421053737153~AD_IMAGE",
+      "fieldType": "AD_IMAGE",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421053749756",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421053749756~AD_IMAGE",
+      "fieldType": "AD_IMAGE",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421053757370",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "628",
+          "widthPixels": "1200"
+        }
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421053757370~AD_IMAGE",
+      "fieldType": "AD_IMAGE",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421159184065",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421159184065~AD_IMAGE",
+      "fieldType": "AD_IMAGE",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421159199626",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421159199626~AD_IMAGE",
+      "fieldType": "AD_IMAGE",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421159200352",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421159200352~AD_IMAGE",
+      "fieldType": "AD_IMAGE",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421237168242",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421237168242~AD_IMAGE",
+      "fieldType": "AD_IMAGE",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421237170948",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421237170948~AD_IMAGE",
+      "fieldType": "AD_IMAGE",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421237172064",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421237172064~AD_IMAGE",
+      "fieldType": "AD_IMAGE",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421237172433",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421237172433~AD_IMAGE",
+      "fieldType": "AD_IMAGE",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421237173396",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421237173396~AD_IMAGE",
+      "fieldType": "AD_IMAGE",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421237173777",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/200877184235~421237173777~AD_IMAGE",
+      "fieldType": "AD_IMAGE",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421053753626",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1200",
+          "widthPixels": "1200"
+        }
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421053753626~AD_IMAGE",
+      "fieldType": "AD_IMAGE",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421159213873",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "628",
+          "widthPixels": "1200"
+        }
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/201618683964~421159213873~AD_IMAGE",
+      "fieldType": "AD_IMAGE",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421055012396",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "907",
+          "widthPixels": "1734"
+        }
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421055012396~AD_IMAGE",
+      "fieldType": "AD_IMAGE",
+      "status": "ENABLED"
+    }
+  },
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "id": "24227564609"
+    },
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "asset": {
+      "resourceName": "customers/3166448003/assets/421238485491",
+      "imageAsset": {
+        "fullSize": {
+          "heightPixels": "1254",
+          "widthPixels": "1254"
+        }
+      }
+    },
+    "adGroupAsset": {
+      "resourceName": "customers/3166448003/adGroupAssets/203043669587~421238485491~AD_IMAGE",
+      "fieldType": "AD_IMAGE",
+      "status": "ENABLED"
+    }
+  }
+]

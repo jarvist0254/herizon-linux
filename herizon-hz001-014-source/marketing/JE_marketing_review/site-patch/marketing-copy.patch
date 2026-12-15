@@ -1,0 +1,363 @@
+--- a/landing-deploy/index.html
++++ b/landing-deploy/index.html
+@@ -5,7 +5,7 @@
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+ <meta name="theme-color" content="#0a0e1f">
+ <title>JE Horizon Line — missed-call receptionist for contractors</title>
+-<meta name="description" content="JE Horizon Line is the shop's phone line, answered. Missed-call SMS text-back for US contractors. Waitlist until the US number clears carriers. Starter $29/mo, Pro $49/mo. Not Lead Rescue — unrelated sites own that name.">
++<meta name="description" content="Missed-call SMS text-back for US contractors. JE Horizon Line is on the waitlist while the US number is in carrier review. Starter listed at $29/mo.">
+ <meta property="og:title" content="JE Horizon Line — missed-call receptionist">
+ <meta property="og:description" content="A personal AI receptionist JE Horizon manages with you. Waitlist until the US number is live.">
+ <meta property="og:url" content="https://leadrescue.jehorizon.com">
+@@ -44,7 +44,7 @@
+     "@type":"OfferCatalog",
+     "name":"JE Horizon Line channels",
+     "itemListElement":[
+-      {"@type":"Offer","itemOffered":{"@type":"Service","name":"SMS missed-call text-back","description":"60-second missed-call text-back over SMS."}},
++      {"@type":"Offer","itemOffered":{"@type":"Service","name":"SMS missed-call text-back","description":"Missed-call SMS text-back; currently waitlisted pending carrier approval."}},
+       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Email lead capture","description":"AI qualification and routing of inbound email leads."}},
+       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Voice / call handling","description":"Automated voice handling for inbound calls."}},
+       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Voicemail capture","description":"Voicemail transcription, qualification, and follow-up."}}
+@@ -73,7 +73,7 @@
+   "applicationSubCategory":"AI receptionist · Missed-call text-back",
+   "operatingSystem":"Cloud-hosted (web + SMS gateway)",
+   "url":"https://leadrescue.jehorizon.com/",
+-  "description":"JE Horizon Line is an AI missed-call text-back and lead-capture platform for US service contractors. When a call goes unanswered, the AI texts the caller within 60 seconds, qualifies them on-platform with consent, and alerts the owner via SMS and email.",
++  "description":"JE Horizon Line is an AI missed-call text-back and lead-capture platform for US service contractors. Designed to text missed callers, capture consented details, and alert the owner. SMS service is waitlisted pending carrier approval and delivery testing.",
+   "publisher":{"@type":"Organization","name":"J.E. Herizon LLC","alternateName":"JE Horizon","url":"https://jehorizon.com"},
+   "offers":[
+     {"@type":"Offer","name":"Starter","price":"29.00","priceCurrency":"USD","priceValidUntil":"2027-12-31","availability":"https://schema.org/PreOrder","url":"https://leadrescue.jehorizon.com/#waitlist","description":"SMS-only missed-call text-back. Pending US phone number verification."},
+@@ -929,7 +929,7 @@
+     <span class="sep">·</span>
+     <a class="on" href="https://leadrescue.jehorizon.com">JE Horizon Line</a>
+     <span class="sep">/</span>
+-    <a href="https://cmd.jehorizon.com">Command Center</a>
++    <a href="https://cmd.jehorizon.com">JE Horizon Desk</a>
+     <span class="note">Waitlist · US number in carrier review</span>
+   </div>
+ </div>
+@@ -938,7 +938,7 @@
+   <div class="nav">
+     <a class="brand" href="https://leadrescue.jehorizon.com">
+       <span class="brand-mark" aria-hidden="true"></span>
+-      <span><span class="grad-text">Lead</span> Rescue</span>
++      <span><span class="grad-text">JE Horizon</span> Line</span>
+     </a>
+     <div class="nav-links">
+       <a href="#desk">The desk</a>
+@@ -946,7 +946,7 @@
+       <a href="#pricing">Pricing</a>
+       <a href="#compare">vs. Podium</a>
+       <a href="#faq">FAQ</a>
+-      <a href="https://cmd.jehorizon.com">Command Center</a>
++      <a href="https://cmd.jehorizon.com">JE Horizon Desk</a>
+       <a href="/login.html">Sign in</a>
+       <a class="nav-cta" href="#waitlist">Join waitlist</a>
+     </div>
+@@ -957,19 +957,19 @@
+   <div class="hero-inner">
+     <div>
+       <p class="eyebrow">Waitlist · managed AI receptionist</p>
+-      <h1>The receptionist that texts back.<br>The desk is <span class="accent">Command Center</span>.</h1>
++      <h1>The receptionist that texts back.<br>The desk is <span class="accent">JE Horizon Desk</span>.</h1>
+       <p class="lede">
+-        When a call is missed, JE Horizon Line texts the caller — typically under a minute after the webhook fires — captures consented details, and pings your phone. Quotes, jobs, and follow-ups live on JE Horizon Desk. Same company. Same $29 / $49 ladder. AI drafts; you approve.
++        When a call is missed, JE Horizon Line is designed to text the caller, capture consented details, and alert the owner. SMS service is pending carrier approval and delivery testing. Quotes, jobs, and follow-ups live on JE Horizon Desk. Same company. Same $29 / $49 ladder. AI drafts; you approve.
+       </p>
+       <div class="ctas">
+         <a class="btn btn-primary" href="#waitlist">Join the waitlist</a>
+-        <a class="btn btn-ghost" href="https://cmd.jehorizon.com">Open Command Center</a>
++        <a class="btn btn-ghost" href="https://cmd.jehorizon.com">Open JE Horizon Desk</a>
+         <a class="btn btn-ghost" href="/login.html">Sign in</a>
+       </div>
+       <div class="pill-row">
+         <span class="pill">Pending US carrier verification</span>
+         <span class="pill">Hosted SMS text-back</span>
+-        <span class="pill">Pairs with Command Center</span>
++        <span class="pill">Pairs with JE Horizon Desk</span>
+         <span class="pill">$29 Starter · $49 Pro</span>
+       </div>
+       <div class="service-band">
+@@ -986,9 +986,9 @@
+       </div>
+       <ol class="hero-loop">
+         <li><span class="n">1</span><div><strong>Missed call</strong><span>Storm leak · 4:12 pm</span></div></li>
+-        <li><span class="n">2</span><div><strong>JE Horizon Line texts back in 41s</strong><span>Consent logged · asked for address</span></div></li>
++        <li><span class="n">2</span><div><strong>JE Horizon Line text reply example</strong><span>Consent logged · asked for address</span></div></li>
+         <li><span class="n">3</span><div><strong>Owner alert</strong><span>HOT · callback today · SMS yes</span></div></li>
+-        <li><span class="n">4</span><div><strong>Handed to Command Center</strong><span>Quote draft $1,957 · awaiting approval</span></div></li>
++        <li><span class="n">4</span><div><strong>Handed to JE Horizon Desk</strong><span>Desk Pro quote draft $1,957 · awaiting approval</span></div></li>
+         <li><span class="n">5</span><div><strong>You stay in the loop</strong><span>Nothing bills a customer until you tap approve</span></div></li>
+       </ol>
+       <div class="card-foot">
+@@ -1014,8 +1014,8 @@
+       <div class="lbl">never answered the test lead (same HBR audit of 2,241 firms)<sup>2</sup></div>
+     </div>
+     <div class="stat">
+-      <div class="num">~60s</div>
+-      <div class="lbl">typical text-back after our webhook fires — not a legal SLA until the number is live</div>
++      <div class="num">SMS</div>
++      <div class="lbl">missed-call text-back; delivery testing follows carrier approval</div>
+     </div>
+   </div>
+ </div>
+@@ -1023,7 +1023,7 @@
+ <section id="roi" class="block">
+   <div class="container">
+     <h2>What are missed calls costing you?</h2>
+-    <p class="sub">Change the numbers to match your business. The math is intentionally simple: missed leads times close rate times average job value.</p>
++    <p class="sub">Explore a scenario using missed leads, an assumed close rate and average job value. This is not measured recovery, guaranteed revenue or profit.</p>
+     <div class="roi-box">
+       <div class="roi-grid">
+         <div class="roi-field">
+@@ -1043,10 +1043,10 @@
+           <input id="monthlyPrice" type="number" min="0" value="29">
+         </div>
+       </div>
+-      <div id="roiResult" class="roi-result">Estimated recoverable revenue: $0/mo</div>
++      <div id="roiResult" class="roi-result">Illustrative revenue scenario: $0/mo</div>
+       <div class="roi-actions">
+         <a id="roiSubmit" class="btn btn-primary" href="#waitlist">Use these numbers on the waitlist</a>
+-        <span class="mini-note">One recovered $400 job covers more than a year of Starter at $29/mo.</span>
++        <span class="mini-note">Illustrative gross revenue only. Job costs, taxes and service costs determine the actual contribution.</span>
+       </div>
+     </div>
+   </div>
+@@ -1071,8 +1071,8 @@
+       </div>
+     </div>
+     <div class="roi-box" style="margin-top:18px">
+-      <h3>AI does not sleep.</h3>
+-      <p style="margin-bottom:0">It does not miss calls, forget follow-ups, or wait until morning. Adapt now while faster response is still an advantage, before your competitor makes it the baseline.</p>
++      <h3>A useful next step for missed callers.</h3>
++      <p style="margin-bottom:0">A text reply gives the caller a way to explain what they need. The owner receives details to review and follow up. Service is waitlisted while the US number is in carrier review.</p>
+     </div>
+   </div>
+ </section>
+@@ -1114,20 +1114,20 @@
+ <section id="desk" class="block">
+   <div class="container">
+     <p class="eyebrow">The pair</p>
+-    <h2>JE Horizon Line is the receptionist. Command Center is the desk.</h2>
++    <h2>JE Horizon Line is the receptionist. JE Horizon Desk is the desk.</h2>
+     <p class="sub">Same company, same waitlist, same $29 / $49 ladder. Missed-call text-back lives here. Quotes, jobs, and follow-ups live on JE Horizon Desk. AI drafts; you approve.</p>
+     <div class="pair-band">
+       <article class="pair-card on">
+         <div class="kicker">Receptionist · this site</div>
+-        <h3><span class="grad-text">Lead</span> Rescue</h3>
++        <h3><span class="grad-text">JE Horizon</span> Line</h3>
+         <p>Missed-call SMS text-back. Owner alerts. Starter $29 · Pro $49 (voice + photos). Waitlist until the US number is live.</p>
+         <a class="btn btn-primary" href="#waitlist">Join JE Horizon Line waitlist</a>
+       </article>
+       <article class="pair-card">
+         <div class="kicker">Desk · cmd.jehorizon.com</div>
+-        <h3><span class="grad-text">Command</span> Center</h3>
++        <h3><span class="grad-text">JE Horizon</span> Desk</h3>
+         <p>Inbox, quote drafts, schedule, invoices. Starter $29 · Pro $49. Rescue+ $49 (both Starters). Pro Bundle $79 (both Pros).</p>
+-        <a class="btn btn-ghost" href="https://cmd.jehorizon.com">Open Command Center →</a>
++        <a class="btn btn-ghost" href="https://cmd.jehorizon.com">Open JE Horizon Desk →</a>
+       </article>
+     </div>
+   </div>
+@@ -1136,8 +1136,8 @@
+ <section id="pricing" class="block alt">
+   <div class="container">
+     <p class="eyebrow">Pricing</p>
+-    <h2>Pick a lane. Same ladder as Command Center.</h2>
+-    <p class="sub">Listed prices for when the US number is live. Waitlist now (no card). The 30-day trial requires a card — first charge day 31 unless you cancel. <a href="https://cmd.jehorizon.com/pricing">Full CCC comparison →</a></p>
++    <h2>Pick a lane. Same ladder as JE Horizon Desk.</h2>
++    <p class="sub">Listed prices for when the US number is live. Waitlist now (no card). The 30-day trial requires a card — first charge day 31 unless you cancel. <a href="https://cmd.jehorizon.com/pricing">Full Desk comparison →</a></p>
+     <div class="tiers">
+ 
+       <div class="tier featured">
+@@ -1170,7 +1170,7 @@
+ 
+       <div class="tier">
+         <div class="kicker">Desk</div>
+-        <h3>CCC Starter</h3>
++        <h3>Desk Starter</h3>
+         <div class="price">$29<small>/mo</small></div>
+         <p class="summary">Job desk. AI drafts; you approve. Pro is $49 with quote drafts.</p>
+         <ul>
+@@ -1178,7 +1178,7 @@
+           <li>AI qualification drafts</li>
+           <li>Pro $49 adds quote drafts + follow-ups</li>
+         </ul>
+-        <a class="cta" href="https://cmd.jehorizon.com/signup">Join CCC waitlist</a>
++        <a class="cta" href="https://cmd.jehorizon.com/signup">Join Desk waitlist</a>
+       </div>
+ 
+       <div class="tier bundle">
+@@ -1189,7 +1189,7 @@
+         <p class="summary">Both Starters. $49 vs $58 separate.</p>
+         <ul>
+           <li>JE Horizon Line SMS text-back</li>
+-          <li>CCC inbox + AI drafts</li>
++          <li>Desk inbox + qualification drafts</li>
+           <li>You approve before a customer sees a price</li>
+         </ul>
+         <a class="cta" href="https://cmd.jehorizon.com/signup?tier=rescue_plus">Join waitlist</a>
+@@ -1280,7 +1280,7 @@
+ <section id="faq" class="block alt faq">
+   <div class="container">
+     <h2>Questions you'd ask if I were standing in your office</h2>
+-    <p class="sub">Real questions from real conversations with real owners. No marketing fluff.</p>
++    <p class="sub">Availability, plans, and what to expect during onboarding.</p>
+ 
+     <details>
+       <summary>What if my customer hates AI? I do.</summary>
+@@ -1294,7 +1294,7 @@
+ 
+     <details>
+       <summary>What about TCPA / spam laws?</summary>
+-      <p>We only respond to inbound calls - never make outbound robocalls. The text-back is to a customer who just dialed your number, which is express invitation under TCPA. We log consent + revocation and honor opt-outs within 10 business days per FCC rules. No grey areas.</p>
++      <p>SMS onboarding must confirm caller consent and a working opt-out process before service goes live. We will review the setup with each business; a missed call alone is not treated here as proof of SMS permission.</p>
+     </details>
+ 
+     <details>
+@@ -1424,11 +1424,11 @@
+ 
+ <section class="final-cta">
+   <div class="cta-box">
+-    <h2>The next missed lead is the most expensive one.</h2>
+-    <p>Join the waitlist. When the US number clears, you get the receptionist — and the desk behind it on Command Center. Same company. Same ladder.</p>
++    <h2>Give your next missed caller a way to reply.</h2>
++    <p>Join the waitlist. When the US number clears, you get the receptionist — and the desk behind it on JE Horizon Desk. Same company. Same ladder.</p>
+     <div class="ctas">
+       <a class="btn btn-primary" href="#waitlist">Join the waitlist</a>
+-      <a class="btn btn-ghost" href="https://cmd.jehorizon.com">Open Command Center</a>
++      <a class="btn btn-ghost" href="https://cmd.jehorizon.com">Open JE Horizon Desk</a>
+     </div>
+   </div>
+ </section>
+@@ -1438,7 +1438,7 @@
+     <div>
+       <div class="foot-brand">
+         <span class="brand-mark" aria-hidden="true"></span>
+-        <span><span class="grad-text">Lead</span> Rescue</span>
++        <span><span class="grad-text">JE Horizon</span> Line</span>
+       </div>
+       <p>A product of <a href="https://jehorizon.com">J.E. Herizon LLC</a> (DBA JE Horizon). Founders the JE Horizon founders.</p>
+       <p>1930 Club Pond Rd #1061, Raeford, NC · support@jehorizon.com</p>
+@@ -1446,7 +1446,7 @@
+     <div>
+       <h4>The pair</h4>
+       <p><a href="https://leadrescue.jehorizon.com">JE Horizon Line</a></p>
+-      <p><a href="https://cmd.jehorizon.com">Command Center</a></p>
++      <p><a href="https://cmd.jehorizon.com">JE Horizon Desk</a></p>
+       <p><a href="https://cmd.jehorizon.com/pricing">Shared pricing</a></p>
+     </div>
+     <div>
+@@ -1534,7 +1534,7 @@
+     var monthly = Math.max(0, Number(price.value) || 0);
+     var recovered = calls * 4.33 * rate * avg;
+     var net = recovered - monthly;
+-    result.textContent = "Estimated recoverable revenue: " + money(recovered) + "/mo (" + money(net) + " after JE Horizon Line)";
++    result.textContent = "Illustrative revenue scenario: " + money(recovered) + "/mo (" + money(net) + " after subscription only; before job costs and taxes)";
+     if (submit) {
+       var qs = new URLSearchParams({
+         plan: "starter",
+@@ -1691,12 +1691,12 @@
+   "@type":"FAQPage",
+   "mainEntity":[
+     {"@type":"Question","name":"Does JE Horizon Line answer phone calls?","acceptedAnswer":{"@type":"Answer","text":"Pro ($49/mo) handles inbound voice with speech recognition and text-to-speech. Live calling is pending US phone number verification. Starter ($29/mo) is SMS-only."}},
+-    {"@type":"Question","name":"Will JE Horizon Line miss emergency callouts or after-hours leads?","acceptedAnswer":{"@type":"Answer","text":"No. Voicemail and after-hours calls are transcribed and routed through the same triage pipeline as live calls. High-urgency leads (e.g. no-heat in winter, burst pipe) are tagged HOT and pushed to the owner's SMS and email in real time — including overnight on the Pro tier."}},
+-    {"@type":"Question","name":"Does JE Horizon Line work for plumbers, HVAC, roofers, and electricians?","acceptedAnswer":{"@type":"Answer","text":"Yes. JE Horizon Line is vertical-aware for home services — plumbing, HVAC, electrical, roofing, landscaping, pest control, general contracting — and is also used by med-spas, dental practices, legal intake teams, real estate agents, auto repair shops, and locksmiths. Any business that loses revenue when a phone goes unanswered fits."}},
++    {"@type":"Question","name":"Will JE Horizon Line miss emergency callouts or after-hours leads?","acceptedAnswer":{"@type":"Answer","text":"After-hours voice is a listed Pro feature awaiting carrier approval and delivery testing. No guarantee is made that every call or urgent request will be captured. This service is not emergency dispatch."}},
++    {"@type":"Question","name":"Does JE Horizon Line work for plumbers, HVAC, roofers, and electricians?","acceptedAnswer":{"@type":"Answer","text":"JE Horizon Line is designed for home-service contractors, including plumbing, HVAC, electrical, roofing and landscaping. Suitability and routing are reviewed during onboarding. The service is currently waitlisted."}},
+     {"@type":"Question","name":"How does JE Horizon Line handle voicemail?","acceptedAnswer":{"@type":"Answer","text":"When a caller leaves a voicemail, JE Horizon Line transcribes it, extracts service category, urgency, and contact details, and routes a structured lead alert to the owner via SMS and email. The transcript is searchable in the dashboard and consent state is logged for TCPA compliance."}},
+     {"@type":"Question","name":"What does JE Horizon Line cost?","acceptedAnswer":{"@type":"Answer","text":"Listed: Starter $29/mo SMS-only. Pro $49/mo adds voice and photo MMS. Bundles with JE Horizon Desk: Rescue+ $49, Pro Bundle $79. Waitlist until the US number clears carriers."}},
+     {"@type":"Question","name":"Do I need to switch phone providers to use JE Horizon Line?","acceptedAnswer":{"@type":"Answer","text":"No. After the number is live, we give you a forwarding number. Your existing line rings as it always did. If nobody answers in 4 rings, it forwards to JE Horizon Line."}},
+-    {"@type":"Question","name":"Is JE Horizon Line TCPA-compliant?","acceptedAnswer":{"@type":"Answer","text":"We only text callers who just dialed your number (express invitation under TCPA), never outbound robocalls, log consent and STOP, and honor opt-outs. TLS 1.3 in transit."}},
++    {"@type":"Question","name":"How is SMS consent handled?","acceptedAnswer":{"@type":"Answer","text":"SMS onboarding must confirm caller consent and a working opt-out process before service goes live. A missed call alone is not treated here as proof of SMS permission."}},
+     {"@type":"Question","name":"How long does JE Horizon Line take to set up?","acceptedAnswer":{"@type":"Answer","text":"Not while the US number is in carrier review. After approval: you enter hours, common jobs, and routing contacts. We configure the receptionist and test forwarding before live traffic."}}
+   ]
+ }
+--- a/landing-deploy/legal/privacy.html
++++ b/landing-deploy/legal/privacy.html
+@@ -99,7 +99,7 @@
+   <p>This Privacy Policy applies to the JE Horizon Line website (<a href="https://leadrescue.jehorizon.com">leadrescue.jehorizon.com</a>), the JE Horizon Line web portal, and the JE Horizon Line missed-call recovery service. The data controller is <strong>JE Horizon LLC</strong>, North Carolina, USA. Contact: <a href="mailto:support@jehorizon.com">support@jehorizon.com</a>.</p>
+   <p>JE Horizon Line serves <strong>two distinct groups</strong>:</p>
+   <ul>
+-    <li><strong>Customers</strong> — service businesses that subscribe to JE Horizon Line (Path A tier $32/mo).</li>
++    <li><strong>Customers</strong> — service businesses that subscribe to JE Horizon Line.</li>
+     <li><strong>Callers / end-users</strong> — people who phone or text a JE Horizon Line customer's number. We process their data on behalf of the customer.</li>
+   </ul>
+ 
+--- a/contractor-command-center/src/components/marketing/nav.tsx
++++ b/contractor-command-center/src/components/marketing/nav.tsx
+@@ -11,7 +11,7 @@
+ 
+ const links: NavLink[] = [
+   { href: "/pricing", label: "Pricing" },
+-  { href: "https://leadrescue.jehorizon.com", label: "Lead Rescue", external: true },
++  { href: "https://leadrescue.jehorizon.com", label: "JE Horizon Line", external: true },
+   { href: "/docs", label: "Docs" },
+   { href: "/about", label: "About" },
+   { href: "/contact", label: "Contact" },
+@@ -30,10 +30,10 @@
+           </a>
+           <span className="text-slate-600">·</span>
+           <a href="https://leadrescue.jehorizon.com" className="text-slate-300 hover:text-white">
+-            Lead Rescue
++            JE Horizon Line
+           </a>
+           <span className="text-slate-600">/</span>
+-          <span className="text-white">Command Center</span>
++          <span className="text-white">JE Horizon Desk</span>
+         </div>
+       </div>
+       <div className="mx-auto flex h-16 max-w-[var(--container-default)] items-center justify-between gap-6 px-4 sm:px-6 lg:px-8">
+--- a/contractor-command-center/src/components/marketing/footer.tsx
++++ b/contractor-command-center/src/components/marketing/footer.tsx
+@@ -13,7 +13,7 @@
+               style={{ backgroundImage: "var(--gradient-brand)" }}
+             />
+             <span className="text-[color:var(--text-strong)]">
+-              <span className="text-gradient-brand">Command</span> Center
++              <span className="text-gradient-brand">JE Horizon</span> Desk
+             </span>
+           </Link>
+           <p className="mt-3 max-w-sm text-sm text-[color:var(--text-muted)]">
+@@ -29,8 +29,8 @@
+         </div>
+ 
+         <FooterColumn title="The pair" items={[
+-          { label: "Lead Rescue", href: "https://leadrescue.jehorizon.com", external: true },
+-          { label: "Command Center", href: "/" },
++          { label: "JE Horizon Line", href: "https://leadrescue.jehorizon.com", external: true },
++          { label: "JE Horizon Desk", href: "/" },
+           { label: "Shared pricing", href: "/pricing" },
+         ]} />
+ 
+--- a/contractor-command-center/src/app/(marketing)/page.tsx
++++ b/contractor-command-center/src/app/(marketing)/page.tsx
+@@ -259,7 +259,7 @@
+           The pair
+         </div>
+         <h2 className="mt-2 max-w-3xl text-3xl font-bold tracking-[var(--tracking-tight)] sm:text-4xl">
+-          JE Horizon Line is the receptionist. Command Center is the desk.
++          JE Horizon Line is the receptionist. JE Horizon Desk is the desk.
+         </h2>
+         <p className="mt-3 max-w-2xl text-base text-[color:var(--text-muted)]">
+           Same company, same waitlist, same $29 / $49 ladder. Missed-call text-back lives on JE Horizon Line.
+@@ -288,7 +288,7 @@
+               Desk · you are here
+             </div>
+             <h3 className="mt-3 text-xl font-semibold">
+-              <span className="text-gradient-brand">Command</span> Center
++              <span className="text-gradient-brand">JE Horizon</span> Desk
+             </h3>
+             <p className="mt-2 text-sm leading-relaxed text-[color:var(--text-muted)]">
+               Inbox, quote drafts, schedule, invoices. Starter $29 · Pro $49. Bundles Rescue+ $49 / Pro Bundle $79.
+--- a/contractor-command-center/src/components/app-shell.tsx
++++ b/contractor-command-center/src/components/app-shell.tsx
+@@ -116,7 +116,7 @@
+             <BriefcaseBusiness className="h-4.5 w-4.5" />
+           </div>
+           <div className="min-w-0">
+-            <div className="text-sm font-semibold tracking-tight">Command Center</div>
++            <div className="text-sm font-semibold tracking-tight">JE Horizon Desk</div>
+             <div className="text-[0.65rem] uppercase tracking-[var(--tracking-eyebrow)] text-white/55">
+               Contractor OS
+             </div>

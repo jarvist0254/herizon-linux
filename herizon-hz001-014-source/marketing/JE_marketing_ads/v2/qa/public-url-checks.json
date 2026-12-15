@@ -1,0 +1,18 @@
+[
+  {
+    "Url": "https://leadrescue.jehorizon.com/",
+    "Error": "The SSL connection could not be established, see inner exception."
+  },
+  {
+    "Url": "https://leadrescue.jehorizon.com/legal/terms.html",
+    "Error": "The SSL connection could not be established, see inner exception."
+  },
+  {
+    "Url": "https://leadrescue.jehorizon.com/legal/privacy.html",
+    "Error": "The SSL connection could not be established, see inner exception."
+  },
+  {
+    "Url": "https://cmd.jehorizon.com/pricing",
+    "Error": "The SSL connection could not be established, see inner exception."
+  }
+]

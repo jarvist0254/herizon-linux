@@ -1,0 +1,21 @@
+[
+  {
+    "campaign": {
+      "resourceName": "customers/3166448003/campaigns/24227564609",
+      "status": "PAUSED",
+      "networkSettings": {
+        "targetGoogleSearch": true,
+        "targetSearchNetwork": false,
+        "targetContentNetwork": false
+      },
+      "geoTargetTypeSetting": {
+        "positiveGeoTargetType": "PRESENCE"
+      },
+      "finalUrlSuffix": "utm_source=google&utm_medium=cpc&utm_campaign=jehorizon_launch&utm_id={campaignid}&utm_content={adgroupid}-{creative}&utm_term={keyword}"
+    },
+    "campaignBudget": {
+      "resourceName": "customers/3166448003/campaignBudgets/15865316077",
+      "amountMicros": "10000000"
+    }
+  }
+]

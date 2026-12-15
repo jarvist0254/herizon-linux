@@ -1,0 +1,794 @@
+[
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/199667767589",
+      "name": "FilePerch | Windows File Search"
+    },
+    "adGroupAd": {
+      "resourceName": "customers/3166448003/adGroupAds/199667767589~823961354777",
+      "status": "PAUSED",
+      "ad": {
+        "urlCustomParameters": [
+          {
+            "key": "audience",
+            "value": "windows-tech"
+          },
+          {
+            "key": "product",
+            "value": "fileperch"
+          },
+          {
+            "key": "stage",
+            "value": "subscription"
+          }
+        ],
+        "responsiveSearchAd": {
+          "headlines": [
+            {
+              "text": "FilePerch by JE Horizon",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Local File Search for Windows",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Find Files by Description",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Search Beyond the Filename",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Your Local Index, Searchable",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Built for Windows Files",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Review Before File Changes",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Explore Safe Reclaim",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Inspect Local File Paths",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Find the File You Remember",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Local Storage Workbench",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Verified Archive Copies",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Explore Subscription Plans",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Wittlet Included",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Your Files Stay on Your PC",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Search Windows files by description. Explore FilePerch subscriptions and requirements.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Review cleanup candidates before changes. Safe Reclaim uses the Windows Recycle Bin.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Plan archive copies with integrity receipts. The copy workflow preserves source files.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Local file search and storage tools for Windows. Wittlet desktop companion is included.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            }
+          ],
+          "path1": "fileperch",
+          "path2": "file-search"
+        },
+        "resourceName": "customers/3166448003/ads/823961354777",
+        "finalUrls": [
+          "https://jehorizon.com/files/"
+        ],
+        "finalMobileUrls": [
+          "https://jehorizon.com/files/"
+        ],
+        "trackingUrlTemplate": "{lpurl}",
+        "finalUrlSuffix": "utm_source=google&utm_medium=cpc&utm_campaign=jehorizon_launch&utm_id={campaignid}&utm_content={adgroupid}-{creative}&utm_term={keyword}&product={_product}&audience={_audience}&stage={_stage}"
+      },
+      "policySummary": {
+        "approvalStatus": "APPROVED"
+      }
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/200877184235",
+      "name": "Wittlet | Local Desktop Companion"
+    },
+    "adGroupAd": {
+      "resourceName": "customers/3166448003/adGroupAds/200877184235~824603123454",
+      "status": "PAUSED",
+      "ad": {
+        "urlCustomParameters": [
+          {
+            "key": "audience",
+            "value": "windows-tech"
+          },
+          {
+            "key": "product",
+            "value": "wittlet"
+          },
+          {
+            "key": "stage",
+            "value": "subscription"
+          }
+        ],
+        "responsiveSearchAd": {
+          "headlines": [
+            {
+              "text": "Wittlet Desktop Companion",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "A Little Wit on Your Desktop",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Local AI for Windows",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Your Desktop, More Personal",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Find the Words With Wittlet",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Draft and Rewrite Locally",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "No Cloud AI Required",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Runs on Your CPU",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Choose Your Companion",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Ten Character Personalities",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Review Edits Before Saving",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Work With Files You Choose",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Local Conversations",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Explore Wittlet Plans",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Meet Wittlet by JE Horizon",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Meet a small Windows AI companion for conversations, writing and files you choose.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Draft emails and rewrite text with local AI. No cloud AI service or API keys required.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Choose a personality and colorway. Tuck Wittlet into the tray when you need more space.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Review supported document edits before saving. File access requires your permission.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            }
+          ],
+          "path1": "wittlet",
+          "path2": "desktop-ai"
+        },
+        "resourceName": "customers/3166448003/ads/824603123454",
+        "finalUrls": [
+          "https://jehorizon.com/wittlet/"
+        ],
+        "finalMobileUrls": [
+          "https://jehorizon.com/wittlet/"
+        ],
+        "trackingUrlTemplate": "{lpurl}",
+        "finalUrlSuffix": "utm_source=google&utm_medium=cpc&utm_campaign=jehorizon_launch&utm_id={campaignid}&utm_content={adgroupid}-{creative}&utm_term={keyword}&product={_product}&audience={_audience}&stage={_stage}"
+      },
+      "policySummary": {
+        "approvalStatus": "APPROVED"
+      }
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/201618683964",
+      "name": "PyRe | Local Python Execution"
+    },
+    "adGroupAd": {
+      "resourceName": "customers/3166448003/adGroupAds/201618683964~823961354774",
+      "status": "PAUSED",
+      "ad": {
+        "urlCustomParameters": [
+          {
+            "key": "audience",
+            "value": "windows-tech"
+          },
+          {
+            "key": "product",
+            "value": "pyre"
+          },
+          {
+            "key": "stage",
+            "value": "subscription"
+          }
+        ],
+        "responsiveSearchAd": {
+          "headlines": [
+            {
+              "text": "PyRe by JE Horizon",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Local Python Execution",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Python Workload Controller",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Plan Your Python Workloads",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Keep Durable Run Records",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Your Workload, Your Machine",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Python Resource Planning",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Conservative CPU/GPU Routing",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Review Your Run History",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "CPU-First Execution",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Bring Your Python Workload",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Inspect the Execution Plan",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Windows Python Workbench",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Explore PyRe Subscriptions",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Wittlet Included With PyRe",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Run trusted Python workloads locally with resource planning and durable run records.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Explore conservative CPU/GPU routing. Acceleration requires compatible code and hardware.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Inspect execution plans, supervise local jobs and review receipts in a Windows workbench.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Compare PyRe subscriptions and system requirements. Wittlet desktop companion is included.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            }
+          ],
+          "path1": "pyre",
+          "path2": "python"
+        },
+        "resourceName": "customers/3166448003/ads/823961354774",
+        "finalUrls": [
+          "https://jehorizon.com/pyre/"
+        ],
+        "finalMobileUrls": [
+          "https://jehorizon.com/pyre/"
+        ],
+        "trackingUrlTemplate": "{lpurl}",
+        "finalUrlSuffix": "utm_source=google&utm_medium=cpc&utm_campaign=jehorizon_launch&utm_id={campaignid}&utm_content={adgroupid}-{creative}&utm_term={keyword}&product={_product}&audience={_audience}&stage={_stage}"
+      },
+      "policySummary": {
+        "approvalStatus": "APPROVED"
+      }
+    }
+  },
+  {
+    "adGroup": {
+      "resourceName": "customers/3166448003/adGroups/203043669587",
+      "name": "Lead Rescue | Contractor Follow-up"
+    },
+    "adGroupAd": {
+      "resourceName": "customers/3166448003/adGroupAds/203043669587~823961354636",
+      "status": "PAUSED",
+      "ad": {
+        "urlCustomParameters": [
+          {
+            "key": "audience",
+            "value": "trade-owners"
+          },
+          {
+            "key": "product",
+            "value": "lead-rescue"
+          },
+          {
+            "key": "stage",
+            "value": "waitlist"
+          }
+        ],
+        "responsiveSearchAd": {
+          "headlines": [
+            {
+              "text": "Lead Rescue Waitlist",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Voice-First Contractor Desk",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Built for Busy Contractors",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "For Plumbing and HVAC Teams",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Contractor Lead Follow-Up",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "One Inbox for New Leads",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Explore Starter and Pro",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "AI Drafts You Can Review",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Keep Missed Calls in View",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "For Roofing Business Owners",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "More Time for the Job",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Voice Plans With Usage Caps",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Customer SMS Is an Add-On",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Join the Contractor Waitlist",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Explore Your Receptionist",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            }
+          ],
+          "descriptions": [
+            {
+              "text": "Explore voice-first Starter and Pro for trade businesses. Join the Lead Rescue waitlist.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Keep leads and AI drafts in one desk. Compare voice minutes, features and usage caps.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Customer SMS needs a separate Business Line, approved registration and customer consent.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            },
+            {
+              "text": "Built for plumbing, HVAC and roofing owners. Join the waitlist; no card required.",
+              "assetPerformanceLabel": "PENDING",
+              "policySummaryInfo": {
+                "reviewStatus": "REVIEWED",
+                "approvalStatus": "APPROVED"
+              }
+            }
+          ],
+          "path1": "lead-rescue",
+          "path2": "contractors"
+        },
+        "resourceName": "customers/3166448003/ads/823961354636",
+        "finalUrls": [
+          "https://leadrescue.jehorizon.com/"
+        ],
+        "finalMobileUrls": [
+          "https://leadrescue.jehorizon.com/"
+        ],
+        "trackingUrlTemplate": "{lpurl}",
+        "finalUrlSuffix": "utm_source=google&utm_medium=cpc&utm_campaign=jehorizon_launch&utm_id={campaignid}&utm_content={adgroupid}-{creative}&utm_term={keyword}&product={_product}&audience={_audience}&stage={_stage}"
+      },
+      "policySummary": {
+        "approvalStatus": "APPROVED"
+      }
+    }
+  }
+]

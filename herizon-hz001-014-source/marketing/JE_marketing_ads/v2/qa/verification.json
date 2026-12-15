@@ -1,0 +1,483 @@
+{
+  "checked_at": "2026-09-06T10:55:29.923Z",
+  "copy": [
+    {
+      "stage": "waitlist",
+      "field": "headlines",
+      "characters": 15,
+      "limit": 30,
+      "pass": true,
+      "text": "JE Horizon Line"
+    },
+    {
+      "stage": "waitlist",
+      "field": "headlines",
+      "characters": 21,
+      "limit": 30,
+      "pass": true,
+      "text": "Missed-Call Text-Back"
+    },
+    {
+      "stage": "waitlist",
+      "field": "headlines",
+      "characters": 20,
+      "limit": 30,
+      "pass": true,
+      "text": "For Busy Contractors"
+    },
+    {
+      "stage": "waitlist",
+      "field": "headlines",
+      "characters": 27,
+      "limit": 30,
+      "pass": true,
+      "text": "A Reply After a Missed Call"
+    },
+    {
+      "stage": "waitlist",
+      "field": "headlines",
+      "characters": 22,
+      "limit": 30,
+      "pass": true,
+      "text": "Join the Line Waitlist"
+    },
+    {
+      "stage": "waitlist",
+      "field": "headlines",
+      "characters": 24,
+      "limit": 30,
+      "pass": true,
+      "text": "Starter Listed at $29/mo"
+    },
+    {
+      "stage": "waitlist",
+      "field": "descriptions",
+      "characters": 75,
+      "limit": 90,
+      "pass": true,
+      "text": "Missed-call text-back for contractors. Join the waitlist. No card required."
+    },
+    {
+      "stage": "waitlist",
+      "field": "descriptions",
+      "characters": 70,
+      "limit": 90,
+      "pass": true,
+      "text": "Listed launch price: $29/mo. SMS service is awaiting carrier approval."
+    },
+    {
+      "stage": "waitlist",
+      "field": "descriptions",
+      "characters": 83,
+      "limit": 90,
+      "pass": true,
+      "text": "A text reply for the caller. Useful details for the owner. Preview JE Horizon Line."
+    },
+    {
+      "stage": "trial_HOLD",
+      "field": "headlines",
+      "characters": 15,
+      "limit": 30,
+      "pass": true,
+      "text": "JE Horizon Line"
+    },
+    {
+      "stage": "trial_HOLD",
+      "field": "headlines",
+      "characters": 21,
+      "limit": 30,
+      "pass": true,
+      "text": "Missed-Call Text-Back"
+    },
+    {
+      "stage": "trial_HOLD",
+      "field": "headlines",
+      "characters": 20,
+      "limit": 30,
+      "pass": true,
+      "text": "For Busy Contractors"
+    },
+    {
+      "stage": "trial_HOLD",
+      "field": "headlines",
+      "characters": 14,
+      "limit": 30,
+      "pass": true,
+      "text": "Starter $29/mo"
+    },
+    {
+      "stage": "trial_HOLD",
+      "field": "headlines",
+      "characters": 20,
+      "limit": 30,
+      "pass": true,
+      "text": "Start a 30-Day Trial"
+    },
+    {
+      "stage": "trial_HOLD",
+      "field": "headlines",
+      "characters": 27,
+      "limit": 30,
+      "pass": true,
+      "text": "A Reply After a Missed Call"
+    },
+    {
+      "stage": "trial_HOLD",
+      "field": "descriptions",
+      "characters": 65,
+      "limit": 90,
+      "pass": true,
+      "text": "Missed-call SMS and owner alerts for contractors. Starter $29/mo."
+    },
+    {
+      "stage": "trial_HOLD",
+      "field": "descriptions",
+      "characters": 70,
+      "limit": 90,
+      "pass": true,
+      "text": "30-day trial. Card required. First charge on day 31 unless you cancel."
+    },
+    {
+      "stage": "trial_HOLD",
+      "field": "descriptions",
+      "characters": 74,
+      "limit": 90,
+      "pass": true,
+      "text": "Give missed callers a way to reply. Get the details you need to follow up."
+    }
+  ],
+  "media": [
+    {
+      "file": "waitlist/line-square.jpg",
+      "width": 1080,
+      "height": 1080,
+      "stage": "waitlist",
+      "kind": "line",
+      "source": "waitlist/line-square.svg",
+      "status": "WAITLIST_REVIEW",
+      "dimensions_pass": true
+    },
+    {
+      "file": "waitlist/line-feed.jpg",
+      "width": 1080,
+      "height": 1350,
+      "stage": "waitlist",
+      "kind": "line",
+      "source": "waitlist/line-feed.svg",
+      "status": "WAITLIST_REVIEW",
+      "dimensions_pass": true
+    },
+    {
+      "file": "waitlist/line-story.jpg",
+      "width": 1080,
+      "height": 1920,
+      "stage": "waitlist",
+      "kind": "line",
+      "source": "waitlist/line-story.svg",
+      "status": "WAITLIST_REVIEW",
+      "dimensions_pass": true
+    },
+    {
+      "file": "waitlist/line-wide.jpg",
+      "width": 1920,
+      "height": 1080,
+      "stage": "waitlist",
+      "kind": "line",
+      "source": "waitlist/line-wide.svg",
+      "status": "WAITLIST_REVIEW",
+      "dimensions_pass": true
+    },
+    {
+      "file": "waitlist/desk-starter-feed.jpg",
+      "width": 1080,
+      "height": 1350,
+      "stage": "waitlist",
+      "kind": "desk-starter",
+      "source": "waitlist/desk-starter-feed.svg",
+      "status": "WAITLIST_REVIEW",
+      "dimensions_pass": true
+    },
+    {
+      "file": "waitlist/desk-pro-feed.jpg",
+      "width": 1080,
+      "height": 1350,
+      "stage": "waitlist",
+      "kind": "desk-pro",
+      "source": "waitlist/desk-pro-feed.svg",
+      "status": "WAITLIST_REVIEW",
+      "dimensions_pass": true
+    },
+    {
+      "file": "trial-HOLD/line-square.jpg",
+      "width": 1080,
+      "height": 1080,
+      "stage": "trial",
+      "kind": "line",
+      "source": "trial-HOLD/line-square.svg",
+      "status": "HOLD_FOR_LAUNCH",
+      "dimensions_pass": true
+    },
+    {
+      "file": "trial-HOLD/line-feed.jpg",
+      "width": 1080,
+      "height": 1350,
+      "stage": "trial",
+      "kind": "line",
+      "source": "trial-HOLD/line-feed.svg",
+      "status": "HOLD_FOR_LAUNCH",
+      "dimensions_pass": true
+    },
+    {
+      "file": "trial-HOLD/line-story.jpg",
+      "width": 1080,
+      "height": 1920,
+      "stage": "trial",
+      "kind": "line",
+      "source": "trial-HOLD/line-story.svg",
+      "status": "HOLD_FOR_LAUNCH",
+      "dimensions_pass": true
+    },
+    {
+      "file": "trial-HOLD/line-wide.jpg",
+      "width": 1920,
+      "height": 1080,
+      "stage": "trial",
+      "kind": "line",
+      "source": "trial-HOLD/line-wide.svg",
+      "status": "HOLD_FOR_LAUNCH",
+      "dimensions_pass": true
+    },
+    {
+      "file": "waitlist/line-story-15s.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration": 15,
+      "fps": 24,
+      "audio": "intentionally silent",
+      "stage": "waitlist",
+      "kind": "line",
+      "status": "WAITLIST_REVIEW",
+      "full_decode_pass": true,
+      "caption_timeline_pass": true
+    },
+    {
+      "file": "waitlist/line-story-6s.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration": 6,
+      "fps": 24,
+      "audio": "intentionally silent",
+      "stage": "waitlist",
+      "kind": "line",
+      "status": "WAITLIST_REVIEW",
+      "full_decode_pass": true,
+      "caption_timeline_pass": true
+    },
+    {
+      "file": "waitlist/line-square-15s.mp4",
+      "width": 1080,
+      "height": 1080,
+      "duration": 15,
+      "fps": 24,
+      "audio": "intentionally silent",
+      "stage": "waitlist",
+      "kind": "line",
+      "status": "WAITLIST_REVIEW",
+      "full_decode_pass": true,
+      "caption_timeline_pass": true
+    },
+    {
+      "file": "waitlist/line-square-6s.mp4",
+      "width": 1080,
+      "height": 1080,
+      "duration": 6,
+      "fps": 24,
+      "audio": "intentionally silent",
+      "stage": "waitlist",
+      "kind": "line",
+      "status": "WAITLIST_REVIEW",
+      "full_decode_pass": true,
+      "caption_timeline_pass": true
+    },
+    {
+      "file": "waitlist/line-wide-15s.mp4",
+      "width": 1920,
+      "height": 1080,
+      "duration": 15,
+      "fps": 24,
+      "audio": "intentionally silent",
+      "stage": "waitlist",
+      "kind": "line",
+      "status": "WAITLIST_REVIEW",
+      "full_decode_pass": true,
+      "caption_timeline_pass": true
+    },
+    {
+      "file": "waitlist/line-wide-6s.mp4",
+      "width": 1920,
+      "height": 1080,
+      "duration": 6,
+      "fps": 24,
+      "audio": "intentionally silent",
+      "stage": "waitlist",
+      "kind": "line",
+      "status": "WAITLIST_REVIEW",
+      "full_decode_pass": true,
+      "caption_timeline_pass": true
+    },
+    {
+      "file": "trial-HOLD/line-story-15s.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration": 15,
+      "fps": 24,
+      "audio": "intentionally silent",
+      "stage": "trial",
+      "kind": "line",
+      "status": "HOLD_FOR_LAUNCH",
+      "full_decode_pass": true,
+      "caption_timeline_pass": true
+    },
+    {
+      "file": "trial-HOLD/line-story-6s.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration": 6,
+      "fps": 24,
+      "audio": "intentionally silent",
+      "stage": "trial",
+      "kind": "line",
+      "status": "HOLD_FOR_LAUNCH",
+      "full_decode_pass": true,
+      "caption_timeline_pass": true
+    },
+    {
+      "file": "trial-HOLD/line-square-15s.mp4",
+      "width": 1080,
+      "height": 1080,
+      "duration": 15,
+      "fps": 24,
+      "audio": "intentionally silent",
+      "stage": "trial",
+      "kind": "line",
+      "status": "HOLD_FOR_LAUNCH",
+      "full_decode_pass": true,
+      "caption_timeline_pass": true
+    },
+    {
+      "file": "trial-HOLD/line-square-6s.mp4",
+      "width": 1080,
+      "height": 1080,
+      "duration": 6,
+      "fps": 24,
+      "audio": "intentionally silent",
+      "stage": "trial",
+      "kind": "line",
+      "status": "HOLD_FOR_LAUNCH",
+      "full_decode_pass": true,
+      "caption_timeline_pass": true
+    },
+    {
+      "file": "trial-HOLD/line-wide-15s.mp4",
+      "width": 1920,
+      "height": 1080,
+      "duration": 15,
+      "fps": 24,
+      "audio": "intentionally silent",
+      "stage": "trial",
+      "kind": "line",
+      "status": "HOLD_FOR_LAUNCH",
+      "full_decode_pass": true,
+      "caption_timeline_pass": true
+    },
+    {
+      "file": "trial-HOLD/line-wide-6s.mp4",
+      "width": 1920,
+      "height": 1080,
+      "duration": 6,
+      "fps": 24,
+      "audio": "intentionally silent",
+      "stage": "trial",
+      "kind": "line",
+      "status": "HOLD_FOR_LAUNCH",
+      "full_decode_pass": true,
+      "caption_timeline_pass": true
+    }
+  ],
+  "economics": [
+    {
+      "name": "trial CPA denominator",
+      "pass": true
+    },
+    {
+      "name": "paid CAC denominator",
+      "pass": true
+    },
+    {
+      "name": "zero denominator stays null",
+      "pass": true
+    },
+    {
+      "name": "immature cohort stays unscored",
+      "pass": true
+    },
+    {
+      "name": "zero-trial spend trigger",
+      "pass": true
+    },
+    {
+      "name": "negative input rejected",
+      "pass": true
+    }
+  ],
+  "readiness": {
+    "paid_launch": false,
+    "open_gates": [
+      {
+        "gate": "carrier_sms_approved",
+        "state": "EXTERNAL_BLOCKER"
+      },
+      {
+        "gate": "missed_call_reply_owner_alert_e2e",
+        "state": "BLOCKED_BY_CARRIER"
+      },
+      {
+        "gate": "advertised_tier_checkout_and_cancellation",
+        "state": "NOT_VERIFIED"
+      },
+      {
+        "gate": "ad_events_received_and_deduplicated",
+        "state": "NOT_VERIFIED"
+      },
+      {
+        "gate": "budget_controls_verified_in_accounts",
+        "state": "NOT_VERIFIED"
+      },
+      {
+        "gate": "public_brand_copy_consistent",
+        "state": "PATCH_PREPARED"
+      },
+      {
+        "gate": "sms_consent_and_opt_out_verified",
+        "state": "NOT_VERIFIED"
+      },
+      {
+        "gate": "privacy_and_terms_match_actual_service",
+        "state": "NOT_VERIFIED"
+      },
+      {
+        "gate": "meta_page_identity_current",
+        "state": "NOT_VERIFIED"
+      },
+      {
+        "gate": "placement_preview_and_final_user_approval",
+        "state": "APPROVAL_REQUIRED"
+      },
+      {
+        "gate": "campaign_spend_authorized",
+        "state": "APPROVAL_REQUIRED"
+      }
+    ]
+  },
+  "verdict": "LOCAL_PACKAGE_CHECKS_PASS; PAID_LAUNCH_BLOCKED"
+}

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Herizon Updates
+Comment=Check and install signed updates
+Exec=/usr/local/bin/herizon-updates
+Icon=herizon-logo
+Categories=Settings;System;
+Terminal=false

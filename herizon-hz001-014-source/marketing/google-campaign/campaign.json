@@ -1,0 +1,50 @@
+{
+  "name": "JE Horizon | Search | Lead Rescue + PyRe + FilePerch",
+  "status": "PAUSED",
+  "customer_id": "3166448003",
+  "manager_id": "6411170003",
+  "currency": "USD",
+  "budget_cap_usd": 100,
+  "budget_window_days": 30,
+  "pacing": "Slow roll while every new user is on the free tier. $100 spread across 30 days, not spent by September 30.",
+  "daily_budget_micros": 3280000,
+  "cpc_bid_micros": 750000,
+  "location": "geoTargetConstants/2840",
+  "language": "languageConstants/1000",
+  "ad_groups": [
+    {
+      "name": "Lead Rescue | Contractor Follow-up",
+      "status": "PAUSED",
+      "url": "https://leadrescue.jehorizon.com/",
+      "path1": "lead-rescue",
+      "path2": "contractors",
+      "headlines": ["Lead Rescue by JE Horizon", "Missed-Call Follow-Up", "Built for Busy Contractors", "Explore the Job Inbox", "Join the Waitlist", "AI Drafts. You Approve."],
+      "descriptions": ["Explore missed-call text-back and a job inbox for contractors. Join the waitlist.", "Keep follow-up in one place. AI drafts; you approve. US carrier review is pending."],
+      "keywords": ["missed call text back for contractors", "contractor missed call software", "contractor lead follow up software", "lead rescue je horizon"],
+      "negative_keywords": ["python", "file finder", "fileperch", "pyre", "plumber near me", "hvac repair near me"]
+    },
+    {
+      "name": "PyRe | Local Python Execution",
+      "status": "PAUSED",
+      "url": "https://jehorizon.com/pyre/",
+      "path1": "pyre",
+      "path2": "python",
+      "headlines": ["PyRe by JE Horizon", "Local Python Execution", "Plan Your Python Workloads", "Keep Durable Run Records", "Explore the PyRe Harness", "Release in Preparation"],
+      "descriptions": ["Explore a local Python execution harness with resource planning and durable run records.", "Keep your workload on your machine. Public release verification is still in progress."],
+      "keywords": ["local python execution harness", "python workload resource planning", "python job runner local", "pyre je horizon"],
+      "negative_keywords": ["funeral", "cremation", "supergiant", "video game", "type checker", "facebook pyre", "fileperch", "missed call"]
+    },
+    {
+      "name": "FilePerch | Windows File Search",
+      "status": "PAUSED",
+      "url": "https://jehorizon.com/files/",
+      "path1": "fileperch",
+      "path2": "file-search",
+      "headlines": ["FilePerch by JE Horizon", "Local AI File Finder", "Find Files by What You Recall", "Built for Windows Files", "Explore the Private Alpha", "Your Files. Easier to Find."],
+      "descriptions": ["Describe what you remember. Explore local file search and presence checks for Windows.", "Meet FilePerch's private alpha. Public release verification is still in progress."],
+      "keywords": ["local ai file search windows", "semantic file search windows", "find files by description", "fileperch"],
+      "negative_keywords": ["python", "missed call", "lead rescue", "fishing perch", "file recovery service"]
+    }
+  ],
+  "negative_keywords": ["jobs", "salary", "careers", "crack", "keygen", "torrent", "pirated", "home repair service"]
+}

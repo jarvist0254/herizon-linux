@@ -1,0 +1,23 @@
+{
+  "campaign_name": "JE Horizon — Contractor HVAC Emergency Ads (Experimental)",
+  "trade": "hvac",
+  "weekly_budget_usd": 100,
+  "headlines": [
+    "Emergency AC Repair 24/7",
+    "Local HVAC Techs Fast",
+    "Same-Day AC Service"
+  ],
+  "descriptions": [
+    "Fast emergency HVAC repairs and maintenance.",
+    "Upfront transparent pricing. Call 24/7."
+  ],
+  "path1": "emergency",
+  "path2": "service",
+  "final_url": "https://line.jehorizon.com",
+  "negative_keywords": [
+    "diy",
+    "how to",
+    "free"
+  ],
+  "upfront_payment_verified": true
+}

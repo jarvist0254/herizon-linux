@@ -1,0 +1,20 @@
+[
+  {
+    "path": "E:\\python_gpu\\jarvis_staging\\20260907\\herizon-hz001-014-source\\marketing\\google-campaign\\field-completion-20260914\\images\\lead-rescue-owner-square.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "b2744e5bd773854ef6bb05e2dbd334028bdff0bbcb1b19b1305617a435ef93e7",
+    "synthetic": true
+  },
+  {
+    "path": "E:\\python_gpu\\jarvis_staging\\20260907\\herizon-hz001-014-source\\marketing\\google-campaign\\field-completion-20260914\\images\\lead-rescue-office-landscape.png",
+    "size": [
+      1734,
+      907
+    ],
+    "sha256": "bcda0ef056898f4d568172a319e00f6cde3b86051dd616e5eac6fd41c3a0c160",
+    "synthetic": true
+  }
+]

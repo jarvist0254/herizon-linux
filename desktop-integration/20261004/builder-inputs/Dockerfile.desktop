@@ -1,0 +1,50 @@
+ARG BASE_IMAGE=herizon-ai-builder:20261004-r3
+FROM ${BASE_IMAGE}
+
+USER root
+ENV DEBIAN_FRONTEND=noninteractive \
+    SYSTEMD_OFFLINE=1 \
+    HERIZON_APP_CATALOG=/opt/herizon/app-packs/catalog.json \
+    HERIZON_APP_CACHE=/var/cache/herizon/app-packs \
+    HERIZON_LLAMA_DIR=/opt/herizon/llama
+
+COPY app_catalog.json /opt/herizon/app-packs/catalog.json
+COPY prepare_app_packs.sh /usr/local/sbin/herizon-prepare-app-packs
+COPY llama-b11387-bin-ubuntu-x64.tar.gz /tmp/llama-b11387-bin-ubuntu-x64.tar.gz
+COPY extract_llama_safe.py /tmp/extract_llama_safe.py
+COPY report_desktop.py /tmp/report_desktop.py
+
+RUN set -eu; \
+    chmod 0755 /usr/local/sbin/herizon-prepare-app-packs; \
+    rm -f /etc/apt/sources.list; \
+    mkdir -p /etc/apt/sources.list.d; \
+    find /etc/apt/sources.list.d -maxdepth 1 -type f -delete; \
+    printf '%s\n' \
+      'deb https://deb.debian.org/debian trixie main' \
+      'deb https://security.debian.org/debian-security trixie-security main' \
+      > /etc/apt/sources.list.d/herizon-desktop.list; \
+    rm -rf /var/lib/apt/lists/*; \
+    printf '%s\n' '#!/bin/sh' 'exit 101' > /usr/sbin/policy-rc.d; \
+    chmod 0755 /usr/sbin/policy-rc.d; \
+    apt-get update; \
+    HERIZON_APP_PACKS_IMAGE_BUILD=1 /usr/local/sbin/herizon-prepare-app-packs; \
+    core_names=$(python3 -c 'import json; d=json.load(open("/opt/herizon/app-packs/catalog.json")); p=[e["name"] for e in d["entries"] if e["pack"]=="core"]; assert len(p)==30 and len(set(p))==30; print("\n".join(p))'); \
+    printf '%s\n' "$core_names" | xargs -r apt-get install --yes --no-install-recommends \
+      lightdm lightdm-gtk-greeter python3-pyside6.qtwidgets qt6-qpa-plugins xvfb xdotool xauth; \
+    echo 'Core packages installed; autologin is left for the image integrator'; \
+    sha256sum /tmp/llama-b11387-bin-ubuntu-x64.tar.gz | grep -F '1bd4c897884fa67a3b729653801872b15a1b48e6dff90ab194399c9d4a013dee'; \
+    python3 /tmp/extract_llama_safe.py /tmp/llama-b11387-bin-ubuntu-x64.tar.gz /opt/herizon/llama; \
+    rm -f /tmp/llama-b11387-bin-ubuntu-x64.tar.gz; \
+    test -x /opt/herizon/llama/llama-server; \
+    ldd /opt/herizon/llama/llama-server > /tmp/herizon-llama-ldd.txt; \
+    if grep -q 'not found' /tmp/herizon-llama-ldd.txt; then cat /tmp/herizon-llama-ldd.txt; exit 1; fi; \
+    LD_LIBRARY_PATH=/opt/herizon/llama /opt/herizon/llama/llama-server --version; \
+    LD_LIBRARY_PATH=/opt/herizon/llama /opt/herizon/llama/llama-server --help > /tmp/herizon-llama-help.txt; \
+    test -s /opt/herizon/llama/libggml-cpu-x64.so; \
+    echo 'llama-server CPU baseline backend candidate: libggml-cpu-x64.so'; \
+    rm -f /tmp/herizon-llama-ldd.txt /tmp/herizon-llama-help.txt; \
+    python3 /tmp/report_desktop.py; \
+    rm -f /tmp/extract_llama_safe.py /tmp/report_desktop.py
+
+ENV LD_LIBRARY_PATH=/opt/herizon/llama
+WORKDIR /opt/herizon

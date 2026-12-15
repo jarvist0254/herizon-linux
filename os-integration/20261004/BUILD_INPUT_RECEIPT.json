@@ -1,0 +1,22 @@
+{
+  "source_git_head": "80a77e736cc5e13ed5ab4739f8ff4c34c16d8a7b",
+  "source_includes_live_uncommitted_foundations": true,
+  "source_snapshot_r3_sha256": "ce8078ed91e0adaf203749080c9bee67ff5b1a977addf5614b5864c96ec1cc93",
+  "model_registry_sha256": "d487ab81e4e01d3dc5c385ebefa291cdb0a9af9dd12bba37b6e7efc5c020cee5",
+  "builder_image_id": "sha256:b5c14c7ade3e7b12d14019b74ca7107bc0166d16a71a7fd8d6fb1720253700fc",
+  "base_image_id": "sha256:9c881855f21a6c94ad54052ec12bbf4e713920aa30213942e5afefe7b0740aa0",
+  "builder_files": {
+    "os_image/APACHE-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "os_image/boot_acceptance.py": "e60ba874e1746f14eb333851561a263cfbdfe99d9629f8eb24ed8d83bad6d7ad",
+    "os_image/build_iso.sh": "126ffe233b7732e88d744d893123fffb41a18c61b4e976c30e15302ddddebe00",
+    "os_image/capture_source.py": "8b7d8f2a51b6b1e56f3df70c34aa8f35d61c8891978bfcdc84936162a2dba633",
+    "os_image/Dockerfile": "e4fbf878aeee3cefbc1677c6bd0718d4166a07d7ac559e3c9fb32f016c03be3b",
+    "os_image/grub-early.cfg": "6bba78af834e69d6d2a4798f96b1e5cef1fb0219bed75fc90e970827002232cf",
+    "os_image/grub.cfg": "dcc912c7c408c62f9551345d7499ff2e6b5f36a7b9e724c626f3deb6226e2207",
+    "os_image/isolinux.cfg": "92e33ab2bfd07059b4701dad29402606226b087dc72defa02736f90a0ce8c46f",
+    "os_image/MODEL_NOTICES.md": "8b153dd659d56094c065a0539a02b99b81023c5b87034d051a8fc1c77dd14358",
+    "os_image/verify_vm.py": "a39b79cd292e49dc0de43120cfc4773706b8eb202f09d6cf574c59c0ba5f079d",
+    "os_image/__init__.py": "9ef0ad0740f6443b44cadad82bcf6afd428f71acd43ca0fd30d5f36572ad8a8d"
+  },
+  "final_release_state": "PENDING: final reviewed source capture and final BIOS/EFI boots"
+}

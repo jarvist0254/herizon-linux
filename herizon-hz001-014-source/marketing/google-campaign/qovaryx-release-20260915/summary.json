@@ -1,0 +1,14 @@
+{
+  "groups": 5,
+  "all_groups_and_ads": "PAUSED",
+  "qovaryx_group": "customers/3166448003/adGroups/200267071836",
+  "qovaryx_assets": {
+    "SITELINK": 20,
+    "CALLOUT": 20,
+    "STRUCTURED_SNIPPET": 1,
+    "AD_IMAGE": 2
+  },
+  "qovaryx_ad_policy": "UNKNOWN",
+  "daily_budget_usd": 10,
+  "campaign_images": 20
+}
