@@ -1,0 +1,162 @@
+# Herizon native OS search and retrieval core (root-owned, local only).
+#
+# Draft payload only: this file ships in the OS image. The Phase 1 verification
+# run uses temporary fixture directories; it never installs, enables or starts
+# this unit on the physical host. systemd-analyze verify is syntax and
+# dependency validation only: activation, capability behaviour and other-UID
+# reads are proven at the separate isolated-fixture gate run by root.
+#
+# Deliberate trade-off: the core keeps read access to mounted local files (no
+# ProtectSystem=strict, no PrivateTmp, ProtectHome=no) because full mounted
+# filesystem authority is the owner default. In exchange the surface is closed
+# everywhere else:
+#
+#   * private network namespace, AF_UNIX only, no listening port;
+#   * exactly one capability, CAP_DAC_READ_SEARCH. That is the read/search
+#     override that makes "full local authority" real for files that are private
+#     to another UID; an empty bounding set silently removed it, so the previous
+#     line was both weaker and untrue. Nothing here writes by override, chowns,
+#     loads modules, mounts, traces or changes namespaces;
+#   * no syscall filter. A deny filter on execve/execveat is installed before
+#     ExecStart and therefore forbids the service's own interpreter from
+#     starting: that is finding UNIT-EXEC, and it is why no SystemCallFilter is
+#     declared rather than one that cannot be proven startup-compatible. The
+#     typed-surface guarantee is an application-layer one: the adapter has no
+#     exec, shell or write primitive at all (the test suite audits that
+#     structurally), and NoNewPrivileges, RestrictSUIDSGID and a read-only
+#     capability set still deny a hijacked process any setuid route. A filter
+#     installed after interpreter start is a separate, root-validated change and
+#     is not claimed here;
+#   * idle I/O and low CPU priority inside a measured memory budget.
+#
+# Endpoint ownership: the runtime directory is root-owned and group-owned by the
+# enrolled administrative group named in Group= below (the same group the .socket
+# unit names in SocketGroup=), at 0710 with 0660 on the socket. The directory
+# carries only the group's search bit, because an enrolled nonroot client has to
+# resolve a path through it before the socket's own bits are ever consulted;
+# 0750 root:root stranded every such peer. The owner settings endpoint inside it
+# is 0600 root:root and grants nothing to the group. Durable state - the index
+# database and the owner policy - never carries a group bit.
+#
+# Who creates that directory, and who must not destroy it: the directory itself
+# is put in place before activation by the tmpfiles rule this cohort ships at
+# /usr/lib/tmpfiles.d/herizon-core.conf, which states the same root:sudo 0710 the
+# two units declare, because the .socket unit's own mkdir has no group to put on
+# the parent and left it root:root. RuntimeDirectory= below then keeps that shape
+# rather than inventing a second one: User=root and Group=sudo with
+# RuntimeDirectoryMode=0710 resolve to exactly the ownership and mode the rule
+# already applied, so starting the service changes nothing on a system that got
+# the rule. RuntimeDirectoryPreserve=yes is what stops this service's stop,
+# restart or crash from deleting the directory at all - the socket node its own
+# .socket unit is listening on lives inside it, and a directory removed on stop
+# would leave that unit active on a path that no longer exists, with every later
+# connect() failing on a missing path instead of reaching the listener.
+
+[Unit]
+Description=Herizon native OS search and retrieval core
+Documentation=file:/usr/share/doc/herizon-core/NATIVE_OS_AI_CONTRACT.md
+Requires=herizon-core.socket
+After=herizon-core.socket local-fs.target
+Wants=systemd-tmpfiles-setup.service
+
+[Service]
+Type=exec
+User=root
+# The enrolled administrative group, so that systemd - not a chown the service
+# could not perform without CAP_CHOWN - places the runtime directory as
+# root:<enrolled group>. Primary group membership adds no read authority: the
+# read override below already covers reading, and every state path stays 0700/0600.
+Group=sudo
+RuntimeDirectory=herizon-core
+RuntimeDirectoryMode=0710
+# Not removed on stop, restart or crash: the active .socket unit listens on a node
+# inside this directory, so deleting it here would invalidate the very path that
+# activates this service. Creation belongs to the shipped tmpfiles rule; ownership
+# and mode here are that rule's values, restated, never a different contract.
+RuntimeDirectoryPreserve=yes
+StateDirectory=herizon-core
+StateDirectoryMode=0700
+CacheDirectory=herizon-core
+CacheDirectoryMode=0700
+LogsDirectory=herizon-core
+LogsDirectoryMode=0700
+# Import root: herizon-runtime stages the one li/ package at /opt/herizon/li, and
+# the owner settings helper's isolated interpreter appends that same /opt/herizon
+# literal, so service and helper resolve the same module tree. No cohort stages
+# /usr/lib/herizon/core: pointing ExecStart's -m li.os_core_service there imported
+# nothing, and staging a second li/ copy there would create a second authority.
+Environment=PYTHONPATH=/opt/herizon
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/python3 -m li.os_core_service --production
+Restart=on-failure
+RestartSec=3s
+TimeoutStartSec=30s
+TimeoutStopSec=25s
+
+# Background indexing must not out-compete the desktop.
+Nice=10
+IOSchedulingClass=idle
+IOAccounting=yes
+
+# Measured initial budget for Phase 1.
+MemoryAccounting=yes
+MemoryHigh=128M
+MemoryMax=256M
+MemorySwapMax=0
+TasksMax=128
+
+# Local IPC only: a private network namespace plus an AF_UNIX-only filter means
+# a TCP/UDP listener is impossible, not merely unused.
+PrivateNetwork=yes
+RestrictAddressFamilies=AF_UNIX
+
+# Typed operations only, and read authority only: see the header. The service
+# reads the filesystem it indexes and nothing else; writing, chowning, module
+# loading and mount authority are simply not in the set.
+NoNewPrivileges=yes
+RestrictNamespaces=yes
+SystemCallArchitectures=native
+LockPersonality=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+CapabilityBoundingSet=CAP_DAC_READ_SEARCH
+AmbientCapabilities=
+
+# Live OS interfaces stay out of reach except what this service genuinely needs:
+# /proc/self/mounts for namespace discovery and /proc/<pid>/status for peer
+# credential checks. Device nodes are never indexed or read.
+#
+# The single exception is the null device, and it is not a read this service
+# makes: StandardInput is unset, so it is the manager that opens /dev/null for
+# stdin before ExecStart ever runs. Under DevicePolicy=strict with an empty
+# allow-list that open is denied and the unit dies at status 208/STDIN with the
+# interpreter never started (finding CORE-STDIN, measured on the transient matrix
+# rather than assumed). One read-only grant on a device that discards everything
+# answers that without admitting anything else: no block or char range, no tty, no
+# entropy device, no write bit. The mask below stays exactly where it was, so the
+# physical-device denial control is retained, not traded for the grant - the matrix
+# showed dropping InaccessiblePaths=/dev while leaving the strict empty allow still
+# fails, so the mask is not what blocked startup and removing it would buy nothing.
+DevicePolicy=strict
+PrivateDevices=yes
+DeviceAllow=/dev/null r
+InaccessiblePaths=/dev
+
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+ProtectSystem=no
+ProtectHome=no
+UMask=0077
+KeyringMode=private
+RemoveIPC=yes
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=herizon-core
+
+[Install]
+Also=herizon-core.socket
+WantedBy=multi-user.target

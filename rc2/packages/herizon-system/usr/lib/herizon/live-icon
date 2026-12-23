@@ -1,0 +1,28 @@
+#!/bin/sh
+# This desktop helper runs as the signed-in user, never from a root maintainer script.
+set -eu
+desktop=$(xdg-user-dir DESKTOP 2>/dev/null) || desktop="$HOME/Desktop"
+[ -n "$desktop" ] || desktop="$HOME/Desktop"
+[ ! -L "$desktop" ] || exit 0
+case "$(realpath -m -- "$desktop")" in "$(realpath -m -- "$HOME")"/*) ;; *) exit 0;; esac
+case "$desktop" in "$HOME"/*) ;; *) exit 0;; esac
+name=calamares-install-debian.desktop
+src=/usr/share/applications/$name
+dst=$desktop/$name
+[ ! -L "$dst" ] || exit 0
+if [ -d /run/live/medium ] || grep -Eq '(^| )boot=live( |$)' /proc/cmdline; then
+    [ -x /usr/bin/calamares-install-debian ] && [ -r "$src" ] || exit 0
+    [ ! -e "$dst" ] || exit 0
+    mkdir -p -- "$desktop"
+    tmp=$(mktemp "$desktop/.installer.XXXXXXXX")
+    trap 'rm -f -- "$tmp"' EXIT
+    install -m 755 -- "$src" "$tmp"
+    ln -- "$tmp" "$dst" || exit 0
+    gio set -t string "$dst" metadata::trusted true 2>/dev/null || :
+    gio set -t string "$dst" metadata::xfce-exe-checksum "$(sha256sum <"$dst" | cut -d' ' -f1)" 2>/dev/null || :
+elif [ -f "$dst" ] && [ ! -s "$dst" ]; then
+    # Move the Beta orphan out of the desktop without deleting personal files.
+    saved="$HOME/.local/state/herizon/recovered"
+    mkdir -p -- "$saved"
+    mv -n -- "$dst" "$saved/$name"
+fi

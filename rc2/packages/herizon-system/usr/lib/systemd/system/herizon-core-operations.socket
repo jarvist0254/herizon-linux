@@ -1,0 +1,24 @@
+# Only the enrolled root core reaches this private worker endpoint. Administrative
+# group membership permits directory traversal, never access to this 0600 socket.
+[Unit]
+Description=Herizon private typed file-operation activation socket
+ConditionPathExists=/opt/herizon/li/os_core_operation_worker.py
+Wants=systemd-tmpfiles-setup.service
+After=systemd-tmpfiles-setup.service
+
+[Socket]
+ListenStream=/run/herizon-core/operations.sock
+Service=herizon-core-operations.service
+Accept=no
+SocketUser=root
+SocketGroup=root
+SocketMode=0600
+# Existing herizon-core.conf creates the shared parent root:sudo 0710 before us;
+# SocketGroup controls only the socket inode, not the parent directory's group.
+DirectoryMode=0710
+Backlog=8
+PassCredentials=yes
+RemoveOnStop=yes
+
+[Install]
+WantedBy=sockets.target

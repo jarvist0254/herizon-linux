@@ -1,0 +1,23 @@
+[Unit]
+Description=Herizon Sidecar agent (explicitly enrolled profile)
+ConditionPathExists=/run/herizon-profile/agent.json
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=herizon-sidecar
+Group=herizon-sidecar
+UMask=0077
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStartPre=/usr/bin/herizon-native-agent --config /run/herizon-profile/agent.json --check-config
+ExecStart=/usr/lib/herizon/native/service-launch-secure
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/run/herizon-sidecar
+Restart=no
+
+[Install]
+WantedBy=multi-user.target

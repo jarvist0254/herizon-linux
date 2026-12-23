@@ -1,0 +1,68 @@
+# Herizon native OS search core - private local IPC activation socket.
+#
+# Draft payload only: this file ships in the OS image. It is not installed,
+# enabled or started by the Phase 1 work, and the socket is AF_UNIX only -
+# there is no TCP/listening network endpoint anywhere in this service.
+#
+# SocketGroup is the OS's existing administrative group (Debian-based Herizon
+# names it "sudo"); the service authorises root plus members of that group for
+# retrieval. No account or group is created or modified here.
+#
+# DirectoryMode is the part that used to make the socket unreachable: an
+# enrolled nonroot peer must be able to resolve a path *through*
+# /run/herizon-core before the socket's own group bits are consulted, and a
+# directory that gives the group nothing refused it. DirectoryMode=0710 is
+# necessary but cannot be sufficient, because a socket unit has no group to put
+# on the directory it creates: SocketGroup= lands on the socket inode only, so
+# fresh activation made the parent root:root 0710, an enrolled peer fell to the
+# world bits, which are none, and connect() answered EACCES before the service
+# behind the socket could even be activated. The parent is therefore created
+# before this unit starts, by /usr/lib/tmpfiles.d/herizon-core.conf, at
+# root:sudo 0710 - exactly the group's search bit, no listing, nothing for
+# world - and that rule, RuntimeDirectoryMode= in the service unit and this
+# unit's DirectoryMode= state one contract, so whichever party touches the
+# directory the shape is the same. DirectoryMode= stays as the shape of the
+# fallback should the rule ever be masked. The service checks the live
+# endpoints at startup and refuses a layout that drifted.
+#
+# Wants=/After= is what makes "before this unit starts" mean something: it names
+# the one systemd-tmpfiles-setup.service oneshot that applies the shipped rule,
+# so the directory is in place before the first activation attempt instead of
+# after some peer has already been refused. Ordering alone would already hold at
+# boot, because tmpfiles-setup runs Before=sysinit.target and every socket unit
+# is After=sysinit.target by its default dependencies; stating it here means the
+# socket does not depend on a default dependency to be reachable.
+#
+# ConditionPathExists is the other half of the same reachability question: systemd
+# starts this socket only while the named file really exists, so it names the module
+# ExecStart imports under the one root herizon-runtime stages. The condition ships in
+# the herizon-system cohort and the module in herizon-runtime, which herizon-system
+# pins at exactly the same version, so the file is there before activation is ever
+# attempted. The previous line named a root no cohort stages: the condition was
+# permanently false, the socket never started, and neither did the service behind it.
+#
+# This unit activates the retrieval endpoint only. The core binds the owner
+# settings endpoint itself at /run/herizon-core/settings.sock, 0600 root:root: no
+# group at all, because a peer that can reach it is one credential check away
+# from changing durable owner authority, and the assistant is not that peer.
+
+[Unit]
+Description=Herizon native search core private socket
+Documentation=file:/usr/share/doc/herizon-core/NATIVE_OS_AI_CONTRACT.md
+ConditionPathExists=/opt/herizon/li/os_core_service.py
+Wants=systemd-tmpfiles-setup.service
+After=systemd-tmpfiles-setup.service
+
+[Socket]
+ListenStream=/run/herizon-core/service.sock
+Service=herizon-core.service
+DirectoryMode=0710
+SocketUser=root
+SocketGroup=sudo
+SocketMode=0660
+Backlog=64
+PassCredentials=yes
+RemoveOnStop=yes
+
+[Install]
+WantedBy=sockets.target

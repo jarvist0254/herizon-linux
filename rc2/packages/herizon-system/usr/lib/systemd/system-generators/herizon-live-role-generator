@@ -1,0 +1,15 @@
+#!/usr/bin/python3
+"""Live-only role generator; no credentials, services, or persistent identity."""
+import os, sys
+from pathlib import Path
+
+def generate(cmdline, early):
+    roles=[x.split("=",1)[1] for x in cmdline.split() if x.startswith("herizon.role=")]
+    if roles != ["sidecar"]: return
+    early=Path(early)
+    for name,target in (("default.target","/lib/systemd/system/multi-user.target"),("display-manager.service","/dev/null")):
+        os.symlink(target,early/name)
+
+if __name__ == "__main__":
+    if len(sys.argv)!=4: raise SystemExit(1)
+    generate(Path("/proc/cmdline").read_text(),sys.argv[2])

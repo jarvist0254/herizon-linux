@@ -1,0 +1,5740 @@
+{
+  "schema_version": 1,
+  "suite": "Debian 13 trixie",
+  "architecture": "amd64",
+  "selection_count": 213,
+  "selection_semantics": "Curated direct Debian binary-package selections; dependencies are additional. The original popularity sample is historical context, not a global ranking or package-freshness guarantee.",
+  "popularity_snapshot": {
+    "source": "Debian Popularity Contest by_vote.gz",
+    "url": "https://popcon.debian.org/by_vote.gz",
+    "retrieved_utc": "2026-10-04T10:13:53+00:00",
+    "meaning": "rank and counters are snapshot context for selected package names only; popcon is opt-in and sample-biased. Missing package means no matching snapshot row, not zero use.",
+    "matching_entries": 176
+  },
+  "repositories": [
+    "Debian trixie main",
+    "Debian trixie-security main",
+    "Debian trixie-backports main (selected Nmap and Suricata only)"
+  ],
+  "packs": {
+    "core": "Installed by the base image",
+    "office": "Office and documents",
+    "creative": "Image, drawing, audio, video, and 3D tools",
+    "development": "Compilers, interpreters, debugging, and editors",
+    "internet": "Browsers, mail, remote access, and network clients",
+    "media": "Playback and audio/video utilities",
+    "accessibility": "Assistive tools, speech, and fonts",
+    "system": "System administration and diagnostics",
+    "games": "Games",
+    "science": "Scientific and engineering tools",
+    "cybersecurity": "Security analysis, packet inspection, auditing and forensics"
+  },
+  "entries": [
+    {
+      "name": "firefox-esr",
+      "pack": "core",
+      "core": true,
+      "label": "Firefox Esr",
+      "popularity": {
+        "rank": 821,
+        "installed": 124158,
+        "votes": 55145
+      }
+    },
+    {
+      "name": "mousepad",
+      "pack": "core",
+      "core": true,
+      "label": "Mousepad",
+      "popularity": {
+        "rank": 3032,
+        "installed": 35127,
+        "votes": 5125
+      }
+    },
+    {
+      "name": "thunar",
+      "pack": "core",
+      "core": true,
+      "label": "Thunar",
+      "popularity": {
+        "rank": 1629,
+        "installed": 35269,
+        "votes": 19396
+      }
+    },
+    {
+      "name": "xfce4-terminal",
+      "pack": "core",
+      "core": true,
+      "label": "Xfce4 Terminal",
+      "popularity": {
+        "rank": 2090,
+        "installed": 32638,
+        "votes": 11932
+      }
+    },
+    {
+      "name": "ristretto",
+      "pack": "core",
+      "core": true,
+      "label": "Ristretto",
+      "popularity": {
+        "rank": 3576,
+        "installed": 30440,
+        "votes": 3666
+      }
+    },
+    {
+      "name": "evince",
+      "pack": "core",
+      "core": true,
+      "label": "Evince",
+      "popularity": {
+        "rank": 1496,
+        "installed": 82919,
+        "votes": 21897
+      }
+    },
+    {
+      "name": "file-roller",
+      "pack": "core",
+      "core": true,
+      "label": "File Roller",
+      "popularity": {
+        "rank": 1589,
+        "installed": 77936,
+        "votes": 20016
+      }
+    },
+    {
+      "name": "network-manager-gnome",
+      "pack": "core",
+      "core": true,
+      "label": "Network Manager Gnome",
+      "popularity": {
+        "rank": 2196,
+        "installed": 43169,
+        "votes": 10580
+      }
+    },
+    {
+      "name": "pavucontrol",
+      "pack": "core",
+      "core": true,
+      "label": "Pavucontrol",
+      "popularity": {
+        "rank": 2739,
+        "installed": 45035,
+        "votes": 6178
+      }
+    },
+    {
+      "name": "xfce4-screenshooter",
+      "pack": "core",
+      "core": true,
+      "label": "Xfce4 Screenshooter",
+      "popularity": {
+        "rank": 3099,
+        "installed": 30715,
+        "votes": 4992
+      }
+    },
+    {
+      "name": "xfce4-taskmanager",
+      "pack": "core",
+      "core": true,
+      "label": "Xfce4 Taskmanager",
+      "popularity": {
+        "rank": 4029,
+        "installed": 30369,
+        "votes": 2725
+      }
+    },
+    {
+      "name": "xfce4-appfinder",
+      "pack": "core",
+      "core": true,
+      "label": "Xfce4 Appfinder",
+      "popularity": {
+        "rank": 3215,
+        "installed": 32775,
+        "votes": 4722
+      }
+    },
+    {
+      "name": "xfce4-settings",
+      "pack": "core",
+      "core": true,
+      "label": "Xfce4 Settings",
+      "popularity": {
+        "rank": 1737,
+        "installed": 33526,
+        "votes": 17761
+      }
+    },
+    {
+      "name": "xfce4-notifyd",
+      "pack": "core",
+      "core": true,
+      "label": "Xfce4 Notifyd",
+      "popularity": {
+        "rank": 1698,
+        "installed": 33048,
+        "votes": 18210
+      }
+    },
+    {
+      "name": "xfce4-power-manager",
+      "pack": "core",
+      "core": true,
+      "label": "Xfce4 Power Manager",
+      "popularity": {
+        "rank": 1843,
+        "installed": 31044,
+        "votes": 16492
+      }
+    },
+    {
+      "name": "xfce4-session",
+      "pack": "core",
+      "core": true,
+      "label": "Xfce4 Session",
+      "popularity": {
+        "rank": 1797,
+        "installed": 33408,
+        "votes": 17326
+      }
+    },
+    {
+      "name": "xfce4-panel",
+      "pack": "core",
+      "core": true,
+      "label": "Xfce4 Panel",
+      "popularity": {
+        "rank": 1812,
+        "installed": 33109,
+        "votes": 17156
+      }
+    },
+    {
+      "name": "xfdesktop4",
+      "pack": "core",
+      "core": true,
+      "label": "Xfdesktop4",
+      "popularity": {
+        "rank": 1821,
+        "installed": 33441,
+        "votes": 16969
+      }
+    },
+    {
+      "name": "xfwm4",
+      "pack": "core",
+      "core": true,
+      "label": "Xfwm4",
+      "popularity": {
+        "rank": 1661,
+        "installed": 37206,
+        "votes": 18809
+      }
+    },
+    {
+      "name": "xorg",
+      "pack": "core",
+      "core": true,
+      "label": "Xorg",
+      "popularity": {
+        "rank": 222634,
+        "installed": 126740,
+        "votes": 0
+      }
+    },
+    {
+      "name": "xinit",
+      "pack": "core",
+      "core": true,
+      "label": "Xinit",
+      "popularity": {
+        "rank": 2482,
+        "installed": 131675,
+        "votes": 7686
+      }
+    },
+    {
+      "name": "dbus-x11",
+      "pack": "core",
+      "core": true,
+      "label": "Dbus X11",
+      "popularity": {
+        "rank": 2144,
+        "installed": 37783,
+        "votes": 11217
+      }
+    },
+    {
+      "name": "fonts-dejavu-core",
+      "pack": "core",
+      "core": true,
+      "label": "Fonts Dejavu Core",
+      "popularity": {
+        "rank": 147,
+        "installed": 230962,
+        "votes": 162208
+      }
+    },
+    {
+      "name": "fonts-liberation2",
+      "pack": "core",
+      "core": true,
+      "label": "Fonts Liberation2",
+      "popularity": {
+        "rank": 2104,
+        "installed": 45844,
+        "votes": 11793
+      }
+    },
+    {
+      "name": "gnome-keyring",
+      "pack": "core",
+      "core": true,
+      "label": "Gnome Keyring",
+      "popularity": {
+        "rank": 424,
+        "installed": 129897,
+        "votes": 106918
+      }
+    },
+    {
+      "name": "mate-polkit",
+      "pack": "core",
+      "core": true,
+      "label": "Mate Polkit",
+      "popularity": {
+        "rank": 1968,
+        "installed": 31465,
+        "votes": 14185
+      }
+    },
+    {
+      "name": "gvfs",
+      "pack": "core",
+      "core": true,
+      "label": "Gvfs",
+      "popularity": {
+        "rank": 465,
+        "installed": 118939,
+        "votes": 99620
+      }
+    },
+    {
+      "name": "gvfs-backends",
+      "pack": "core",
+      "core": true,
+      "label": "Gvfs Backends",
+      "popularity": {
+        "rank": 614,
+        "installed": 100023,
+        "votes": 79373
+      }
+    },
+    {
+      "name": "gvfs-fuse",
+      "pack": "core",
+      "core": true,
+      "label": "Gvfs Fuse",
+      "popularity": {
+        "rank": 672,
+        "installed": 88686,
+        "votes": 70465
+      }
+    },
+    {
+      "name": "libreoffice-writer",
+      "pack": "office",
+      "core": false,
+      "label": "Libreoffice Writer",
+      "popularity": {
+        "rank": 1225,
+        "installed": 123343,
+        "votes": 30271
+      }
+    },
+    {
+      "name": "libreoffice-calc",
+      "pack": "office",
+      "core": false,
+      "label": "Libreoffice Calc",
+      "popularity": {
+        "rank": 1271,
+        "installed": 122515,
+        "votes": 29131
+      }
+    },
+    {
+      "name": "libreoffice-impress",
+      "pack": "office",
+      "core": false,
+      "label": "Libreoffice Impress",
+      "popularity": {
+        "rank": 1362,
+        "installed": 121890,
+        "votes": 25538
+      }
+    },
+    {
+      "name": "libreoffice-draw",
+      "pack": "office",
+      "core": false,
+      "label": "Libreoffice Draw",
+      "popularity": {
+        "rank": 1358,
+        "installed": 122015,
+        "votes": 25699
+      }
+    },
+    {
+      "name": "libreoffice-math",
+      "pack": "office",
+      "core": false,
+      "label": "Libreoffice Math",
+      "popularity": {
+        "rank": 1401,
+        "installed": 122799,
+        "votes": 24173
+      }
+    },
+    {
+      "name": "libreoffice-gtk3",
+      "pack": "office",
+      "core": false,
+      "label": "Libreoffice Gtk3",
+      "popularity": {
+        "rank": 1551,
+        "installed": 97282,
+        "votes": 20759
+      }
+    },
+    {
+      "name": "libreoffice-help-en-us",
+      "pack": "office",
+      "core": false,
+      "label": "Libreoffice Help En Us",
+      "popularity": {
+        "rank": 156728,
+        "installed": 111621,
+        "votes": 0
+      }
+    },
+    {
+      "name": "hunspell-en-us",
+      "pack": "office",
+      "core": false,
+      "label": "Hunspell En Us",
+      "popularity": {
+        "rank": 675,
+        "installed": 139344,
+        "votes": 69827
+      }
+    },
+    {
+      "name": "hyphen-en-us",
+      "pack": "office",
+      "core": false,
+      "label": "Hyphen En Us",
+      "popularity": {
+        "rank": 12767,
+        "installed": 118215,
+        "votes": 135
+      }
+    },
+    {
+      "name": "mythes-en-us",
+      "pack": "office",
+      "core": false,
+      "label": "Mythes En Us",
+      "popularity": {
+        "rank": 188830,
+        "installed": 117734,
+        "votes": 0
+      }
+    },
+    {
+      "name": "gimp",
+      "pack": "creative",
+      "core": false,
+      "label": "Gimp",
+      "popularity": {
+        "rank": 2316,
+        "installed": 61669,
+        "votes": 9374
+      }
+    },
+    {
+      "name": "inkscape",
+      "pack": "creative",
+      "core": false,
+      "label": "Inkscape",
+      "popularity": {
+        "rank": 3612,
+        "installed": 22078,
+        "votes": 3578
+      }
+    },
+    {
+      "name": "krita",
+      "pack": "creative",
+      "core": false,
+      "label": "Krita",
+      "popularity": {
+        "rank": 5719,
+        "installed": 5704,
+        "votes": 1117
+      }
+    },
+    {
+      "name": "blender",
+      "pack": "creative",
+      "core": false,
+      "label": "Blender",
+      "popularity": {
+        "rank": 6733,
+        "installed": 5783,
+        "votes": 704
+      }
+    },
+    {
+      "name": "darktable",
+      "pack": "creative",
+      "core": false,
+      "label": "Darktable",
+      "popularity": {
+        "rank": 5815,
+        "installed": 3064,
+        "votes": 1067
+      }
+    },
+    {
+      "name": "shotwell",
+      "pack": "creative",
+      "core": false,
+      "label": "Shotwell",
+      "popularity": {
+        "rank": 3417,
+        "installed": 71872,
+        "votes": 4158
+      }
+    },
+    {
+      "name": "audacity",
+      "pack": "creative",
+      "core": false,
+      "label": "Audacity",
+      "popularity": {
+        "rank": 4301,
+        "installed": 15112,
+        "votes": 2344
+      }
+    },
+    {
+      "name": "ardour",
+      "pack": "creative",
+      "core": false,
+      "label": "Ardour",
+      "popularity": {
+        "rank": 9997,
+        "installed": 1829,
+        "votes": 238
+      }
+    },
+    {
+      "name": "kdenlive",
+      "pack": "creative",
+      "core": false,
+      "label": "Kdenlive",
+      "popularity": {
+        "rank": 5959,
+        "installed": 6208,
+        "votes": 993
+      }
+    },
+    {
+      "name": "handbrake",
+      "pack": "creative",
+      "core": false,
+      "label": "Handbrake",
+      "popularity": {
+        "rank": 6499,
+        "installed": 5666,
+        "votes": 783
+      }
+    },
+    {
+      "name": "imagemagick",
+      "pack": "creative",
+      "core": false,
+      "label": "Imagemagick",
+      "popularity": {
+        "rank": 4536,
+        "installed": 79392,
+        "votes": 2067
+      }
+    },
+    {
+      "name": "ffmpeg",
+      "pack": "creative",
+      "core": false,
+      "label": "Ffmpeg",
+      "popularity": {
+        "rank": 1961,
+        "installed": 63581,
+        "votes": 14352
+      }
+    },
+    {
+      "name": "obs-studio",
+      "pack": "creative",
+      "core": false,
+      "label": "Obs Studio",
+      "popularity": {
+        "rank": 4978,
+        "installed": 8443,
+        "votes": 1633
+      }
+    },
+    {
+      "name": "scribus",
+      "pack": "creative",
+      "core": false,
+      "label": "Scribus",
+      "popularity": {
+        "rank": 8551,
+        "installed": 3657,
+        "votes": 374
+      }
+    },
+    {
+      "name": "dia",
+      "pack": "creative",
+      "core": false,
+      "label": "Dia",
+      "popularity": {
+        "rank": 8573,
+        "installed": 4729,
+        "votes": 371
+      }
+    },
+    {
+      "name": "freecad",
+      "pack": "creative",
+      "core": false,
+      "label": "Freecad",
+      "popularity": {
+        "rank": 9755,
+        "installed": 5889,
+        "votes": 256
+      }
+    },
+    {
+      "name": "meshlab",
+      "pack": "creative",
+      "core": false,
+      "label": "Meshlab",
+      "popularity": {
+        "rank": 14347,
+        "installed": 1167,
+        "votes": 100
+      }
+    },
+    {
+      "name": "openscad",
+      "pack": "creative",
+      "core": false,
+      "label": "Openscad",
+      "popularity": {
+        "rank": 8351,
+        "installed": 2583,
+        "votes": 397
+      }
+    },
+    {
+      "name": "fontforge",
+      "pack": "creative",
+      "core": false,
+      "label": "Fontforge",
+      "popularity": {
+        "rank": 11701,
+        "installed": 1542,
+        "votes": 165
+      }
+    },
+    {
+      "name": "font-manager",
+      "pack": "creative",
+      "core": false,
+      "label": "Font Manager",
+      "popularity": {
+        "rank": 6866,
+        "installed": 1908,
+        "votes": 670
+      }
+    },
+    {
+      "name": "gcolor3",
+      "pack": "creative",
+      "core": false,
+      "label": "Gcolor3",
+      "popularity": {
+        "rank": 12228,
+        "installed": 529,
+        "votes": 150
+      }
+    },
+    {
+      "name": "flameshot",
+      "pack": "creative",
+      "core": false,
+      "label": "Flameshot",
+      "popularity": {
+        "rank": 4475,
+        "installed": 5058,
+        "votes": 2138
+      }
+    },
+    {
+      "name": "git",
+      "pack": "development",
+      "core": false,
+      "label": "Git",
+      "popularity": {
+        "rank": 297,
+        "installed": 182125,
+        "votes": 122252
+      }
+    },
+    {
+      "name": "build-essential",
+      "pack": "development",
+      "core": false,
+      "label": "Build Essential",
+      "popularity": {
+        "rank": 2812,
+        "installed": 148715,
+        "votes": 5852
+      }
+    },
+    {
+      "name": "gcc",
+      "pack": "development",
+      "core": false,
+      "label": "Gcc",
+      "popularity": {
+        "rank": 935,
+        "installed": 163651,
+        "votes": 44488
+      }
+    },
+    {
+      "name": "g++",
+      "pack": "development",
+      "core": false,
+      "label": "G++",
+      "popularity": {
+        "rank": 1794,
+        "installed": 154232,
+        "votes": 17359
+      }
+    },
+    {
+      "name": "make",
+      "pack": "development",
+      "core": false,
+      "label": "Make",
+      "popularity": {
+        "rank": 985,
+        "installed": 163957,
+        "votes": 41497
+      }
+    },
+    {
+      "name": "cmake",
+      "pack": "development",
+      "core": false,
+      "label": "Cmake",
+      "popularity": {
+        "rank": 2725,
+        "installed": 35967,
+        "votes": 6326
+      }
+    },
+    {
+      "name": "meson",
+      "pack": "development",
+      "core": false,
+      "label": "Meson",
+      "popularity": {
+        "rank": 4923,
+        "installed": 8344,
+        "votes": 1702
+      }
+    },
+    {
+      "name": "ninja-build",
+      "pack": "development",
+      "core": false,
+      "label": "Ninja Build",
+      "popularity": {
+        "rank": 4212,
+        "installed": 15837,
+        "votes": 2460
+      }
+    },
+    {
+      "name": "pkg-config",
+      "pack": "development",
+      "core": false,
+      "label": "Pkg Config",
+      "popularity": {
+        "rank": 5757,
+        "installed": 55943,
+        "votes": 1098
+      }
+    },
+    {
+      "name": "gdb",
+      "pack": "development",
+      "core": false,
+      "label": "Gdb",
+      "popularity": {
+        "rank": 1333,
+        "installed": 47397,
+        "votes": 26700
+      }
+    },
+    {
+      "name": "valgrind",
+      "pack": "development",
+      "core": false,
+      "label": "Valgrind",
+      "popularity": {
+        "rank": 5494,
+        "installed": 9252,
+        "votes": 1245
+      }
+    },
+    {
+      "name": "strace",
+      "pack": "development",
+      "core": false,
+      "label": "Strace",
+      "popularity": {
+        "rank": 3861,
+        "installed": 29275,
+        "votes": 3016
+      }
+    },
+    {
+      "name": "ltrace",
+      "pack": "development",
+      "core": false,
+      "label": "Ltrace",
+      "popularity": {
+        "rank": 10188,
+        "installed": 3239,
+        "votes": 230
+      }
+    },
+    {
+      "name": "python3",
+      "pack": "development",
+      "core": false,
+      "label": "Python3",
+      "popularity": {
+        "rank": 103,
+        "installed": 284453,
+        "votes": 209158
+      }
+    },
+    {
+      "name": "python3-venv",
+      "pack": "development",
+      "core": false,
+      "label": "Python3 Venv",
+      "popularity": {
+        "rank": 4366,
+        "installed": 46189,
+        "votes": 2254
+      }
+    },
+    {
+      "name": "python3-pip",
+      "pack": "development",
+      "core": false,
+      "label": "Python3 Pip",
+      "popularity": {
+        "rank": 2159,
+        "installed": 66708,
+        "votes": 11030
+      }
+    },
+    {
+      "name": "python3-dev",
+      "pack": "development",
+      "core": false,
+      "label": "Python3 Dev",
+      "popularity": {
+        "rank": 3568,
+        "installed": 76229,
+        "votes": 3682
+      }
+    },
+    {
+      "name": "python3-tk",
+      "pack": "development",
+      "core": false,
+      "label": "Python3 Tk",
+      "popularity": {
+        "rank": 2163,
+        "installed": 45201,
+        "votes": 10985
+      }
+    },
+    {
+      "name": "python3-pytest",
+      "pack": "development",
+      "core": false,
+      "label": "Python3 Pytest",
+      "popularity": {
+        "rank": 3886,
+        "installed": 14875,
+        "votes": 2970
+      }
+    },
+    {
+      "name": "python3-pyside6.qtwidgets",
+      "pack": "development",
+      "core": false,
+      "label": "Python3 Pyside6.Qtwidgets",
+      "popularity": {
+        "rank": 8463,
+        "installed": 1765,
+        "votes": 383
+      }
+    },
+    {
+      "name": "nodejs",
+      "pack": "development",
+      "core": false,
+      "label": "Nodejs",
+      "popularity": {
+        "rank": 1818,
+        "installed": 42189,
+        "votes": 17003
+      }
+    },
+    {
+      "name": "npm",
+      "pack": "development",
+      "core": false,
+      "label": "Npm",
+      "popularity": {
+        "rank": 2922,
+        "installed": 19474,
+        "votes": 5431
+      }
+    },
+    {
+      "name": "default-jdk",
+      "pack": "development",
+      "core": false,
+      "label": "Default Jdk",
+      "popularity": {
+        "rank": 18393,
+        "installed": 10615,
+        "votes": 47
+      }
+    },
+    {
+      "name": "rustc",
+      "pack": "development",
+      "core": false,
+      "label": "Rustc",
+      "popularity": {
+        "rank": 5286,
+        "installed": 5766,
+        "votes": 1372
+      }
+    },
+    {
+      "name": "cargo",
+      "pack": "development",
+      "core": false,
+      "label": "Cargo",
+      "popularity": {
+        "rank": 7452,
+        "installed": 5612,
+        "votes": 542
+      }
+    },
+    {
+      "name": "golang-go",
+      "pack": "development",
+      "core": false,
+      "label": "Golang Go",
+      "popularity": {
+        "rank": 5072,
+        "installed": 9868,
+        "votes": 1544
+      }
+    },
+    {
+      "name": "sqlite3",
+      "pack": "development",
+      "core": false,
+      "label": "Sqlite3",
+      "popularity": {
+        "rank": 2687,
+        "installed": 38626,
+        "votes": 6535
+      }
+    },
+    {
+      "name": "sqlitebrowser",
+      "pack": "development",
+      "core": false,
+      "label": "Sqlitebrowser",
+      "popularity": {
+        "rank": 6747,
+        "installed": 5222,
+        "votes": 702
+      }
+    },
+    {
+      "name": "meld",
+      "pack": "development",
+      "core": false,
+      "label": "Meld",
+      "popularity": {
+        "rank": 5106,
+        "installed": 6736,
+        "votes": 1516
+      }
+    },
+    {
+      "name": "geany",
+      "pack": "development",
+      "core": false,
+      "label": "Geany",
+      "popularity": {
+        "rank": 4650,
+        "installed": 6038,
+        "votes": 1958
+      }
+    },
+    {
+      "name": "shellcheck",
+      "pack": "development",
+      "core": false,
+      "label": "Shellcheck",
+      "popularity": {
+        "rank": 5912,
+        "installed": 4846,
+        "votes": 1017
+      }
+    },
+    {
+      "name": "chromium",
+      "pack": "internet",
+      "core": false,
+      "label": "Chromium",
+      "popularity": {
+        "rank": 2367,
+        "installed": 29061,
+        "votes": 8819
+      }
+    },
+    {
+      "name": "chromium-l10n",
+      "pack": "internet",
+      "core": false,
+      "label": "Chromium L10N",
+      "popularity": {
+        "rank": 5717,
+        "installed": 4487,
+        "votes": 1117
+      }
+    },
+    {
+      "name": "thunderbird",
+      "pack": "internet",
+      "core": false,
+      "label": "Thunderbird",
+      "popularity": {
+        "rank": 2102,
+        "installed": 29628,
+        "votes": 11841
+      }
+    },
+    {
+      "name": "filezilla",
+      "pack": "internet",
+      "core": false,
+      "label": "Filezilla",
+      "popularity": {
+        "rank": 4605,
+        "installed": 10017,
+        "votes": 1992
+      }
+    },
+    {
+      "name": "remmina",
+      "pack": "internet",
+      "core": false,
+      "label": "Remmina",
+      "popularity": {
+        "rank": 3224,
+        "installed": 17205,
+        "votes": 4689
+      }
+    },
+    {
+      "name": "tigervnc-viewer",
+      "pack": "internet",
+      "core": false,
+      "label": "Tigervnc Viewer",
+      "popularity": {
+        "rank": 6909,
+        "installed": 3677,
+        "votes": 664
+      }
+    },
+    {
+      "name": "freerdp3-x11",
+      "pack": "internet",
+      "core": false,
+      "label": "Freerdp3 X11",
+      "popularity": {
+        "rank": 7391,
+        "installed": 1809,
+        "votes": 554
+      }
+    },
+    {
+      "name": "qbittorrent",
+      "pack": "internet",
+      "core": false,
+      "label": "Qbittorrent",
+      "popularity": {
+        "rank": 4183,
+        "installed": 6662,
+        "votes": 2510
+      }
+    },
+    {
+      "name": "pidgin",
+      "pack": "internet",
+      "core": false,
+      "label": "Pidgin",
+      "popularity": {
+        "rank": 6682,
+        "installed": 12667,
+        "votes": 718
+      }
+    },
+    {
+      "name": "nheko",
+      "pack": "internet",
+      "core": false,
+      "label": "Nheko",
+      "popularity": {
+        "rank": 14512,
+        "installed": 394,
+        "votes": 97
+      }
+    },
+    {
+      "name": "curl",
+      "pack": "internet",
+      "core": false,
+      "label": "Curl",
+      "popularity": {
+        "rank": 651,
+        "installed": 211789,
+        "votes": 73929
+      }
+    },
+    {
+      "name": "wget",
+      "pack": "internet",
+      "core": false,
+      "label": "Wget",
+      "popularity": {
+        "rank": 848,
+        "installed": 286512,
+        "votes": 52467
+      }
+    },
+    {
+      "name": "openssh-client",
+      "pack": "internet",
+      "core": false,
+      "label": "Openssh Client",
+      "popularity": {
+        "rank": 112,
+        "installed": 290751,
+        "votes": 198193
+      }
+    },
+    {
+      "name": "wireguard-tools",
+      "pack": "internet",
+      "core": false,
+      "label": "Wireguard Tools",
+      "popularity": {
+        "rank": 2299,
+        "installed": 22419,
+        "votes": 9483
+      }
+    },
+    {
+      "name": "openvpn",
+      "pack": "internet",
+      "core": false,
+      "label": "Openvpn",
+      "popularity": {
+        "rank": 1413,
+        "installed": 25955,
+        "votes": 23825
+      }
+    },
+    {
+      "name": "network-manager-openvpn",
+      "pack": "internet",
+      "core": false,
+      "label": "Network Manager Openvpn",
+      "popularity": {
+        "rank": 3844,
+        "installed": 10656,
+        "votes": 3037
+      }
+    },
+    {
+      "name": "network-manager-openvpn-gnome",
+      "pack": "internet",
+      "core": false,
+      "label": "Network Manager Openvpn Gnome",
+      "popularity": {
+        "rank": 11119,
+        "installed": 8550,
+        "votes": 186
+      }
+    },
+    {
+      "name": "vlc",
+      "pack": "media",
+      "core": false,
+      "label": "Vlc",
+      "popularity": {
+        "rank": 12258,
+        "installed": 44765,
+        "votes": 150
+      }
+    },
+    {
+      "name": "strawberry",
+      "pack": "media",
+      "core": false,
+      "label": "Strawberry",
+      "popularity": {
+        "rank": 8175,
+        "installed": 1259,
+        "votes": 423
+      }
+    },
+    {
+      "name": "playerctl",
+      "pack": "media",
+      "core": false,
+      "label": "Playerctl",
+      "popularity": {
+        "rank": 7344,
+        "installed": 1448,
+        "votes": 564
+      }
+    },
+    {
+      "name": "pulseaudio-utils",
+      "pack": "media",
+      "core": false,
+      "label": "Pulseaudio Utils",
+      "popularity": {
+        "rank": 1080,
+        "installed": 86736,
+        "votes": 35806
+      }
+    },
+    {
+      "name": "pipewire-audio",
+      "pack": "media",
+      "core": false,
+      "label": "Pipewire Audio",
+      "popularity": {
+        "rank": 837,
+        "installed": 69298,
+        "votes": 53879
+      }
+    },
+    {
+      "name": "wireplumber",
+      "pack": "media",
+      "core": false,
+      "label": "Wireplumber",
+      "popularity": {
+        "rank": 519,
+        "installed": 101317,
+        "votes": 90294
+      }
+    },
+    {
+      "name": "brasero",
+      "pack": "media",
+      "core": false,
+      "label": "Brasero",
+      "popularity": {
+        "rank": 6196,
+        "installed": 16433,
+        "votes": 878
+      }
+    },
+    {
+      "name": "asunder",
+      "pack": "media",
+      "core": false,
+      "label": "Asunder",
+      "popularity": {
+        "rank": 10891,
+        "installed": 1578,
+        "votes": 194
+      }
+    },
+    {
+      "name": "guvcview",
+      "pack": "media",
+      "core": false,
+      "label": "Guvcview",
+      "popularity": {
+        "rank": 7122,
+        "installed": 2666,
+        "votes": 613
+      }
+    },
+    {
+      "name": "handbrake-cli",
+      "pack": "media",
+      "core": false,
+      "label": "Handbrake Cli",
+      "popularity": {
+        "rank": 11268,
+        "installed": 1928,
+        "votes": 180
+      }
+    },
+    {
+      "name": "orca",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Orca",
+      "popularity": {
+        "rank": 2257,
+        "installed": 120814,
+        "votes": 9909
+      }
+    },
+    {
+      "name": "onboard",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Onboard",
+      "popularity": {
+        "rank": 8432,
+        "installed": 1354,
+        "votes": 386
+      }
+    },
+    {
+      "name": "espeak-ng",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Espeak Ng",
+      "popularity": {
+        "rank": 10785,
+        "installed": 1477,
+        "votes": 198
+      }
+    },
+    {
+      "name": "speech-dispatcher",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Speech Dispatcher",
+      "popularity": {
+        "rank": 430,
+        "installed": 123916,
+        "votes": 105819
+      }
+    },
+    {
+      "name": "fonts-noto-core",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Fonts Noto Core",
+      "popularity": {
+        "rank": 869,
+        "installed": 62034,
+        "votes": 50812
+      }
+    },
+    {
+      "name": "fonts-noto-color-emoji",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Fonts Noto Color Emoji",
+      "popularity": {
+        "rank": 992,
+        "installed": 108961,
+        "votes": 40904
+      }
+    },
+    {
+      "name": "fonts-noto-cjk",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Fonts Noto Cjk",
+      "popularity": {
+        "rank": 1703,
+        "installed": 45428,
+        "votes": 18117
+      }
+    },
+    {
+      "name": "fonts-noto-extra",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Fonts Noto Extra",
+      "popularity": {
+        "rank": 1147,
+        "installed": 49625,
+        "votes": 31984
+      }
+    },
+    {
+      "name": "fonts-opendyslexic",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Fonts Opendyslexic",
+      "popularity": {
+        "rank": 21289,
+        "installed": 449,
+        "votes": 31
+      }
+    },
+    {
+      "name": "maliit-keyboard",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Maliit Keyboard",
+      "popularity": {
+        "rank": 10824,
+        "installed": 390,
+        "votes": 197
+      }
+    },
+    {
+      "name": "at-spi2-core",
+      "pack": "accessibility",
+      "core": false,
+      "label": "At Spi2 Core",
+      "popularity": {
+        "rank": 400,
+        "installed": 166655,
+        "votes": 109055
+      }
+    },
+    {
+      "name": "magnus",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Magnus",
+      "popularity": {
+        "rank": 20262,
+        "installed": 171,
+        "votes": 36
+      }
+    },
+    {
+      "name": "yasr",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Yasr",
+      "popularity": {
+        "rank": 46513,
+        "installed": 19,
+        "votes": 4
+      }
+    },
+    {
+      "name": "festival",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Festival",
+      "popularity": {
+        "rank": 9241,
+        "installed": 2532,
+        "votes": 299
+      }
+    },
+    {
+      "name": "festvox-kallpc16k",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Festvox Kallpc16K",
+      "popularity": {
+        "rank": 103585,
+        "installed": 2398,
+        "votes": 0
+      }
+    },
+    {
+      "name": "speechd-up",
+      "pack": "accessibility",
+      "core": false,
+      "label": "Speechd Up",
+      "popularity": {
+        "rank": 33615,
+        "installed": 11,
+        "votes": 9
+      }
+    },
+    {
+      "name": "synaptic",
+      "pack": "system",
+      "core": false,
+      "label": "Synaptic",
+      "popularity": {
+        "rank": 2346,
+        "installed": 78576,
+        "votes": 9030
+      }
+    },
+    {
+      "name": "gdebi",
+      "pack": "system",
+      "core": false,
+      "label": "Gdebi",
+      "popularity": {
+        "rank": 5246,
+        "installed": 17615,
+        "votes": 1409
+      }
+    },
+    {
+      "name": "apt-file",
+      "pack": "system",
+      "core": false,
+      "label": "Apt File",
+      "popularity": {
+        "rank": 3400,
+        "installed": 15516,
+        "votes": 4194
+      }
+    },
+    {
+      "name": "ncdu",
+      "pack": "system",
+      "core": false,
+      "label": "Ncdu",
+      "popularity": {
+        "rank": 3762,
+        "installed": 25325,
+        "votes": 3206
+      }
+    },
+    {
+      "name": "baobab",
+      "pack": "system",
+      "core": false,
+      "label": "Baobab",
+      "popularity": {
+        "rank": 3109,
+        "installed": 72282,
+        "votes": 4973
+      }
+    },
+    {
+      "name": "gparted",
+      "pack": "system",
+      "core": false,
+      "label": "Gparted",
+      "popularity": {
+        "rank": 3723,
+        "installed": 24337,
+        "votes": 3330
+      }
+    },
+    {
+      "name": "gnome-disk-utility",
+      "pack": "system",
+      "core": false,
+      "label": "Gnome Disk Utility",
+      "popularity": {
+        "rank": 998,
+        "installed": 83366,
+        "votes": 40303
+      }
+    },
+    {
+      "name": "timeshift",
+      "pack": "system",
+      "core": false,
+      "label": "Timeshift",
+      "popularity": {
+        "rank": 4446,
+        "installed": 3842,
+        "votes": 2172
+      }
+    },
+    {
+      "name": "deja-dup",
+      "pack": "system",
+      "core": false,
+      "label": "Deja Dup",
+      "popularity": {
+        "rank": 2428,
+        "installed": 11871,
+        "votes": 8194
+      }
+    },
+    {
+      "name": "bleachbit",
+      "pack": "system",
+      "core": false,
+      "label": "Bleachbit",
+      "popularity": {
+        "rank": 7789,
+        "installed": 2432,
+        "votes": 478
+      }
+    },
+    {
+      "name": "gufw",
+      "pack": "system",
+      "core": false,
+      "label": "Gufw",
+      "popularity": {
+        "rank": 5025,
+        "installed": 3062,
+        "votes": 1584
+      }
+    },
+    {
+      "name": "ufw",
+      "pack": "system",
+      "core": false,
+      "label": "Ufw",
+      "popularity": {
+        "rank": 1410,
+        "installed": 31630,
+        "votes": 23928
+      }
+    },
+    {
+      "name": "octave-image",
+      "pack": "science",
+      "core": false,
+      "label": "Octave Image",
+      "popularity": {
+        "rank": 76161,
+        "installed": 336,
+        "votes": 1
+      }
+    },
+    {
+      "name": "octave-signal",
+      "pack": "science",
+      "core": false,
+      "label": "Octave Signal",
+      "popularity": {
+        "rank": 192571,
+        "installed": 530,
+        "votes": 0
+      }
+    },
+    {
+      "name": "r-base",
+      "pack": "science",
+      "core": false,
+      "label": "R Base",
+      "popularity": {
+        "rank": 18121,
+        "installed": 4337,
+        "votes": 50
+      }
+    },
+    {
+      "name": "r-cran-ggplot2",
+      "pack": "science",
+      "core": false,
+      "label": "R Cran Ggplot2",
+      "popularity": {
+        "rank": 8534,
+        "installed": 1789,
+        "votes": 376
+      }
+    },
+    {
+      "name": "r-cran-dplyr",
+      "pack": "science",
+      "core": false,
+      "label": "R Cran Dplyr",
+      "popularity": {
+        "rank": 8780,
+        "installed": 1742,
+        "votes": 348
+      }
+    },
+    {
+      "name": "gnuplot",
+      "pack": "science",
+      "core": false,
+      "label": "Gnuplot",
+      "popularity": {
+        "rank": 12269,
+        "installed": 8436,
+        "votes": 149
+      }
+    },
+    {
+      "name": "python3-numpy",
+      "pack": "science",
+      "core": false,
+      "label": "Python3 Numpy",
+      "popularity": {
+        "rank": 1548,
+        "installed": 51175,
+        "votes": 20836
+      }
+    },
+    {
+      "name": "python3-scipy",
+      "pack": "science",
+      "core": false,
+      "label": "Python3 Scipy",
+      "popularity": {
+        "rank": 3754,
+        "installed": 30156,
+        "votes": 3229
+      }
+    },
+    {
+      "name": "python3-matplotlib",
+      "pack": "science",
+      "core": false,
+      "label": "Python3 Matplotlib",
+      "popularity": {
+        "rank": 2145,
+        "installed": 29933,
+        "votes": 11201
+      }
+    },
+    {
+      "name": "python3-sympy",
+      "pack": "science",
+      "core": false,
+      "label": "Python3 Sympy",
+      "popularity": {
+        "rank": 2193,
+        "installed": 29402,
+        "votes": 10601
+      }
+    },
+    {
+      "name": "maxima",
+      "pack": "science",
+      "core": false,
+      "label": "Maxima",
+      "popularity": {
+        "rank": 10883,
+        "installed": 1622,
+        "votes": 195
+      }
+    },
+    {
+      "name": "wxmaxima",
+      "pack": "science",
+      "core": false,
+      "label": "Wxmaxima",
+      "popularity": {
+        "rank": 14047,
+        "installed": 936,
+        "votes": 107
+      }
+    },
+    {
+      "name": "qgis",
+      "pack": "science",
+      "core": false,
+      "label": "Qgis",
+      "popularity": {
+        "rank": 8305,
+        "installed": 1875,
+        "votes": 405
+      }
+    },
+    {
+      "name": "octave",
+      "pack": "science",
+      "core": false,
+      "label": "Octave",
+      "popularity": {
+        "rank": 6949,
+        "installed": 4350,
+        "votes": 654
+      }
+    },
+    {
+      "name": "octave-control",
+      "pack": "science",
+      "core": false,
+      "label": "Octave Control",
+      "popularity": {
+        "rank": 192500,
+        "installed": 666,
+        "votes": 0
+      }
+    },
+    {
+      "name": "aisleriot",
+      "pack": "games",
+      "core": false,
+      "label": "Aisleriot",
+      "popularity": {
+        "rank": 4760,
+        "installed": 38173,
+        "votes": 1839
+      }
+    },
+    {
+      "name": "gnome-mahjongg",
+      "pack": "games",
+      "core": false,
+      "label": "Gnome Mahjongg",
+      "popularity": {
+        "rank": 5718,
+        "installed": 38357,
+        "votes": 1117
+      }
+    },
+    {
+      "name": "gnome-mines",
+      "pack": "games",
+      "core": false,
+      "label": "Gnome Mines",
+      "popularity": {
+        "rank": 6477,
+        "installed": 38022,
+        "votes": 790
+      }
+    },
+    {
+      "name": "gnome-sudoku",
+      "pack": "games",
+      "core": false,
+      "label": "Gnome Sudoku",
+      "popularity": {
+        "rank": 6628,
+        "installed": 38304,
+        "votes": 732
+      }
+    },
+    {
+      "name": "gnome-chess",
+      "pack": "games",
+      "core": false,
+      "label": "Gnome Chess",
+      "popularity": {
+        "rank": 6466,
+        "installed": 38035,
+        "votes": 792
+      }
+    },
+    {
+      "name": "gnome-klotski",
+      "pack": "games",
+      "core": false,
+      "label": "Gnome Klotski",
+      "popularity": {
+        "rank": 7806,
+        "installed": 37326,
+        "votes": 476
+      }
+    },
+    {
+      "name": "gnome-nibbles",
+      "pack": "games",
+      "core": false,
+      "label": "Gnome Nibbles",
+      "popularity": {
+        "rank": 6919,
+        "installed": 37430,
+        "votes": 661
+      }
+    },
+    {
+      "name": "gnome-robots",
+      "pack": "games",
+      "core": false,
+      "label": "Gnome Robots",
+      "popularity": {
+        "rank": 7447,
+        "installed": 37484,
+        "votes": 543
+      }
+    },
+    {
+      "name": "gnome-taquin",
+      "pack": "games",
+      "core": false,
+      "label": "Gnome Taquin",
+      "popularity": {
+        "rank": 7893,
+        "installed": 37006,
+        "votes": 464
+      }
+    },
+    {
+      "name": "gnome-tetravex",
+      "pack": "games",
+      "core": false,
+      "label": "Gnome Tetravex",
+      "popularity": {
+        "rank": 7514,
+        "installed": 37595,
+        "votes": 532
+      }
+    },
+    {
+      "name": "gnome-2048",
+      "pack": "games",
+      "core": false,
+      "label": "Gnome 2048",
+      "popularity": {
+        "rank": 6586,
+        "installed": 34326,
+        "votes": 745
+      }
+    },
+    {
+      "name": "supertuxkart",
+      "pack": "games",
+      "core": false,
+      "label": "Supertuxkart",
+      "popularity": {
+        "rank": 9277,
+        "installed": 2552,
+        "votes": 297
+      }
+    },
+    {
+      "name": "wesnoth",
+      "pack": "games",
+      "core": false,
+      "label": "Wesnoth",
+      "popularity": {
+        "rank": 220884,
+        "installed": 782,
+        "votes": 0
+      }
+    },
+    {
+      "name": "nmap",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "nmap",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "wireshark",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "wireshark",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "tshark",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "tshark",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "tcpdump",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "tcpdump",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "yara",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "yara",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "binwalk",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "binwalk",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "sleuthkit",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "sleuthkit",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "ffuf",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "ffuf",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "gobuster",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "gobuster",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "bind9-dnsutils",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "dnsutils",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "whois",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "whois",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "netcat-openbsd",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "netcat-openbsd",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "lynis",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "lynis",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "auditd",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "auditd",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "fd-find",
+      "pack": "development",
+      "core": false,
+      "label": "fd-find",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "ripgrep",
+      "pack": "development",
+      "core": false,
+      "label": "ripgrep",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "fzf",
+      "pack": "development",
+      "core": false,
+      "label": "fzf",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "bat",
+      "pack": "development",
+      "core": false,
+      "label": "bat",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "neovim",
+      "pack": "development",
+      "core": false,
+      "label": "neovim",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "jq",
+      "pack": "development",
+      "core": false,
+      "label": "jq",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "git-lfs",
+      "pack": "development",
+      "core": false,
+      "label": "git-lfs",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "btop",
+      "pack": "development",
+      "core": false,
+      "label": "btop",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "pipx",
+      "pack": "development",
+      "core": false,
+      "label": "pipx",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "just",
+      "pack": "development",
+      "core": false,
+      "label": "just",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "zoxide",
+      "pack": "development",
+      "core": false,
+      "label": "zoxide",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "suricata",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "suricata",
+      "selected_for": "2026-10-05 security/developer refresh"
+    },
+    {
+      "name": "luanti",
+      "pack": "games",
+      "core": false,
+      "label": "Luanti",
+      "popularity": null
+    },
+    {
+      "name": "luanti-game-minetest",
+      "pack": "games",
+      "core": false,
+      "label": "Minetest Game for Luanti (offline)",
+      "popularity": null
+    },
+    {
+      "name": "bettercap",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "bettercap",
+      "selected_for": "2026-10-12 APP_PAYLOAD_APPROVAL_R1 BASE re-seal"
+    },
+    {
+      "name": "hashcat",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "hashcat",
+      "selected_for": "2026-10-12 APP_PAYLOAD_APPROVAL_R1 BASE re-seal"
+    },
+    {
+      "name": "john",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "john",
+      "selected_for": "2026-10-12 APP_PAYLOAD_APPROVAL_R1 BASE re-seal"
+    },
+    {
+      "name": "john-data",
+      "pack": "cybersecurity",
+      "core": false,
+      "label": "john-data",
+      "selected_for": "2026-10-12 APP_PAYLOAD_APPROVAL_R1 BASE re-seal"
+    },
+    {
+      "name": "cockpit",
+      "pack": "system",
+      "core": false,
+      "label": "cockpit",
+      "selected_for": "2026-10-12 APP_PAYLOAD_APPROVAL_R1 BASE re-seal"
+    },
+    {
+      "name": "restic",
+      "pack": "system",
+      "core": false,
+      "label": "restic",
+      "selected_for": "2026-10-12 APP_PAYLOAD_APPROVAL_R1 BASE re-seal"
+    },
+    {
+      "name": "git-cola",
+      "pack": "development",
+      "core": false,
+      "label": "Git Cola — Git GUI and history",
+      "popularity": null
+    },
+    {
+      "name": "remmina-plugin-rdp",
+      "pack": "internet",
+      "core": false,
+      "label": "Remmina RDP support",
+      "popularity": null
+    },
+    {
+      "name": "remmina-plugin-vnc",
+      "pack": "internet",
+      "core": false,
+      "label": "Remmina VNC support",
+      "popularity": null
+    },
+    {
+      "name": "remmina-plugin-secret",
+      "pack": "internet",
+      "core": false,
+      "label": "Remmina secure keyring support",
+      "popularity": null
+    }
+  ],
+  "maintenance": {
+    "base": "Debian trixie and trixie-security refreshed at build",
+    "backports": "Explicitly selected maintained trixie-backports only",
+    "publisher_tools": "uv, Ruff, Nuclei and Trivy in versioned Herizon tool packages",
+    "version_evidence": "packages.tsv, app-pack-versions.tsv and upstream-releases.json accompany each candidate"
+  },
+  "curation": {
+    "approved_date": "2026-10-14",
+    "policy": "Focused removal of overlapping GUI apps; preserve all ten optional packs and development, security, science, accessibility and system coverage.",
+    "removed_selections": [
+      "abiword",
+      "atril",
+      "cheese",
+      "clementine",
+      "evolution",
+      "gnumeric",
+      "hexchat",
+      "mypaint",
+      "parole",
+      "pitivi",
+      "quodlibet",
+      "rhythmbox",
+      "simplescreenrecorder",
+      "sound-juicer",
+      "transmission-gtk"
+    ],
+    "transitional_replacement": {
+      "minetest": [
+        "luanti",
+        "luanti-game-minetest"
+      ]
+    },
+    "launch_acceptance": "PENDING_C_IMAGE_AND_VM",
+    "restored_original_omissions": [
+      "bettercap",
+      "cockpit",
+      "hashcat",
+      "john",
+      "john-data",
+      "restic"
+    ],
+    "parity_reference": "Verified original integrated-r4 ISO A; approved overlap cleanup retained.",
+    "free_app_consolidation": {
+      "user_direction": "2026-10-14: reduce genuine pack redundancy, prefer free active projects, check GitHub by category; preserve whole-OS capability parity.",
+      "removed": [
+        "aria2",
+        "debfoster",
+        "emacs-nox",
+        "git-gui",
+        "gitk",
+        "mpv",
+        "shotcut",
+        "vim"
+      ],
+      "added": [
+        "git-cola",
+        "remmina-plugin-rdp",
+        "remmina-plugin-vnc",
+        "remmina-plugin-secret"
+      ],
+      "coverage": {
+        "shotcut": "Kdenlive video editing",
+        "mpv": "VLC general playback; Strawberry music library retained",
+        "aria2": "curl/wget/Firefox downloads and qBittorrent torrents",
+        "debfoster": "APT/Synaptic dependency maintenance",
+        "vim": "Neovim terminal editing; Geany development GUI and Mousepad simple editor",
+        "emacs-nox": "Neovim/Geany editor roles",
+        "git-gui": "Git Cola GUI",
+        "gitk": "Git Cola Git DAG history"
+      },
+      "required_explicit_selections_kept": [
+        "openssh-client",
+        "freerdp3-x11",
+        "curl",
+        "gcc",
+        "g++",
+        "make",
+        "rustc"
+      ],
+      "reason_kept": "Protocol/sidecar pinned-archive contracts and explicit development tools are capabilities/dependencies, not redundant desktop apps.",
+      "large_game": "0 A.D. retained pending explicit user preference; 1.39GB data is a real optional size lever, not silently removed.",
+      "sources": [
+        "https://github.com/git-cola/git-cola",
+        "https://github.com/git-cola/git-cola/releases",
+        "https://packages.debian.org/trixie/git-cola",
+        "https://github.com/FreeRDP/Remmina/blob/master/README.md",
+        "https://packages.debian.org/trixie/remmina-plugin-secret"
+      ],
+      "research": [
+        "candidate-c/research/creative-media-office/pack-review.json",
+        "candidate-c/research/internet-system-development/RECOMMENDATIONS.json",
+        "candidate-c/research/accessibility-science-games-cyber/pack-research.json"
+      ],
+      "cache_acceptance": "PENDING_FINAL_SIGNED_CACHE; upstream latest is distinct from shipped signed Debian version"
+    }
+  },
+  "download_only": [
+    {
+      "name": "0ad",
+      "label": "0 A.D.",
+      "pack": "games",
+      "requires_internet": true,
+      "reason": "User-approved large offline game download-only change; launcher asks before signed APT network/install.",
+      "game_data_archive_bytes_reference": 1389812248,
+      "launcher": "herizon-0ad-download.desktop"
+    }
+  ],
+  "vnext": {
+    "schema_version": 1,
+    "tiers": [
+      "debian",
+      "flatpak",
+      "upstream",
+      "fetch"
+    ],
+    "roles": [
+      "application",
+      "dependency"
+    ],
+    "essential_desktop": {
+      "label": "Herizon Essential Desktop",
+      "applications": [
+        "libreoffice-writer",
+        "libreoffice-calc",
+        "libreoffice-impress",
+        "libreoffice-draw",
+        "libreoffice-math",
+        "pdf-arranger",
+        "keepassxc",
+        "vlc",
+        "qalculate",
+        "deja-dup",
+        "restic",
+        "flatpak",
+        "xdg-desktop-portal",
+        "xdg-desktop-portal-gtk",
+        "screensaver-lock"
+      ],
+      "accessibility_baseline": [
+        "orca",
+        "at-spi2-core",
+        "speech-dispatcher",
+        "espeak-ng",
+        "onboard",
+        "fonts-noto-core",
+        "fonts-noto-color-emoji",
+        "fonts-opendyslexic"
+      ],
+      "explicitly_not_installed": [
+        "blender",
+        "gimp",
+        "inkscape",
+        "krita",
+        "darktable",
+        "obs-studio",
+        "kdenlive",
+        "audacity",
+        "ardour",
+        "scribus",
+        "freecad",
+        "openscad",
+        "meshlab",
+        "fontforge",
+        "gcc",
+        "g++",
+        "make",
+        "rustc",
+        "cargo",
+        "golang-go",
+        "default-jdk",
+        "nodejs",
+        "npm",
+        "chromium",
+        "cockpit",
+        "timeshift",
+        "pidgin",
+        "tigervnc-viewer",
+        "dia",
+        "geany",
+        "asunder",
+        "brasero",
+        "supertuxkart",
+        "wesnoth",
+        "luanti",
+        "gnome-mines",
+        "festival",
+        "maliit-keyboard",
+        "yasr",
+        "magnus",
+        "bleachbit",
+        "synaptic",
+        "gdebi",
+        "qbittorrent",
+        "filezilla",
+        "strawberry",
+        "0ad"
+      ],
+      "screen_lock_requirement": "A normal manual screen-lock component is required; disabling the display timeout must not disable manual locking.",
+      "preserved_core": "Retains Xfce/Thunar/Firefox ESR/Xfce Terminal and the 29 installed base selections."
+    },
+    "applications": [
+      {
+        "id": "libreoffice-writer",
+        "label": "LibreOffice Writer",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "libreoffice-writer"
+      },
+      {
+        "id": "libreoffice-calc",
+        "label": "LibreOffice Calc",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "libreoffice-calc"
+      },
+      {
+        "id": "libreoffice-impress",
+        "label": "LibreOffice Impress",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "libreoffice-impress"
+      },
+      {
+        "id": "libreoffice-draw",
+        "label": "LibreOffice Draw",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "libreoffice-draw"
+      },
+      {
+        "id": "libreoffice-math",
+        "label": "LibreOffice Math",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "libreoffice-math"
+      },
+      {
+        "id": "vlc",
+        "label": "VLC media player",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "vlc"
+      },
+      {
+        "id": "deja-dup",
+        "label": "Déjà Dup backup",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "deja-dup"
+      },
+      {
+        "id": "restic",
+        "label": "restic",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "restic"
+      },
+      {
+        "id": "orca",
+        "label": "Orca screen reader",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "orca"
+      },
+      {
+        "id": "onboard",
+        "label": "Onboard on-screen keyboard",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "onboard"
+      },
+      {
+        "id": "espeak-ng",
+        "label": "eSpeak NG",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "espeak-ng"
+      },
+      {
+        "id": "speech-dispatcher",
+        "label": "Speech Dispatcher",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "speech-dispatcher"
+      },
+      {
+        "id": "at-spi2-core",
+        "label": "AT-SPI2",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "at-spi2-core"
+      },
+      {
+        "id": "fonts-noto-core",
+        "label": "Noto Core fonts",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "fonts-noto-core"
+      },
+      {
+        "id": "fonts-noto-color-emoji",
+        "label": "Noto Color Emoji",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "fonts-noto-color-emoji"
+      },
+      {
+        "id": "fonts-opendyslexic",
+        "label": "OpenDyslexic",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "fonts-opendyslexic"
+      },
+      {
+        "id": "keepassxc",
+        "label": "keepassxc",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "keepassxc",
+        "prerequisite_reason": "'keepassxc' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "qalculate",
+        "label": "Qalculate!",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "qalculate-gtk",
+        "prerequisite_reason": "'qalculate-gtk' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "pdf-arranger",
+        "label": "PDF Arranger",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "pdfarranger",
+        "prerequisite_reason": "'pdfarranger' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "flatpak",
+        "label": "Flatpak",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "flatpak",
+        "prerequisite_reason": "'flatpak' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "xdg-desktop-portal",
+        "label": "XDG desktop portal",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "xdg-desktop-portal",
+        "prerequisite_reason": "'xdg-desktop-portal' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "xdg-desktop-portal-gtk",
+        "label": "XDG portal (GTK)",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "xdg-desktop-portal-gtk",
+        "prerequisite_reason": "'xdg-desktop-portal-gtk' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "screensaver-lock",
+        "label": "Xfce Screensaver (manual lock)",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "xfce4-screensaver",
+        "prerequisite_reason": "'xfce4-screensaver' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "hunspell-en-us",
+        "label": "American English spellcheck",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "hunspell-en-us"
+      },
+      {
+        "id": "evince",
+        "label": "Evince document viewer",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "evince"
+      },
+      {
+        "id": "zotero",
+        "label": "zotero",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "zotero",
+        "prerequisite_reason": "'zotero' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "joplin",
+        "label": "Joplin notes",
+        "role": "application",
+        "tiers": [
+          "flatpak"
+        ],
+        "install_status": "verification-required",
+        "closure_state": "unknown",
+        "closure_bytes": null
+      },
+      {
+        "id": "ocrmypdf",
+        "label": "ocrmypdf",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "ocrmypdf",
+        "prerequisite_reason": "'ocrmypdf' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "xournalpp",
+        "label": "xournalpp",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "xournalpp",
+        "prerequisite_reason": "'xournalpp' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "quarto",
+        "label": "quarto",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "quarto",
+        "prerequisite_reason": "'quarto' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "texstudio",
+        "label": "texstudio",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "texstudio",
+        "prerequisite_reason": "'texstudio' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "calibre",
+        "label": "calibre",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "calibre",
+        "prerequisite_reason": "'calibre' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "drawio-desktop",
+        "label": "draw.io Desktop",
+        "role": "application",
+        "tiers": [
+          "upstream"
+        ],
+        "install_status": "verification-required",
+        "closure_state": "unknown",
+        "closure_bytes": null
+      },
+      {
+        "id": "gnucash",
+        "label": "gnucash",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "gnucash",
+        "prerequisite_reason": "'gnucash' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "git",
+        "label": "git",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "git"
+      },
+      {
+        "id": "build-essential",
+        "label": "build tools",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "build-essential"
+      },
+      {
+        "id": "cmake",
+        "label": "cmake",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "cmake"
+      },
+      {
+        "id": "meson",
+        "label": "meson",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "meson"
+      },
+      {
+        "id": "ninja-build",
+        "label": "ninja-build",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "ninja-build"
+      },
+      {
+        "id": "gdb",
+        "label": "gdb",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "gdb"
+      },
+      {
+        "id": "valgrind",
+        "label": "valgrind",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "valgrind"
+      },
+      {
+        "id": "strace",
+        "label": "strace",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "strace"
+      },
+      {
+        "id": "ripgrep",
+        "label": "ripgrep",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "ripgrep"
+      },
+      {
+        "id": "fd-find",
+        "label": "fd-find",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "fd-find"
+      },
+      {
+        "id": "fzf",
+        "label": "fzf",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "fzf"
+      },
+      {
+        "id": "bat",
+        "label": "bat",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "bat"
+      },
+      {
+        "id": "jq",
+        "label": "jq",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "jq"
+      },
+      {
+        "id": "shellcheck",
+        "label": "shellcheck",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "shellcheck"
+      },
+      {
+        "id": "just",
+        "label": "just",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "just"
+      },
+      {
+        "id": "zoxide",
+        "label": "zoxide",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "zoxide"
+      },
+      {
+        "id": "lazygit",
+        "label": "lazygit",
+        "role": "application",
+        "tiers": [
+          "fetch"
+        ],
+        "install_status": "verification-required",
+        "closure_state": "unknown",
+        "closure_bytes": null
+      },
+      {
+        "id": "podman",
+        "label": "podman",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "podman",
+        "prerequisite_reason": "trixie repo package deferred to signed-repo apt on size (~200MB); see fetch repo_deferred"
+      },
+      {
+        "id": "distrobox",
+        "label": "distrobox",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "distrobox",
+        "prerequisite_reason": "'distrobox' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "python3-system",
+        "label": "Python 3 (system)",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "python3"
+      },
+      {
+        "id": "python3-venv",
+        "label": "venv",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "python3-venv"
+      },
+      {
+        "id": "python3-pip",
+        "label": "pip",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "python3-pip"
+      },
+      {
+        "id": "uv",
+        "label": "uv",
+        "role": "application",
+        "tiers": [
+          "fetch"
+        ],
+        "install_status": "verification-required",
+        "closure_state": "unknown",
+        "closure_bytes": null
+      },
+      {
+        "id": "mise",
+        "label": "mise",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "mise",
+        "prerequisite_reason": "not a Debian trixie package; upstream build tool for tool versions"
+      },
+      {
+        "id": "nodejs",
+        "label": "nodejs",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "nodejs"
+      },
+      {
+        "id": "npm",
+        "label": "npm",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "npm"
+      },
+      {
+        "id": "rustc",
+        "label": "rustc",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "rustc"
+      },
+      {
+        "id": "cargo",
+        "label": "cargo",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "cargo"
+      },
+      {
+        "id": "golang-go",
+        "label": "golang-go",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "golang-go"
+      },
+      {
+        "id": "default-jdk",
+        "label": "default-jdk",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "default-jdk"
+      },
+      {
+        "id": "vscodium",
+        "label": "VSCodium",
+        "role": "application",
+        "tiers": [
+          "fetch"
+        ],
+        "install_status": "verification-required",
+        "closure_state": "unknown",
+        "closure_bytes": null
+      },
+      {
+        "id": "neovim",
+        "label": "Neovim",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "neovim"
+      },
+      {
+        "id": "zed",
+        "label": "Zed",
+        "role": "application",
+        "tiers": [
+          "upstream"
+        ],
+        "install_status": "verification-required",
+        "closure_state": "unknown",
+        "closure_bytes": null
+      },
+      {
+        "id": "geany",
+        "label": "Geany",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "geany"
+      },
+      {
+        "id": "ollama",
+        "label": "Ollama",
+        "role": "application",
+        "tiers": [
+          "upstream"
+        ],
+        "install_status": "verification-required",
+        "closure_state": "unknown",
+        "closure_bytes": null
+      },
+      {
+        "id": "opencode",
+        "label": "OpenCode",
+        "role": "application",
+        "tiers": [
+          "upstream"
+        ],
+        "install_status": "verification-required",
+        "closure_state": "unknown",
+        "closure_bytes": null
+      },
+      {
+        "id": "aider",
+        "label": "aider",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "aider",
+        "prerequisite_reason": "install under a pinned venv/uv from PyPI (Apache-2.0); not a trixie binary"
+      },
+      {
+        "id": "gimp",
+        "label": "gimp",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "gimp"
+      },
+      {
+        "id": "inkscape",
+        "label": "inkscape",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "inkscape"
+      },
+      {
+        "id": "krita",
+        "label": "krita",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "krita"
+      },
+      {
+        "id": "darktable",
+        "label": "darktable",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "darktable"
+      },
+      {
+        "id": "shotwell",
+        "label": "shotwell",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "shotwell"
+      },
+      {
+        "id": "scribus",
+        "label": "scribus",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "scribus"
+      },
+      {
+        "id": "font-manager",
+        "label": "font-manager",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "font-manager"
+      },
+      {
+        "id": "fontforge",
+        "label": "fontforge",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "fontforge"
+      },
+      {
+        "id": "gcolor3",
+        "label": "gcolor3",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "gcolor3"
+      },
+      {
+        "id": "kdenlive",
+        "label": "kdenlive",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "kdenlive"
+      },
+      {
+        "id": "obs-studio",
+        "label": "obs-studio",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "obs-studio"
+      },
+      {
+        "id": "ffmpeg",
+        "label": "FFmpeg",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "ffmpeg"
+      },
+      {
+        "id": "handbrake",
+        "label": "handbrake",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "handbrake"
+      },
+      {
+        "id": "handbrake-cli",
+        "label": "HandBrake CLI",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "handbrake-cli"
+      },
+      {
+        "id": "imagemagick",
+        "label": "ImageMagick",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "imagemagick"
+      },
+      {
+        "id": "audacity",
+        "label": "audacity",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "audacity"
+      },
+      {
+        "id": "ardour",
+        "label": "ardour",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "ardour"
+      },
+      {
+        "id": "musique",
+        "label": "MuseScore",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "musiques",
+        "prerequisite_reason": "'musiques' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "strawberry",
+        "label": "strawberry",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "strawberry"
+      },
+      {
+        "id": "playerctl",
+        "label": "playerctl",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "playerctl"
+      },
+      {
+        "id": "freecad",
+        "label": "freecad",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "freecad"
+      },
+      {
+        "id": "openscad",
+        "label": "openscad",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "openscad"
+      },
+      {
+        "id": "meshlab",
+        "label": "meshlab",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "meshlab"
+      },
+      {
+        "id": "blender",
+        "label": "blender",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "blender"
+      },
+      {
+        "id": "kicad",
+        "label": "kicad",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "kicad",
+        "prerequisite_reason": "'kicad' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "arduino-ide",
+        "label": "Arduino IDE 2.x",
+        "role": "application",
+        "tiers": [
+          "upstream"
+        ],
+        "install_status": "verification-required",
+        "closure_state": "unknown",
+        "closure_bytes": null
+      },
+      {
+        "id": "platformio",
+        "label": "platformio-core",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "platformio-core",
+        "prerequisite_reason": "install under a pinned venv/uv; not a trixie binary"
+      },
+      {
+        "id": "prusaslicer",
+        "label": "prusa-slicer",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "prusa-slicer",
+        "prerequisite_reason": "'prusa-slicer' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "cura",
+        "label": "cura",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "cura",
+        "prerequisite_reason": "'cura' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "ifcopenshell",
+        "label": "IfcOpenShell",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "python3-ifcopenshell",
+        "prerequisite_reason": "'python3-ifcopenshell' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "bonsai",
+        "label": "Bonsai (Blender IFC)",
+        "role": "application",
+        "tiers": [
+          "upstream"
+        ],
+        "install_status": "verification-required",
+        "closure_state": "unknown",
+        "closure_bytes": null
+      },
+      {
+        "id": "sqlite3",
+        "label": "sqlite3",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "sqlite3"
+      },
+      {
+        "id": "jupyterlab",
+        "label": "jupyterlab",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "jupyterlab",
+        "prerequisite_reason": "'jupyterlab' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "duckdb",
+        "label": "duckdb",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "duckdb",
+        "prerequisite_reason": "'duckdb' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "dbeaver",
+        "label": "DBeaver Community",
+        "role": "application",
+        "tiers": [
+          "upstream"
+        ],
+        "install_status": "verification-required",
+        "closure_state": "unknown",
+        "closure_bytes": null
+      },
+      {
+        "id": "rstudio",
+        "label": "rstudio",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "rstudio",
+        "prerequisite_reason": "'rstudio' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "python3-pandas",
+        "label": "pandas",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "python3-pandas",
+        "prerequisite_reason": "'python3-pandas' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "python3-sklearn",
+        "label": "scikit-learn",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "python3-sklearn",
+        "prerequisite_reason": "'python3-sklearn' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "postgresql",
+        "label": "PostgreSQL",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "postgresql",
+        "prerequisite_reason": "'postgresql' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "mariadb",
+        "label": "MariaDB",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "mariadb-server",
+        "prerequisite_reason": "'mariadb-server' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "octave",
+        "label": "octave",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "octave"
+      },
+      {
+        "id": "octave-control",
+        "label": "Octave control",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "octave-control"
+      },
+      {
+        "id": "octave-signal",
+        "label": "Octave signal",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "octave-signal"
+      },
+      {
+        "id": "maxima",
+        "label": "maxima",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "maxima"
+      },
+      {
+        "id": "wxmaxima",
+        "label": "wxmaxima",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "wxmaxima"
+      },
+      {
+        "id": "r-base",
+        "label": "r-base",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "r-base"
+      },
+      {
+        "id": "python3-numpy",
+        "label": "NumPy",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "python3-numpy"
+      },
+      {
+        "id": "python3-scipy",
+        "label": "SciPy",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "python3-scipy"
+      },
+      {
+        "id": "python3-matplotlib",
+        "label": "Matplotlib",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "python3-matplotlib"
+      },
+      {
+        "id": "python3-sympy",
+        "label": "SymPy",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "python3-sympy"
+      },
+      {
+        "id": "gnuplot",
+        "label": "gnuplot",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "gnuplot"
+      },
+      {
+        "id": "qgis",
+        "label": "qgis",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "qgis"
+      },
+      {
+        "id": "gdal",
+        "label": "GDAL",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "gdal-bin",
+        "prerequisite_reason": "'gdal-bin' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "proj",
+        "label": "PROJ",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "proj-bin",
+        "prerequisite_reason": "'proj-bin' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "cockpit",
+        "label": "cockpit",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "cockpit"
+      },
+      {
+        "id": "ansible",
+        "label": "ansible",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "ansible",
+        "prerequisite_reason": "'ansible' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "opentofu",
+        "label": "opentofu",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "opentofu",
+        "prerequisite_reason": "'opentofu' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "k9s",
+        "label": "k9s",
+        "role": "application",
+        "tiers": [
+          "upstream"
+        ],
+        "install_status": "verification-required",
+        "closure_state": "unknown",
+        "closure_bytes": null
+      },
+      {
+        "id": "rclone",
+        "label": "rclone",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "rclone",
+        "prerequisite_reason": "'rclone' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "btop",
+        "label": "btop",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "btop"
+      },
+      {
+        "id": "ncdu",
+        "label": "ncdu",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "ncdu"
+      },
+      {
+        "id": "openssh-client",
+        "label": "openssh-client",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "openssh-client"
+      },
+      {
+        "id": "remmina",
+        "label": "remmina",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "remmina"
+      },
+      {
+        "id": "remmina-plugin-rdp",
+        "label": "Remmina RDP",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "remmina-plugin-rdp"
+      },
+      {
+        "id": "remmina-plugin-vnc",
+        "label": "Remmina VNC",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "remmina-plugin-vnc"
+      },
+      {
+        "id": "wireguard-tools",
+        "label": "wireguard-tools",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "wireguard-tools"
+      },
+      {
+        "id": "openvpn",
+        "label": "openvpn",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "openvpn"
+      },
+      {
+        "id": "freerdp3-x11",
+        "label": "freerdp3-x11",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "freerdp3-x11"
+      },
+      {
+        "id": "nheko",
+        "label": "nheko",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "nheko"
+      },
+      {
+        "id": "thunderbird",
+        "label": "thunderbird",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "thunderbird"
+      },
+      {
+        "id": "tailscale",
+        "label": "termius/tailscale vendor integration (accepted record, separate owner)",
+        "role": "application",
+        "tiers": [
+          "fetch"
+        ],
+        "install_status": "reference-only",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "owner": "termius/tailscale vendor integration (accepted record, separate owner)"
+      },
+      {
+        "id": "termius",
+        "label": "termius/tailscale vendor integration (accepted record, separate owner)",
+        "role": "application",
+        "tiers": [
+          "fetch"
+        ],
+        "install_status": "reference-only",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "owner": "termius/tailscale vendor integration (accepted record, separate owner)"
+      },
+      {
+        "id": "auditd",
+        "label": "auditd",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "auditd"
+      },
+      {
+        "id": "lynis",
+        "label": "lynis",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "lynis"
+      },
+      {
+        "id": "nmap",
+        "label": "nmap",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "nmap"
+      },
+      {
+        "id": "wireshark",
+        "label": "wireshark",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "wireshark"
+      },
+      {
+        "id": "tshark",
+        "label": "tshark",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "tshark"
+      },
+      {
+        "id": "tcpdump",
+        "label": "tcpdump",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "tcpdump"
+      },
+      {
+        "id": "suricata",
+        "label": "suricata",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "suricata"
+      },
+      {
+        "id": "yara",
+        "label": "yara",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "yara"
+      },
+      {
+        "id": "bind9-dnsutils",
+        "label": "DNS utilities",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "bind9-dnsutils"
+      },
+      {
+        "id": "owasp-zap",
+        "label": "zap",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "zap",
+        "prerequisite_reason": "upstream/Flatpak web scanner; hash/closure unverified offline"
+      },
+      {
+        "id": "semgrep",
+        "label": "semgrep",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "semgrep",
+        "prerequisite_reason": "'semgrep' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "trivy",
+        "label": "trivy",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "trivy",
+        "prerequisite_reason": "'trivy' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "syft",
+        "label": "syft",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "syft",
+        "prerequisite_reason": "'syft' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "grype",
+        "label": "grype",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "grype",
+        "prerequisite_reason": "'grype' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "volatility3",
+        "label": "Volatility 3",
+        "role": "application",
+        "tiers": [
+          "fetch"
+        ],
+        "install_status": "verification-required",
+        "closure_state": "unknown",
+        "closure_bytes": null
+      },
+      {
+        "id": "ghidra",
+        "label": "Ghidra",
+        "role": "application",
+        "tiers": [
+          "fetch"
+        ],
+        "install_status": "verification-required",
+        "closure_state": "unknown",
+        "closure_bytes": null
+      },
+      {
+        "id": "sleuthkit",
+        "label": "sleuthkit",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "sleuthkit"
+      },
+      {
+        "id": "binwalk",
+        "label": "binwalk",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "binwalk"
+      },
+      {
+        "id": "bettercap",
+        "label": "bettercap",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "bettercap"
+      },
+      {
+        "id": "ffuf",
+        "label": "ffuf",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "ffuf"
+      },
+      {
+        "id": "gobuster",
+        "label": "gobuster",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "gobuster"
+      },
+      {
+        "id": "hashcat",
+        "label": "hashcat",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "hashcat"
+      },
+      {
+        "id": "john",
+        "label": "john",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "john"
+      },
+      {
+        "id": "john-data",
+        "label": "John data",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "john-data"
+      },
+      {
+        "id": "netcat-openbsd",
+        "label": "netcat-openbsd",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "netcat-openbsd"
+      },
+      {
+        "id": "nuclei",
+        "label": "Nuclei",
+        "role": "application",
+        "tiers": [
+          "fetch"
+        ],
+        "install_status": "verification-required",
+        "closure_state": "unknown",
+        "closure_bytes": null
+      },
+      {
+        "id": "marble",
+        "label": "Marble globe",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "marble",
+        "prerequisite_reason": "'marble' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "gbrainy",
+        "label": "gbrainy",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "gbrainy",
+        "prerequisite_reason": "'gbrainy' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "godot",
+        "label": "Godot engine",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "godot3",
+        "prerequisite_reason": "'godot3' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "steam",
+        "label": "Steam",
+        "role": "application",
+        "tiers": [
+          "fetch"
+        ],
+        "install_status": "verification-required",
+        "closure_state": "unknown",
+        "closure_bytes": null
+      },
+      {
+        "id": "lutris",
+        "label": "lutris",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "lutris",
+        "prerequisite_reason": "'lutris' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "heroic",
+        "label": "Heroic Games Launcher",
+        "role": "application",
+        "tiers": [
+          "upstream"
+        ],
+        "install_status": "verification-required",
+        "closure_state": "unknown",
+        "closure_bytes": null
+      },
+      {
+        "id": "mangohud",
+        "label": "mangohud",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "mangohud",
+        "prerequisite_reason": "'mangohud' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "gamescope",
+        "label": "gamescope",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "build-prerequisite",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "gamescope",
+        "prerequisite_reason": "'gamescope' is not in Herizon's current signed frozen offline closure; the build hook must pin it before it can be installed offline"
+      },
+      {
+        "id": "supertuxkart",
+        "label": "supertuxkart",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "supertuxkart"
+      },
+      {
+        "id": "wesnoth",
+        "label": "wesnoth",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "wesnoth"
+      },
+      {
+        "id": "luanti",
+        "label": "luanti",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "luanti"
+      },
+      {
+        "id": "0ad",
+        "label": "0 A.D.",
+        "role": "application",
+        "tiers": [
+          "fetch"
+        ],
+        "install_status": "download-only",
+        "closure_state": "unknown",
+        "closure_bytes": null
+      },
+      {
+        "id": "chromium",
+        "label": "chromium",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "chromium"
+      },
+      {
+        "id": "chromium-l10n",
+        "label": "Chromium language packs",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "chromium-l10n"
+      },
+      {
+        "id": "timeshift",
+        "label": "timeshift",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "timeshift"
+      },
+      {
+        "id": "brasero",
+        "label": "brasero",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "brasero"
+      },
+      {
+        "id": "asunder",
+        "label": "asunder",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "asunder"
+      },
+      {
+        "id": "gcc",
+        "label": "GNU C compiler",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "gcc"
+      },
+      {
+        "id": "g++",
+        "label": "GNU C++ compiler",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "g++"
+      },
+      {
+        "id": "make",
+        "label": "GNU Make",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "make"
+      },
+      {
+        "id": "pkg-config",
+        "label": "pkg-config",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "pkg-config"
+      },
+      {
+        "id": "ltrace",
+        "label": "ltrace",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "ltrace"
+      },
+      {
+        "id": "dia",
+        "label": "Dia diagramming",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "dia"
+      },
+      {
+        "id": "tigervnc-viewer",
+        "label": "TigerVNC viewer",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "tigervnc-viewer"
+      },
+      {
+        "id": "gnome-mines",
+        "label": "GNOME Mines",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "gnome-mines"
+      },
+      {
+        "id": "pidgin",
+        "label": "Pidgin",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "pidgin"
+      },
+      {
+        "id": "speechd-up",
+        "label": "speechd-up",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "speechd-up"
+      },
+      {
+        "id": "festival",
+        "label": "festival",
+        "role": "dependency",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "festival"
+      },
+      {
+        "id": "maliit-keyboard",
+        "label": "maliit-keyboard",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "maliit-keyboard"
+      },
+      {
+        "id": "yasr",
+        "label": "yasr",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "yasr"
+      },
+      {
+        "id": "magnus",
+        "label": "magnus",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "magnus"
+      },
+      {
+        "id": "bleachbit",
+        "label": "bleachbit",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "bleachbit"
+      },
+      {
+        "id": "synaptic",
+        "label": "synaptic",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "synaptic"
+      },
+      {
+        "id": "gdebi",
+        "label": "gdebi",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "gdebi"
+      },
+      {
+        "id": "qbittorrent",
+        "label": "qbittorrent",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "qbittorrent"
+      },
+      {
+        "id": "filezilla",
+        "label": "filezilla",
+        "role": "application",
+        "tiers": [
+          "debian"
+        ],
+        "install_status": "offline-debian",
+        "closure_state": "unknown",
+        "closure_bytes": null,
+        "debian_package": "filezilla"
+      }
+    ],
+    "capabilities": [
+      {
+        "id": "office-productivity",
+        "label": "Office & Productivity",
+        "applications": [
+          "libreoffice-writer",
+          "libreoffice-calc",
+          "libreoffice-impress",
+          "libreoffice-draw",
+          "libreoffice-math",
+          "hunspell-en-us",
+          "evince",
+          "pdf-arranger",
+          "qalculate",
+          "keepassxc",
+          "ocrmypdf",
+          "xournalpp",
+          "calibre"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "knowledge-research",
+        "label": "Knowledge & Research",
+        "applications": [
+          "zotero",
+          "joplin",
+          "quarto",
+          "texstudio",
+          "xournalpp",
+          "ocrmypdf",
+          "drawio-desktop",
+          "gnuplot"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "finance",
+        "label": "Finance & Accounting",
+        "applications": [
+          "gnucash",
+          "libreoffice-calc",
+          "libreoffice-writer"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "developer-core",
+        "label": "Developer Core",
+        "applications": [
+          "git",
+          "build-essential",
+          "cmake",
+          "meson",
+          "ninja-build",
+          "gdb",
+          "valgrind",
+          "strace",
+          "ripgrep",
+          "fd-find",
+          "fzf",
+          "bat",
+          "jq",
+          "shellcheck",
+          "just",
+          "zoxide",
+          "uv",
+          "mise",
+          "lazygit",
+          "podman",
+          "distrobox"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "runtime-python",
+        "label": "Python runtime (system uv workflow)",
+        "applications": [
+          "python3-system",
+          "python3-venv",
+          "python3-pip",
+          "uv"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "runtime-js",
+        "label": "JavaScript/TypeScript runtime",
+        "applications": [
+          "nodejs",
+          "npm"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "runtime-rust",
+        "label": "Rust runtime",
+        "applications": [
+          "rustc",
+          "cargo"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "runtime-go",
+        "label": "Go runtime",
+        "applications": [
+          "golang-go"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "runtime-java",
+        "label": "Java runtime",
+        "applications": [
+          "default-jdk"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "ai-development",
+        "label": "AI Development",
+        "applications": [
+          "ollama",
+          "opencode",
+          "aider",
+          "python3-numpy"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "creative-design",
+        "label": "Creative Design",
+        "applications": [
+          "gimp",
+          "inkscape",
+          "krita",
+          "darktable",
+          "shotwell",
+          "scribus",
+          "font-manager",
+          "fontforge",
+          "gcolor3",
+          "drawio-desktop",
+          "blender"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "video",
+        "label": "Video",
+        "applications": [
+          "kdenlive",
+          "obs-studio",
+          "ffmpeg",
+          "handbrake",
+          "handbrake-cli",
+          "imagemagick"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "audio",
+        "label": "Audio",
+        "applications": [
+          "audacity",
+          "ardour",
+          "musique",
+          "strawberry",
+          "playerctl",
+          "vlc"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "cad-mechanical",
+        "label": "CAD / Mechanical",
+        "applications": [
+          "freecad",
+          "openscad",
+          "meshlab",
+          "blender"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "electronics-embedded",
+        "label": "Electronics / Embedded",
+        "applications": [
+          "kicad",
+          "arduino-ide",
+          "platformio",
+          "git"
+        ],
+        "capabilities": [
+          "runtime-python"
+        ]
+      },
+      {
+        "id": "maker-3d-printing",
+        "label": "Maker / 3D Printing",
+        "applications": [
+          "prusaslicer",
+          "cura",
+          "meshlab",
+          "openscad",
+          "freecad",
+          "blender"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "architecture-bim",
+        "label": "Architecture / BIM",
+        "applications": [
+          "bonsai",
+          "ifcopenshell",
+          "blender",
+          "freecad"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "data-databases",
+        "label": "Data / Databases",
+        "applications": [
+          "jupyterlab",
+          "duckdb",
+          "dbeaver",
+          "rstudio",
+          "python3-pandas",
+          "python3-sklearn",
+          "postgresql",
+          "mariadb",
+          "sqlite3"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "science",
+        "label": "Science",
+        "applications": [
+          "octave",
+          "octave-control",
+          "octave-signal",
+          "maxima",
+          "wxmaxima",
+          "r-base",
+          "python3-numpy",
+          "python3-scipy",
+          "python3-matplotlib",
+          "python3-sympy",
+          "gnuplot"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "gis",
+        "label": "GIS",
+        "applications": [
+          "qgis",
+          "gdal",
+          "proj"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "sysadmin-devops",
+        "label": "Sysadmin / DevOps",
+        "applications": [
+          "cockpit",
+          "podman",
+          "distrobox",
+          "ansible",
+          "opentofu",
+          "k9s",
+          "rclone",
+          "restic",
+          "btop",
+          "ncdu",
+          "openssh-client",
+          "git",
+          "jq",
+          "ripgrep"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "network-remote",
+        "label": "Network / Remote",
+        "applications": [
+          "openssh-client",
+          "remmina",
+          "remmina-plugin-rdp",
+          "remmina-plugin-vnc",
+          "wireguard-tools",
+          "openvpn",
+          "freerdp3-x11",
+          "nheko",
+          "thunderbird",
+          "termius",
+          "tailscale"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "cyber-defense",
+        "label": "Cyber Defense",
+        "applications": [
+          "auditd",
+          "lynis",
+          "nmap",
+          "wireshark",
+          "tshark",
+          "tcpdump",
+          "suricata",
+          "yara",
+          "bind9-dnsutils"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "appsec-supply-chain",
+        "label": "AppSec / Supply Chain",
+        "applications": [
+          "owasp-zap",
+          "semgrep",
+          "trivy",
+          "syft",
+          "grype"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "dfir-re",
+        "label": "DFIR / Reverse Engineering",
+        "applications": [
+          "volatility3",
+          "ghidra",
+          "sleuthkit",
+          "binwalk",
+          "yara",
+          "wireshark",
+          "tshark"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "authorized-sec-testing",
+        "label": "Authorized Security Testing",
+        "applications": [
+          "bettercap",
+          "ffuf",
+          "gobuster",
+          "hashcat",
+          "john",
+          "john-data",
+          "netcat-openbsd",
+          "nmap",
+          "nuclei"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "education",
+        "label": "Education",
+        "applications": [
+          "marble",
+          "gbrainy",
+          "xournalpp",
+          "qalculate",
+          "libreoffice-writer"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "game-development",
+        "label": "Game Development",
+        "applications": [
+          "godot",
+          "blender",
+          "krita",
+          "audacity",
+          "git"
+        ],
+        "capabilities": [
+          "runtime-js"
+        ]
+      },
+      {
+        "id": "gaming-compatibility",
+        "label": "Gaming / Compatibility",
+        "applications": [
+          "steam",
+          "lutris",
+          "heroic",
+          "mangohud",
+          "gamescope",
+          "supertuxkart",
+          "wesnoth",
+          "luanti",
+          "0ad"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "web-compatibility",
+        "label": "Web development / browser compatibility",
+        "applications": [
+          "chromium",
+          "chromium-l10n"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "recovery",
+        "label": "System recovery",
+        "applications": [
+          "timeshift"
+        ],
+        "capabilities": []
+      },
+      {
+        "id": "optical-media-legacy",
+        "label": "Optical media legacy",
+        "applications": [
+          "brasero",
+          "asunder"
+        ],
+        "capabilities": []
+      }
+    ],
+    "professions": [
+      {
+        "id": "legal-paralegal",
+        "label": "Legal / Paralegal",
+        "capabilities": [
+          "office-productivity",
+          "knowledge-research"
+        ],
+        "applications": [],
+        "editor": "vscodium",
+        "editor_alternatives": "editor"
+      },
+      {
+        "id": "office-administrator",
+        "label": "Office / Administrator",
+        "capabilities": [
+          "office-productivity",
+          "finance"
+        ],
+        "applications": [],
+        "editor": "vscodium",
+        "editor_alternatives": "editor"
+      },
+      {
+        "id": "researcher-academic",
+        "label": "Researcher / Academic",
+        "capabilities": [
+          "knowledge-research",
+          "data-databases",
+          "science"
+        ],
+        "applications": [],
+        "editor": "vscodium",
+        "editor_alternatives": "editor"
+      },
+      {
+        "id": "software-developer",
+        "label": "Software Developer",
+        "capabilities": [
+          "developer-core",
+          "runtime-python",
+          "runtime-js",
+          "web-compatibility"
+        ],
+        "applications": [],
+        "editor": "vscodium",
+        "editor_alternatives": "editor"
+      },
+      {
+        "id": "ai-developer",
+        "label": "AI Developer",
+        "capabilities": [
+          "developer-core",
+          "ai-development",
+          "runtime-python",
+          "data-databases"
+        ],
+        "applications": [],
+        "editor": "vscodium",
+        "editor_alternatives": "editor"
+      },
+      {
+        "id": "creative-designer",
+        "label": "Creative Designer",
+        "capabilities": [
+          "creative-design",
+          "video"
+        ],
+        "applications": [],
+        "editor": "vscodium",
+        "editor_alternatives": "editor"
+      },
+      {
+        "id": "video-editor",
+        "label": "Video Editor",
+        "capabilities": [
+          "video",
+          "audio",
+          "creative-design"
+        ],
+        "applications": [],
+        "editor": "vscodium",
+        "editor_alternatives": "editor"
+      },
+      {
+        "id": "audio-engineer",
+        "label": "Audio Engineer",
+        "capabilities": [
+          "audio"
+        ],
+        "applications": [],
+        "editor": "neovim",
+        "editor_alternatives": "editor"
+      },
+      {
+        "id": "mechanical-engineer",
+        "label": "Mechanical Engineer",
+        "capabilities": [
+          "cad-mechanical",
+          "maker-3d-printing",
+          "science"
+        ],
+        "applications": [],
+        "editor": "vscodium",
+        "editor_alternatives": "editor"
+      },
+      {
+        "id": "electronics-engineer",
+        "label": "Electronics / Embedded Engineer",
+        "capabilities": [
+          "electronics-embedded",
+          "maker-3d-printing",
+          "developer-core"
+        ],
+        "applications": [],
+        "editor": "vscodium",
+        "editor_alternatives": "editor"
+      },
+      {
+        "id": "architect",
+        "label": "Architect",
+        "capabilities": [
+          "cad-mechanical",
+          "architecture-bim",
+          "gis",
+          "creative-design"
+        ],
+        "applications": [],
+        "editor": "vscodium",
+        "editor_alternatives": "editor"
+      },
+      {
+        "id": "data-scientist",
+        "label": "Data Scientist",
+        "capabilities": [
+          "data-databases",
+          "science",
+          "runtime-python"
+        ],
+        "applications": [],
+        "editor": "vscodium",
+        "editor_alternatives": "editor"
+      },
+      {
+        "id": "gis-analyst",
+        "label": "GIS Analyst",
+        "capabilities": [
+          "gis",
+          "data-databases",
+          "science"
+        ],
+        "applications": [],
+        "editor": "vscodium",
+        "editor_alternatives": "editor"
+      },
+      {
+        "id": "sysadmin-devops",
+        "label": "Sysadmin / DevOps Engineer",
+        "capabilities": [
+          "developer-core",
+          "sysadmin-devops",
+          "network-remote",
+          "cyber-defense"
+        ],
+        "applications": [],
+        "editor": "neovim",
+        "editor_alternatives": "editor"
+      },
+      {
+        "id": "network-admin",
+        "label": "Network Administrator",
+        "capabilities": [
+          "network-remote",
+          "sysadmin-devops",
+          "cyber-defense"
+        ],
+        "applications": [],
+        "editor": "neovim",
+        "editor_alternatives": "editor"
+      },
+      {
+        "id": "soc-analyst",
+        "label": "SOC Analyst",
+        "capabilities": [
+          "cyber-defense",
+          "dfir-re"
+        ],
+        "applications": [],
+        "editor": "neovim",
+        "editor_alternatives": "editor"
+      },
+      {
+        "id": "appsec-engineer",
+        "label": "AppSec / Supply Chain Engineer",
+        "capabilities": [
+          "developer-core",
+          "appsec-supply-chain",
+          "authorized-sec-testing"
+        ],
+        "applications": [],
+        "editor": "vscodium",
+        "editor_alternatives": "editor"
+      },
+      {
+        "id": "forensic-analyst",
+        "label": "DFIR / Reverse Engineer",
+        "capabilities": [
+          "dfir-re",
+          "cyber-defense"
+        ],
+        "applications": [],
+        "editor": "neovim",
+        "editor_alternatives": "editor"
+      },
+      {
+        "id": "penetration-tester",
+        "label": "Authorized Security Tester",
+        "capabilities": [
+          "authorized-sec-testing",
+          "appsec-supply-chain",
+          "cyber-defense",
+          "network-remote"
+        ],
+        "applications": [],
+        "editor": "vscodium",
+        "editor_alternatives": "editor"
+      },
+      {
+        "id": "teacher",
+        "label": "Educator",
+        "capabilities": [
+          "education",
+          "office-productivity"
+        ],
+        "applications": [],
+        "editor": "vscodium",
+        "editor_alternatives": "editor"
+      },
+      {
+        "id": "game-developer",
+        "label": "Game Developer",
+        "capabilities": [
+          "game-development",
+          "creative-design",
+          "audio",
+          "developer-core"
+        ],
+        "applications": [],
+        "editor": "vscodium",
+        "editor_alternatives": "editor"
+      },
+      {
+        "id": "gamer",
+        "label": "Gaming / Compatibility",
+        "capabilities": [
+          "gaming-compatibility"
+        ],
+        "applications": [],
+        "editor": "neovim",
+        "editor_alternatives": "editor"
+      },
+      {
+        "id": "finance-analyst",
+        "label": "Finance / Accounting",
+        "capabilities": [
+          "finance",
+          "office-productivity",
+          "data-databases"
+        ],
+        "applications": [],
+        "editor": "vscodium",
+        "editor_alternatives": "editor"
+      }
+    ],
+    "editor_alternatives": {
+      "group": "editor",
+      "default": "vscodium",
+      "fallback_default": "neovim",
+      "requires_compatible_hardware": [
+        "zed"
+      ],
+      "options": [
+        "vscodium",
+        "neovim",
+        "zed",
+        "geany"
+      ],
+      "note": "Choose ONE editor; Zed requires compatible Vulkan and is never an unconditional default."
+    },
+    "migration_map": [
+      {
+        "from": "dia",
+        "to": "drawio-desktop",
+        "kind": "replace",
+        "note": "draw.io Desktop replaces Dia as the diagramming default; Dia stays in the frozen Debian closure but is excluded from defaults (no blanket autoremove)."
+      },
+      {
+        "from": "git-cola",
+        "to": "lazygit",
+        "kind": "primary",
+        "note": "lazygit becomes the featured Git UI; Git Cola remains available, no longer the default."
+      },
+      {
+        "from": "pipx",
+        "to": "uv",
+        "kind": "workflow",
+        "note": "uv is the recommended Python project/user workflow; Debian python3/pip/venv are retained for system compatibility."
+      },
+      {
+        "from": "festival",
+        "to": "espeak-ng",
+        "kind": "default-redundancy",
+        "note": "eSpeak NG + Speech Dispatcher are the default speech path; Festival/festvox/speechd-up stay specialist/legacy."
+      },
+      {
+        "from": "maliit-keyboard",
+        "to": "onboard",
+        "kind": "no-double-install",
+        "note": "Onboard for Xfce/X11 is the default keyboard; Maliit is the touch-profile alternative, never co-installed by default."
+      },
+      {
+        "from": "tigervnc-viewer",
+        "to": "remmina-plugin-vnc",
+        "kind": "dedup",
+        "note": "Remmina's VNC plugin replaces the standalone TigerVNC viewer duplicate in defaults."
+      },
+      {
+        "from": "chromium",
+        "to": "web-compatibility",
+        "kind": "reclassify",
+        "note": "Chromium moves to the browser-compatibility capability, outside the default browser path (Firefox ESR is the default)."
+      },
+      {
+        "from": "cockpit",
+        "to": "sysadmin-devops",
+        "kind": "reclassify",
+        "note": "Cockpit belongs to the sysadmin capability, not preinstalled; Desktop Cockpit socket stays closed by default (SEC01 preserved)."
+      },
+      {
+        "from": "timeshift",
+        "to": "recovery",
+        "kind": "reclassify",
+        "note": "Timeshift is a recovery capability, outside the default; existing admin service choices are preserved."
+      },
+      {
+        "from": "asunder",
+        "to": "optical-media-legacy",
+        "kind": "reclassify",
+        "note": "Optical-disc authoring is a specialist capability outside the normal media default."
+      },
+      {
+        "from": "brasero",
+        "to": "optical-media-legacy",
+        "kind": "reclassify",
+        "note": "Optical-disc authoring is a specialist capability outside the normal media default."
+      },
+      {
+        "from": "geany",
+        "to": "editor",
+        "kind": "remove-from-default-dev",
+        "note": "Geany is not the default dev editor; a single editor choice (default VSCodium) is offered instead of three."
+      },
+      {
+        "from": "0ad",
+        "to": "",
+        "kind": "download-only",
+        "note": "0 A.D. remains download-only (internet required); not bundled offline."
+      },
+      {
+        "from": "termius",
+        "to": "",
+        "kind": "reference-accepted",
+        "note": "Termius/Tailscale integration is owned by a separate accepted artifact record; referenced, never recreated here."
+      },
+      {
+        "from": "tailscale",
+        "to": "",
+        "kind": "reference-accepted",
+        "note": "Termius/Tailscale integration is owned by a separate accepted artifact record; referenced, never recreated here."
+      }
+    ],
+    "vendor_reference": [
+      {
+        "id": "termius",
+        "owner": "termius/tailscale vendor integration"
+      },
+      {
+        "id": "tailscale",
+        "owner": "termius/tailscale vendor integration"
+      }
+    ]
+  }
+}

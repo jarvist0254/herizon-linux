@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Herizon Chat
+Comment=Local assistance for your desktop
+Exec=/usr/local/bin/herizon-desktop_bubble --restore
+Icon=herizon-chat
+Categories=Utility;
+Terminal=false

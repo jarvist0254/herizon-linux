@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD polkit Policy Configuration 1.0//EN" "http://www.freedesktop.org/software/polkit/policyconfig-1.dtd">
+<!--
+  One action, one helper. An active (signed-in at the console) session may ask an
+  administrator to change the native search owner policy; nobody else may, and no
+  result is cached, so every change is authorized interactively. The exec path is
+  an annotation of a fixed root-owned helper that accepts one typed JSON document
+  on stdin: there is no shell, no arbitrary command and no root graphical session,
+  and this file grants no blanket or group-wide permission.
+-->
+<policyconfig>
+  <action id="org.jehorizon.herizon.core.settings">
+    <description>Change Herizon native search owner policy</description>
+    <message>Authenticate to change the scope, exclusions or indexing pause of Herizon native search</message>
+    <icon_name>system-search</icon_name>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>auth_admin</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/lib/herizon/herizon-core-settings-helper</annotate>
+  </action>
+</policyconfig>

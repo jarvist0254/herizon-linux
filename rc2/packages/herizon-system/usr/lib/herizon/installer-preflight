@@ -1,0 +1,5 @@
+#!/usr/bin/python3 -I
+import sys
+sys.path.insert(0, '/usr/lib/herizon')
+from installer_preflight import main
+raise SystemExit(main())

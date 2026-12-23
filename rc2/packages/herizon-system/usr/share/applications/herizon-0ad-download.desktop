@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Download 0 A.D. (Internet required)
+Comment=Install the free game from Debian; about 1.4 GB of game data plus dependencies
+Exec=/usr/bin/xfce4-terminal --hold --execute /usr/local/bin/herizon-install-0ad
+Icon=applications-games
+Terminal=false
+Categories=Game;
+StartupNotify=false

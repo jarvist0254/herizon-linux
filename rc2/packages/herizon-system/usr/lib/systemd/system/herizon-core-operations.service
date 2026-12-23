@@ -1,0 +1,80 @@
+# Separate authority for the typed file-operation worker. The retrieval core
+# remains unchanged and retains only CAP_DAC_READ_SEARCH.
+[Unit]
+Description=Herizon private typed file-operation worker
+Requires=herizon-core-operations.socket
+Wants=systemd-tmpfiles-setup.service
+After=herizon-core-operations.socket systemd-tmpfiles-setup.service local-fs.target
+StartLimitIntervalSec=60s
+StartLimitBurst=5
+
+[Service]
+Type=exec
+User=root
+Group=sudo
+RuntimeDirectory=herizon-core
+RuntimeDirectoryMode=0710
+# Shared with the retrieval socket; never remove the directory on idle exit.
+RuntimeDirectoryPreserve=yes
+StateDirectory=herizon-core
+StateDirectoryMode=0700
+Environment=PYTHONPATH=/opt/herizon
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/python3 -m li.os_core_operation_worker --production
+Sockets=herizon-core-operations.socket
+# The worker exits successfully after 60 seconds idle. The socket remains live.
+Restart=on-failure
+RestartSec=3s
+TimeoutStartSec=30s
+TimeoutStopSec=15s
+KillMode=control-group
+
+NoNewPrivileges=yes
+CapabilityBoundingSet=CAP_CHOWN CAP_DAC_OVERRIDE CAP_DAC_READ_SEARCH CAP_FOWNER CAP_SYS_ADMIN
+AmbientCapabilities=
+PrivateNetwork=yes
+RestrictAddressFamilies=AF_UNIX
+IPAddressDeny=any
+RestrictNamespaces=yes
+SystemCallArchitectures=native
+# Keep interpreter startup, SQLite, regular file I/O and xattrs available.
+# CAP_SYS_ADMIN is required by the typed xattr operation, not by mount/reboot.
+SystemCallFilter=~@mount @reboot @module @raw-io @debug @swap
+SystemCallErrorNumber=EPERM
+LockPersonality=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+PrivateDevices=yes
+DevicePolicy=strict
+# systemd opens stdin before ExecStart; no general device authority is granted.
+DeviceAllow=/dev/null r
+
+# The approved typed operations act on actual owner-authorized filesystem roots,
+# including home and temporary paths. A private/read-only view would change them.
+ProtectSystem=no
+ProtectHome=no
+PrivateTmp=no
+UMask=0077
+KeyringMode=private
+RemoveIPC=yes
+
+CPUAccounting=yes
+CPUQuota=50%
+Nice=10
+IOSchedulingClass=idle
+IOAccounting=yes
+MemoryAccounting=yes
+MemoryHigh=192M
+MemoryMax=256M
+MemorySwapMax=0
+TasksMax=32
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=herizon-core-operations

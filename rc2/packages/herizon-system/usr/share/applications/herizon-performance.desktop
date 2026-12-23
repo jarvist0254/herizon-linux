@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Herizon Adaptive Performance
+Comment=Manage local AI, search and startup workload
+Exec=/usr/bin/herizon-performance
+Icon=preferences-system-performance
+Categories=Settings;System;
+Terminal=false

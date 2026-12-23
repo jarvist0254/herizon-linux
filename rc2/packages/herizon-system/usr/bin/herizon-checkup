@@ -1,0 +1,58 @@
+#!/usr/bin/python3
+"""Offline, unprivileged support summary. No identifiers, logs or network calls."""
+import argparse
+import json
+import os
+import shutil
+import subprocess
+from pathlib import Path
+
+def read(name):
+    try:
+        return Path(name).read_text().strip()
+    except OSError:
+        return ''
+
+def locales():
+    try:
+        return subprocess.run(['/usr/bin/locale','-a'], capture_output=True, text=True,
+                              timeout=5, check=True).stdout.splitlines()
+    except (OSError, subprocess.SubprocessError):
+        return []
+
+def inspect():
+    mem = {line.split(':')[0]: int(line.split()[1]) // 1024
+           for line in read('/proc/meminfo').splitlines() if line.startswith(('MemTotal:', 'MemAvailable:'))}
+    live = 'boot=live' in read('/proc/cmdline').split()
+    report = {
+        'Release': next((s[12:].strip('"') for s in read('/etc/os-release').splitlines()
+                         if s.startswith('PRETTY_NAME=')), 'Unknown'),
+        'Boot': ('Live session' if live else 'No live boot flag') if read('/proc/cmdline') else 'Unknown',
+        'Firmware': ('UEFI' if Path('/sys/firmware/efi').exists() else 'Legacy or unknown'),
+        'Memory available (MiB)': mem.get('MemAvailable','Unknown'),
+        'Home space free (MiB)': shutil.disk_usage(Path.home()).free // (1024**2),
+        'UTF-8 locales': sum(x.lower().endswith('.utf8') for x in locales()),
+    }
+    for label, path in [('Manual','/usr/local/bin/herizon-manual'),('Assistant CLI','/usr/local/bin/herizon'),
+                        ('Keyboard settings','/usr/bin/xfce4-keyboard-settings'),('Network settings','/usr/bin/nmcli')]:
+        report[label] = 'Installed' if os.access(path, os.X_OK) else 'Missing'
+    return report
+
+if __name__ == '__main__':
+    args = argparse.ArgumentParser(description=__doc__)
+    args.add_argument('--json', action='store_true')
+    if args.parse_args().json:
+        print(json.dumps(inspect()))
+    else:
+        data = inspect()
+        print('Herizon Linux   /   Offline checkup\n')
+        for key, value in data.items():
+            print(f'{key:27} {value}')
+        if data['Boot']=='Live session':
+            print('\nLive session: save your files to a separate drive before restarting.')
+        if data['Home space free (MiB)'] < 1024:
+            print('Low free space: back up files and free space before installing updates.')
+        if 'Missing' in data.values():
+            print('A tool is missing. Check your installation media against its signed checksum.')
+        print('\nRun herizon test for assistant checks. Open herizon-manual for offline help.')
+        print('No report was saved or sent. This checks installed tools, not hardware compatibility.')

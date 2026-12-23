@@ -1,0 +1,8 @@
+# Herizon native search core startup defaults.
+#
+# This file only states the default an integrator asks systemd to apply; it
+# is inert data. Packaging it enables, starts, stops or reinstalls nothing,
+# and the socket stays a private AF_UNIX endpoint with no network listener.
+enable herizon-core.socket
+enable herizon-core.service
+enable herizon-core-operations.socket

@@ -1,0 +1,4 @@
+Open Settings → Keyboard → Layout. If Use system defaults is enabled, clear it. Choose Add, select a layout, then confirm with OK. Keep your current layout until you have tested the new one.
+To inspect the network locally, open Terminal and type nmcli general status. Check STATE and CONNECTIVITY. This shows NetworkManager’s assessment. It does not prove a particular site is available. No settings are changed.
+Herizon includes Firefox ESR. Open Firefox ESR, select the menu button (☰) at the top right, then choose Settings. You can also type about:preferences in the address bar and press Enter. Use Find in Settings to look up the option you want to change.
+Herizon ile Firefox ESR gelir. Firefox ESR’yi açın, sağ üstteki menü düğmesine (☰) tıklayın ve Settings (Ayarlar) seçeneğini seçin. Adres çubuğuna about:preferences yazıp Enter tuşuna da basabilirsiniz. Bir seçeneği bulmak için ayarlar sayfasındaki arama kutusunu kullanın.

@@ -1,0 +1,31 @@
+#!/bin/sh
+# Fixed, user-initiated Debian download. No caller-supplied commands or packages.
+if [ "$#" -ne 0 ]; then
+    printf '%s\n' 'This installer accepts no arguments.'
+    exit 2
+fi
+printf '%s\n' 'Download 0 A.D. (free game)' \
+    'Internet required: about 1.4 GB of game data, plus additional dependencies.' \
+    'This updates Debian package lists and installs 0 A.D. using authenticated APT.' \
+    'Administrator authentication may be required. APT will show the final size and ask before installing.' \
+    'In a temporary live session, changes are lost after shutdown.'
+printf '%s' 'Connect and continue? [y/N] '
+answer=
+IFS= read -r answer || answer=
+case "$answer" in
+    y|Y|yes|YES|Yes) ;;
+    *) printf '%s\n' 'Download cancelled. No package changes were made.'; exit 0 ;;
+esac
+/usr/bin/sudo -- /usr/bin/apt-get update
+result=$?
+if [ "$result" -ne 0 ]; then
+    printf '%s\n' 'Package list update failed; installation was not started. Check your Internet connection and the errors above.'
+    exit "$result"
+fi
+/usr/bin/sudo -- /usr/bin/apt-get install --no-install-recommends 0ad
+result=$?
+if [ "$result" -ne 0 ]; then
+    printf '%s\n' 'Installation did not complete. Read the APT errors above before trying again.'
+    exit "$result"
+fi
+printf '%s\n' 'APT finished. If installation was confirmed, launch 0 A.D. from the Games menu.'

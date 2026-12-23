@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "generation": 1,
+  "mode": "full",
+  "roots": [],
+  "exclusions": [],
+  "indexing_paused": false,
+  "owner_uid": null,
+  "admin_groups": ["sudo", "wheel", "admin"],
+  "updated_unix": 0,
+  "updated_by_uid": null,
+  "cloud_disclosure": false
+}

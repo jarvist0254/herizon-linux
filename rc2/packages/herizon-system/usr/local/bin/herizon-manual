@@ -1,0 +1,17 @@
+#!/bin/sh
+set -eu
+HTML="/usr/share/herizon/manual/manual.html"
+MD="/usr/share/herizon/manual/USER_MANUAL.md"
+if [ "${1:-}" = "--text" ] || { [ -z "${DISPLAY:-}" ] && [ -z "${WAYLAND_DISPLAY:-}" ]; }; then
+    if [ -t 1 ] && command -v less >/dev/null 2>&1; then
+        exec less "$MD"
+    fi
+    exec cat "$MD"
+fi
+URL="file://$HTML"
+for opener in exo-open xdg-open firefox-esr firefox; do
+    if command -v "$opener" >/dev/null 2>&1; then
+        exec "$opener" "$URL"
+    fi
+done
+exec cat "$MD"

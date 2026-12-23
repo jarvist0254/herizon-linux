@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Welcome to Herizon
+GenericName=Offline getting started guide
+Comment=Get started, adjust accessibility and find offline help
+Exec=/usr/bin/herizon-welcome
+TryExec=/usr/bin/herizon-welcome
+Icon=help-about
+Terminal=false
+Categories=Utility;Documentation;Accessibility;
+Keywords=welcome;help;guide;accessibility;keyboard;offline;
+StartupNotify=true

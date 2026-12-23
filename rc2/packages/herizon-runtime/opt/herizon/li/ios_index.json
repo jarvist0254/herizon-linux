@@ -1,0 +1,2320 @@
+{
+ "commands": {
+  "show avb domain": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title55"
+   ]
+  },
+  "show avb streams": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title56"
+   ]
+  },
+  "show beacon all": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title36"
+   ]
+  },
+  "show cdp neighbors": {
+   "labs": [
+    "NET-225 10.1.5",
+    "NET-225 lab",
+    "NET-270 lab"
+   ],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html"
+   ]
+  },
+  "show class-map": {
+   "labs": [
+    "NET-270 26.1.6"
+   ],
+   "refs": []
+  },
+  "show clock detail": {
+   "labs": [
+    "NET-225 10.8.2",
+    "NET-270 15.1.2",
+    "NET-270 lab"
+   ],
+   "refs": []
+  },
+  "show dot1q-tunnel": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title57"
+   ]
+  },
+  "show environment": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title37"
+   ]
+  },
+  "show errdisable detect": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title38"
+   ]
+  },
+  "show errdisable recovery": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title39"
+   ]
+  },
+  "show etherchannel": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title58"
+   ]
+  },
+  "show etherchannel summary": {
+   "labs": [
+    "NET-270 5.1.3",
+    "NET-270 5.1.4",
+    "NET-270 lab"
+   ],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html"
+   ]
+  },
+  "show flow exporter": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/routers/sdwan/command/iosxe/qualified-cli-command-reference-guide/m-troubleshooting-commands.html"
+   ]
+  },
+  "show flow monitor": {
+   "labs": [
+    "NET-270 24.1.4",
+    "Networking 24.1.4"
+   ],
+   "refs": []
+  },
+  "show glbp": {
+   "labs": [
+    "NET-270 15.1.5",
+    "Networking 15.1.5"
+   ],
+   "refs": []
+  },
+  "show glbp brief": {
+   "labs": [
+    "NET-270 15.1.5",
+    "Networking 15.1.5"
+   ],
+   "refs": []
+  },
+  "show hardware led": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title40"
+   ]
+  },
+  "show hw-module subslot mode": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title41"
+   ]
+  },
+  "show idprom fan-tray": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title42"
+   ]
+  },
+  "show idprom tan": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title43"
+   ]
+  },
+  "show interfaces": {
+   "labs": [
+    "NET-225 10.1.5",
+    "NET-225 10.2.6"
+   ],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title45"
+   ]
+  },
+  "show interfaces counters": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title46"
+   ]
+  },
+  "show interfaces rep detail": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title59"
+   ]
+  },
+  "show interfaces status": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html",
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html"
+   ]
+  },
+  "show interfaces switchport": {
+   "labs": [
+    "NET-270 lab"
+   ],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title47"
+   ]
+  },
+  "show interfaces transceiver": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title48"
+   ]
+  },
+  "show interfaces trunk": {
+   "labs": [
+    "NET-270 5.1.3"
+   ],
+   "refs": []
+  },
+  "show interfaces tunnel <number>": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/ios/iproute_bgp/command/reference/irg_book/irg_bgp5.html"
+   ]
+  },
+  "show inventory": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title49"
+   ]
+  },
+  "show ip bgp": {
+   "labs": [
+    "NET-270 11.1.2"
+   ],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-17/command_reference/b_1717_9300_cr/unicast_routing_commands.html#wp1877499490__GUID-A1D4173E-4E58-4162-8738-E4AADAE16EB6"
+   ]
+  },
+  "show ip bgp ipv6 unicast": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-17/command_reference/b_1717_9300_cr/unicast_routing_commands.html#wp3534277287__GUID-C9B0F785-1207-4EFF-AA07-2E68928F165D"
+   ]
+  },
+  "show ip bgp neighbors": {
+   "labs": [
+    "NET-270 11.1.2"
+   ],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-17/command_reference/b_1717_9300_cr/unicast_routing_commands.html#wp3605991089__GUID-645ED14B-B5EE-4D75-BDEA-C1AF815006EC"
+   ]
+  },
+  "show ip bgp summary": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-17/command_reference/b_1717_9300_cr/unicast_routing_commands.html"
+   ]
+  },
+  "show ip cef": {
+   "labs": [
+    "NET-270 1.1.2"
+   ],
+   "refs": []
+  },
+  "show ip dhcp binding": {
+   "labs": [
+    "NET-270 lab"
+   ],
+   "refs": []
+  },
+  "show ip dhcp pool": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/routers/ios/config/17-x/ip-addressing/b-ip-addressing/m_config-dhcp-addr-pm-xe.html"
+   ]
+  },
+  "show ip eigrp accounting": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-17/command_reference/b_1717_9300_cr/unicast_routing_commands.html#ariaid-title71"
+   ]
+  },
+  "show ip eigrp interfaces": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-17/command_reference/b_1717_9300_cr/unicast_routing_commands.html#wp3422695079__GUID-E71014E9-1B21-4091-92A0-9FDDAAD6D64D"
+   ]
+  },
+  "show ip eigrp neighbors": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-17/command_reference/b_1717_9300_cr/unicast_routing_commands.html#wp2659951900__GUID-46126E8B-6045-4063-8FB4-70B3A90EABBA"
+   ]
+  },
+  "show ip eigrp topology": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-17/command_reference/b_1717_9300_cr/unicast_routing_commands.html#wp3475294588__GUID-16768A72-EF56-4EF4-94C3-3BFB4C1FE4DC"
+   ]
+  },
+  "show ip eigrp traffic": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-17/command_reference/b_1717_9300_cr/unicast_routing_commands.html#wp7353027950__GUID-E7E4E3A5-C481-405D-A4B2-24D0640F248B"
+   ]
+  },
+  "show ip flow interface": {
+   "labs": [
+    "NET-270 24.1.4",
+    "Networking 24.1.4"
+   ],
+   "refs": []
+  },
+  "show ip interface": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#wp3769920373__GUID-80E008CB-A0F1-4437-BBC3-4AA6FE9A2075"
+   ]
+  },
+  "show ip interface brief": {
+   "labs": [
+    "NET-225 10.1.5",
+    "NET-225 10.2.6",
+    "NET-225 10.6.11",
+    "NET-225 10.6.12",
+    "NET-225 2.6.6",
+    "NET-225 lab",
+    "NET-270 28.1.4",
+    "NET-270 28.1.5",
+    "NET-270 lab"
+   ],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html",
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-17/command_reference/b_1717_9300_cr/unicast_routing_commands.html"
+   ]
+  },
+  "show ip nat statistics": {
+   "labs": [
+    "NET-225 lab",
+    "NET-270 lab"
+   ],
+   "refs": []
+  },
+  "show ip nat translations": {
+   "labs": [
+    "NET-225 6.2.7",
+    "NET-225 lab",
+    "NET-270 15.1.6",
+    "NET-270 lab"
+   ],
+   "refs": []
+  },
+  "show ip ospf": {
+   "labs": [
+    "NET-225 2.6.6",
+    "NET-270 8.1.2"
+   ],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-17/command_reference/b_1717_9300_cr/unicast_routing_commands.html#wp3201706158__GUID-F9E82F8E-00D4-43C4-B83F-A522358E1027"
+   ]
+  },
+  "show ip ospf border-routers": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-17/command_reference/b_1717_9300_cr/unicast_routing_commands.html#wp5334887500__GUID-FA992A94-BE04-4C85-B119-53B87D63F720"
+   ]
+  },
+  "show ip ospf database": {
+   "labs": [
+    "NET-270 8.1.2",
+    "NET-270 9.1.2"
+   ],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-17/command_reference/b_1717_9300_cr/unicast_routing_commands.html#wp1760278492__GUID-92F62B18-0365-4793-B633-CD1D0D5837C2"
+   ]
+  },
+  "show ip ospf interface": {
+   "labs": [
+    "NET-225 2.6.6"
+   ],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-17/command_reference/b_1717_9300_cr/unicast_routing_commands.html#wp7634713990__GUID-1F70D64A-B94A-412F-A8E5-6D27F2D2C649"
+   ]
+  },
+  "show ip ospf interface brief": {
+   "labs": [
+    "NET-270 16.1.4",
+    "NET-270 8.1.2",
+    "NET-270 9.1.2",
+    "Networking 16.1.4"
+   ],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-17/command_reference/b_1717_9300_cr/unicast_routing_commands.html"
+   ]
+  },
+  "show ip ospf neighbor": {
+   "labs": [
+    "NET-225 2.3.11",
+    "NET-225 2.6.6",
+    "NET-270 16.1.4",
+    "NET-270 24.1.2",
+    "NET-270 8.1.2",
+    "NET-270 9.1.2",
+    "Networking 16.1.4",
+    "Networking 24.1.2"
+   ],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-17/command_reference/b_1717_9300_cr/unicast_routing_commands.html#wp2156273708__GUID-C9A40DCE-3CDA-44CD-B259-8AE6C13204B9"
+   ]
+  },
+  "show ip ospf virtual-links": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-17/command_reference/b_1717_9300_cr/unicast_routing_commands.html#wp2049459692__GUID-C8DD0133-25D4-4BB3-96CF-C561BD595D2A"
+   ]
+  },
+  "show ip prefix-list": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-17/command_reference/b_1717_9300_cr/unicast_routing_commands.html"
+   ]
+  },
+  "show ip protocols": {
+   "labs": [
+    "NET-225 2.6.6",
+    "NET-270 8.1.2",
+    "NET-270 9.1.2"
+   ],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-17/command_reference/b_1717_9300_cr/unicast_routing_commands.html"
+   ]
+  },
+  "show ip route": {
+   "labs": [
+    "NET-225 10.1.5",
+    "NET-225 2.6.6",
+    "NET-225 lab",
+    "NET-270 lab"
+   ],
+   "refs": []
+  },
+  "show ip route ospf": {
+   "labs": [
+    "NET-225 2.6.6",
+    "NET-270 10.1.2",
+    "NET-270 9.1.2"
+   ],
+   "refs": []
+  },
+  "show ip route vrf <vrf>": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/routers/sdwan/command/iosxe/qualified-cli-command-reference-guide/m-troubleshooting-commands.html"
+   ]
+  },
+  "show ip sla statistics": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9200/software/release/17-9/command_reference/b_179_9200_cr/179_9200_cr_CLT_chapter.html"
+   ]
+  },
+  "show ip sla summary": {
+   "labs": [
+    "NET-270 24.1.6",
+    "Networking 24.1.6"
+   ],
+   "refs": []
+  },
+  "show ip vrf interfaces": {
+   "labs": [
+    "NET-270 6.1.3"
+   ],
+   "refs": []
+  },
+  "show ipv6 interface brief": {
+   "labs": [
+    "NET-270 10.1.2",
+    "NET-270 lab"
+   ],
+   "refs": []
+  },
+  "show ipv6 neighbors": {
+   "labs": [
+    "NET-270 6.1.2"
+   ],
+   "refs": []
+  },
+  "show ipv6 route": {
+   "labs": [
+    "NET-270 lab"
+   ],
+   "refs": []
+  },
+  "show ipv6 route ospf": {
+   "labs": [
+    "NET-270 10.1.2",
+    "NET-270 16.1.2",
+    "Networking 16.1.2"
+   ],
+   "refs": []
+  },
+  "show l2protocol-tunnel": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title60"
+   ]
+  },
+  "show lacp": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title61"
+   ]
+  },
+  "show lacp neighbor": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html"
+   ]
+  },
+  "show lldp neighbors": {
+   "labs": [
+    "NET-225 10.1.5",
+    "NET-225 10.2.6",
+    "NET-270 lab"
+   ],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html"
+   ]
+  },
+  "show logg onboard slot": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title50"
+   ]
+  },
+  "show loopdetect": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title62"
+   ]
+  },
+  "show mac address-table": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9200/software/release/17-9/command_reference/b_179_9200_cr/179_9200_cr_CLT_chapter.html"
+   ]
+  },
+  "show memory platform": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title51"
+   ]
+  },
+  "show mgmt-infra trace messages ilpower": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title53"
+   ]
+  },
+  "show mgmt-infra trace messages ilpower-ha": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title54"
+   ]
+  },
+  "show mgmt-infra trace messages platform-mgr-poe": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title55"
+   ]
+  },
+  "show module": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title52"
+   ]
+  },
+  "show mpls forwarding-table": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/routers/ios-xe/mpls/mpls/m_mp-ldp-overview.html"
+   ]
+  },
+  "show mpls ldp neighbor": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/routers/ios-xe/mpls/mpls/m_mp-ldp-overview.html"
+   ]
+  },
+  "show msrp port bandwidth": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title63"
+   ]
+  },
+  "show msrp streams": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title64"
+   ]
+  },
+  "show network-policy profile": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title56"
+   ]
+  },
+  "show ntp associations": {
+   "labs": [
+    "NET-225 10.8.2",
+    "NET-225 lab",
+    "NET-270 15.1.2",
+    "NET-270 lab"
+   ],
+   "refs": []
+  },
+  "show ntp status": {
+   "labs": [
+    "NET-270 15.1.2",
+    "NET-270 lab"
+   ],
+   "refs": []
+  },
+  "show ospfv3 database": {
+   "labs": [
+    "NET-270 10.1.2"
+   ],
+   "refs": []
+  },
+  "show ospfv3 interface brief": {
+   "labs": [
+    "NET-270 10.1.2"
+   ],
+   "refs": []
+  },
+  "show ospfv3 neighbor": {
+   "labs": [
+    "NET-270 10.1.2"
+   ],
+   "refs": []
+  },
+  "show pagp": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title65"
+   ]
+  },
+  "show platform etherchannel": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title66"
+   ]
+  },
+  "show platform hardware bluetooth": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title57"
+   ]
+  },
+  "show platform hardware fed active forward": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title58"
+   ]
+  },
+  "show platform hardware fed active fwd-asic resource tcam utilization": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title64"
+   ]
+  },
+  "show platform hardware fed active vlan ingress": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title67"
+   ]
+  },
+  "show platform hardware fed forward interface": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title59"
+   ]
+  },
+  "show platform hardware fed forward last summary": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title60"
+   ]
+  },
+  "show platform hardware fed switch fwd-asic counters tla": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title61"
+   ]
+  },
+  "show platform hardware iomd lc-portmap brief": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title62"
+   ]
+  },
+  "show platform hardware iomd portgroups": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title63"
+   ]
+  },
+  "show platform pm": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title68"
+   ]
+  },
+  "show platform resources": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title65"
+   ]
+  },
+  "show platform software audit": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title66"
+   ]
+  },
+  "show platform software fed active ptp interface loopback": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title69"
+   ]
+  },
+  "show platform software fed active punt cpuq rates": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title67"
+   ]
+  },
+  "show platform software fed punt packet-capture display": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title68"
+   ]
+  },
+  "show platform software fed switch ptp": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title70"
+   ]
+  },
+  "show platform software fed switch punt packet-capture cpu-top-talker": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title69"
+   ]
+  },
+  "show platform software ilpower": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title70"
+   ]
+  },
+  "show platform software memory": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#wp3347532382__GUID-16E08527-B1E3-4F56-9F89-BFF17F16698A"
+   ]
+  },
+  "show platform software process list": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title72"
+   ]
+  },
+  "show platform software process memory": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title73"
+   ]
+  },
+  "show platform software process slot switch": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title74"
+   ]
+  },
+  "show platform software status control-processor": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title75"
+   ]
+  },
+  "show platform software thread list": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title76"
+   ]
+  },
+  "show platform usb status": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title77"
+   ]
+  },
+  "show policy-map": {
+   "labs": [
+    "NET-270 26.1.6"
+   ],
+   "refs": []
+  },
+  "show policy-map interface": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/routers/sdwan/command/iosxe/qualified-cli-command-reference-guide/m-troubleshooting-commands.html"
+   ]
+  },
+  "show power": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title84"
+   ]
+  },
+  "show power detail": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title85"
+   ]
+  },
+  "show power inline": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title86"
+   ]
+  },
+  "show power inline detail": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title88"
+   ]
+  },
+  "show power inline priority": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title87"
+   ]
+  },
+  "show power inline upoe-plus": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title89"
+   ]
+  },
+  "show processes cpu platform": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title78"
+   ]
+  },
+  "show processes cpu platform history": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title79"
+   ]
+  },
+  "show processes cpu platform monitor": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title80"
+   ]
+  },
+  "show processes memory": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#wp3657406555__GUID-720D236D-7243-4B5E-B22F-A70A2566CAA0"
+   ]
+  },
+  "show processes memory platform": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title82"
+   ]
+  },
+  "show processes platform": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title83"
+   ]
+  },
+  "show ptp brief": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title71"
+   ]
+  },
+  "show ptp clock": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title72"
+   ]
+  },
+  "show ptp parent": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title73"
+   ]
+  },
+  "show ptp port": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title74"
+   ]
+  },
+  "show ptp port loopback": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title75"
+   ]
+  },
+  "show ptp transport properties": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title76"
+   ]
+  },
+  "show rep topology": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title77"
+   ]
+  },
+  "show route-map": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-17/command_reference/b_1717_9300_cr/unicast_routing_commands.html"
+   ]
+  },
+  "show spanning-tree": {
+   "labs": [
+    "NET-270 2.1.2",
+    "NET-270 4.1.2",
+    "NET-270 5.1.3",
+    "NET-270 lab"
+   ],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#wp3952431172__GUID-FC532008-E143-4E32-8C7C-A9FE69ED41A2"
+   ]
+  },
+  "show spanning-tree blockedports": {
+   "labs": [
+    "NET-270 3.1.2",
+    "NET-270 4.1.2"
+   ],
+   "refs": []
+  },
+  "show spanning-tree mst": {
+   "labs": [
+    "NET-270 4.1.2"
+   ],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#wp4242312602__GUID-698F1980-1EE3-47B0-BCA4-D07FB3E1E0C5"
+   ]
+  },
+  "show spanning-tree mst configuration": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html"
+   ]
+  },
+  "show spanning-tree root": {
+   "labs": [
+    "NET-270 2.1.2",
+    "NET-270 3.1.2",
+    "NET-270 4.1.2"
+   ],
+   "refs": []
+  },
+  "show standby": {
+   "labs": [
+    "NET-270 15.1.3",
+    "NET-270 lab"
+   ],
+   "refs": []
+  },
+  "show standby brief": {
+   "labs": [
+    "NET-270 15.1.3",
+    "NET-270 24.1.6",
+    "NET-270 lab",
+    "Networking 24.1.6"
+   ],
+   "refs": []
+  },
+  "show system mtu": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title90"
+   ]
+  },
+  "show tech-support": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title91"
+   ]
+  },
+  "show tech-support bgp": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title92"
+   ]
+  },
+  "show tech-support diagnostic": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title93"
+   ]
+  },
+  "show tech-support poe": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html#ariaid-title94"
+   ]
+  },
+  "show track": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/routers/sdwan/command/iosxe/qualified-cli-command-reference-guide/m-troubleshooting-commands.html"
+   ]
+  },
+  "show udld": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title80"
+   ]
+  },
+  "show version": {
+   "labs": [
+    "NET-225 lab",
+    "NET-270 lab"
+   ],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/command_reference/b_26x_9400_cr/interface_and_hardware_commands.html"
+   ]
+  },
+  "show vlan brief": {
+   "labs": [
+    "NET-270 5.1.2",
+    "NET-270 lab"
+   ],
+   "refs": []
+  },
+  "show vlan dot1q tag native": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-16/command_reference/b_1716_9300_cr/layer_2_3_commands.html#ariaid-title81"
+   ]
+  },
+  "show vrf": {
+   "labs": [],
+   "refs": [
+    "https://www.cisco.com/c/en/us/td/docs/routers/ios-xe/ip-routing/b-ip-routing/m_irg-basic-net-0.html"
+   ]
+  },
+  "show vrrp": {
+   "labs": [
+    "NET-270 15.1.4"
+   ],
+   "refs": []
+  },
+  "show vrrp brief": {
+   "labs": [
+    "NET-270 15.1.4"
+   ],
+   "refs": []
+  }
+ },
+ "recipes": {
+  "BGP sessions": [
+   "global > router > address family",
+   [
+    "router bgp <local-as>",
+    "neighbor <peer> remote-as <peer-as>",
+    "address-family ipv4 unicast",
+    "neighbor <peer> activate"
+   ],
+   "Plan import and export filters before bringing up the session. Do not advertise lab prefixes on a production link.",
+   {
+    "address-family ipv4 unicast": [
+     "NET-270 10.1.2",
+     "NET-270 11.1.3",
+     "NET-270 12.1.2",
+     "NET-270 12.1.3"
+    ],
+    "neighbor <peer> activate": [
+     "NET-270 11.1.2",
+     "NET-270 11.1.3",
+     "NET-270 12.1.2",
+     "NET-270 12.1.3"
+    ],
+    "neighbor <peer> remote-as <peer-as>": [
+     "NET-270 11.1.2",
+     "NET-270 11.1.3",
+     "NET-270 12.1.2",
+     "NET-270 12.1.3"
+    ],
+    "router bgp <local-as>": [
+     "NET-270 11.1.2",
+     "NET-270 11.1.3",
+     "NET-270 12.1.2",
+     "NET-270 12.1.3"
+    ]
+   }
+  ],
+  "EIGRP adjacency": [
+   "global > classic router",
+   [
+    "router eigrp <as>",
+    "network <subnet> <wildcard>"
+   ],
+   "Use the intended interfaces only. Named mode has different address-family syntax.",
+   {
+    "network <subnet> <wildcard>": [
+     "NET-225 10.4.10",
+     "NET-225 10.8.2",
+     "NET-225 12.6.2",
+     "NET-225 lab",
+     "NET-270 11.1.2",
+     "NET-270 11.1.3",
+     "NET-270 12.1.2",
+     "NET-270 12.1.3",
+     "NET-270 16.1.2",
+     "NET-270 16.1.3",
+     "NET-270 16.1.4",
+     "NET-270 16.1.5",
+     "NET-270 24.1.2",
+     "NET-270 24.1.5",
+     "NET-270 24.1.6",
+     "NET-270 26.1.2",
+     "NET-270 26.1.3",
+     "NET-270 26.1.4",
+     "NET-270 26.1.6",
+     "NET-270 28.1.3",
+     "NET-270 28.1.4",
+     "NET-270 28.1.5",
+     "NET-270 8.1.2",
+     "NET-270 9.1.2",
+     "NET-270 9.1.3",
+     "NET-270 lab",
+     "Networking 16.1.2",
+     "Networking 16.1.4",
+     "Networking 16.1.5",
+     "Networking 24.1.2",
+     "Networking 24.1.6"
+    ],
+    "router eigrp <as>": [
+     "NET-270 26.1.6"
+    ]
+   }
+  ],
+  "EtherChannel": [
+   "global > interface range",
+   [
+    "interface range <ports>",
+    "channel-group <group-id> mode active"
+   ],
+   "Use matched speed, VLAN and trunk settings on all members. Check the far end supports LACP.",
+   {
+    "channel-group <group-id> mode active": [
+     "NET-270 15.1.3",
+     "NET-270 15.1.4",
+     "NET-270 15.1.5",
+     "NET-270 24.1.3",
+     "NET-270 24.1.4",
+     "NET-270 24.1.5",
+     "NET-270 24.1.6",
+     "NET-270 26.1.3",
+     "NET-270 26.1.4",
+     "NET-270 5.1.3",
+     "NET-270 5.1.4"
+    ],
+    "interface range <ports>": [
+     "NET-270 1.1.2",
+     "NET-270 15.1.3",
+     "NET-270 15.1.4",
+     "NET-270 15.1.5",
+     "NET-270 15.1.6",
+     "NET-270 2.1.2",
+     "NET-270 24.1.3",
+     "NET-270 24.1.4",
+     "NET-270 24.1.5",
+     "NET-270 24.1.6",
+     "NET-270 26.1.2",
+     "NET-270 26.1.3",
+     "NET-270 26.1.4",
+     "NET-270 26.1.6",
+     "NET-270 28.1.4",
+     "NET-270 28.1.5",
+     "NET-270 3.1.2",
+     "NET-270 4.1.2",
+     "NET-270 5.1.2",
+     "NET-270 5.1.3",
+     "NET-270 5.1.4",
+     "NET-270 6.1.3",
+     "NET-270 lab",
+     "Networking 15.1.5",
+     "Networking 24.1.3",
+     "Networking 24.1.4",
+     "Networking 24.1.6"
+    ]
+   }
+  ],
+  "First hop redundancy": [
+   "interface",
+   [
+    "standby <group> ip <virtual-ip>",
+    "standby <group> priority <priority>",
+    "standby <group> preempt"
+   ],
+   "Use a common virtual address and distinct interface addresses. Preemption can move the active gateway.",
+   {
+    "standby <group> ip <virtual-ip>": [
+     "NET-270 15.1.3",
+     "NET-270 24.1.6",
+     "Networking 24.1.6"
+    ],
+    "standby <group> preempt": [
+     "NET-270 15.1.3",
+     "NET-270 24.1.6"
+    ],
+    "standby <group> priority <priority>": [
+     "NET-270 15.1.3",
+     "NET-270 15.1.5",
+     "NET-270 24.1.6",
+     "Networking 15.1.5",
+     "Networking 24.1.6"
+    ]
+   }
+  ],
+  "GLBP": [
+   "interface",
+   [
+    "glbp <group> ip <virtual-ip>",
+    "glbp <group> priority <priority>"
+   ],
+   "Check platform support. Compare active gateway and forwarder states separately.",
+   {
+    "glbp <group> ip <virtual-ip>": [
+     "NET-270 15.1.5",
+     "Networking 15.1.5"
+    ],
+    "glbp <group> priority <priority>": [
+     "NET-270 15.1.5",
+     "Networking 15.1.5"
+    ]
+   }
+  ],
+  "GRE tunnel": [
+   "global > tunnel interface",
+   [
+    "interface Tunnel<number>",
+    "tunnel source <interface>",
+    "tunnel destination <remote-ip>",
+    "tunnel mode gre ip"
+   ],
+   "Confirm underlay reachability. Address the tunnel separately. GRE alone provides no confidentiality.",
+   {
+    "interface Tunnel<number>": [
+     "NET-270 16.1.2",
+     "NET-270 16.1.4",
+     "NET-270 16.1.5",
+     "Networking 16.1.2",
+     "Networking 16.1.4",
+     "Networking 16.1.5"
+    ],
+    "tunnel destination <remote-ip>": [
+     "NET-270 16.1.2",
+     "NET-270 16.1.4",
+     "NET-270 16.1.5",
+     "Networking 16.1.2",
+     "Networking 16.1.4",
+     "Networking 16.1.5"
+    ],
+    "tunnel source <interface>": [
+     "NET-270 16.1.2",
+     "NET-270 16.1.4",
+     "NET-270 16.1.5",
+     "Networking 16.1.2",
+     "Networking 16.1.4",
+     "Networking 16.1.5"
+    ]
+   }
+  ],
+  "IP SLA": [
+   "global > IP SLA",
+   [
+    "ip sla <id>",
+    "icmp-echo <managed-target>",
+    "frequency <seconds>",
+    "exit",
+    "ip sla schedule <id> life forever start-time now"
+   ],
+   "Use an authorized lab target and a conservative interval. This schedules recurring traffic.",
+   {
+    "frequency <seconds>": [
+     "NET-270 24.1.6",
+     "Networking 24.1.6"
+    ],
+    "icmp-echo <managed-target>": [
+     "NET-270 24.1.6",
+     "Networking 24.1.6"
+    ],
+    "ip sla <id>": [
+     "NET-270 24.1.6",
+     "Networking 24.1.6"
+    ],
+    "ip sla schedule <id> life forever start-time now": [
+     "NET-270 24.1.6",
+     "Networking 24.1.6"
+    ]
+   }
+  ],
+  "IPv4 routing": [
+   "global",
+   [
+    "ip routing",
+    "ip route <network> <mask> <next-hop>"
+   ],
+   "Confirm next-hop resolution and a return path before adding a route.",
+   {
+    "ip route <network> <mask> <next-hop>": [
+     "NET-270 1.1.2",
+     "NET-270 10.1.2",
+     "NET-270 15.1.6",
+     "NET-270 16.1.2",
+     "NET-270 16.1.3",
+     "NET-270 16.1.4",
+     "NET-270 16.1.5",
+     "NET-270 24.1.2",
+     "NET-270 6.1.2",
+     "NET-270 6.1.3",
+     "NET-270 8.1.2",
+     "NET-270 9.1.2",
+     "NET-270 9.1.3",
+     "NET-270 lab",
+     "Networking 16.1.2",
+     "Networking 16.1.4",
+     "Networking 16.1.5",
+     "Networking 24.1.2"
+    ],
+    "ip routing": [
+     "NET-270 1.1.2",
+     "NET-270 10.1.2",
+     "NET-270 15.1.2",
+     "NET-270 15.1.3",
+     "NET-270 15.1.4",
+     "NET-270 15.1.5",
+     "NET-270 16.1.3",
+     "NET-270 16.1.4",
+     "NET-270 16.1.5",
+     "NET-270 24.1.5",
+     "NET-270 24.1.6",
+     "NET-270 6.1.3",
+     "NET-270 8.1.2",
+     "NET-270 9.1.2",
+     "NET-270 9.1.3",
+     "NET-270 lab"
+    ]
+   }
+  ],
+  "IPv6 routing": [
+   "global > interface",
+   [
+    "ipv6 unicast-routing",
+    "interface <port>",
+    "ipv6 address <prefix>/<length>"
+   ],
+   "Use a unique host address in the assigned prefix and check duplicate address detection.",
+   {
+    "interface <port>": [
+     "NET-225 10.1.5",
+     "NET-225 10.2.6",
+     "NET-225 10.6.11",
+     "NET-225 10.6.12",
+     "NET-225 10.8.2",
+     "NET-225 12.6.2",
+     "NET-225 2.3.11",
+     "NET-225 2.6.6",
+     "NET-225 5.5.2",
+     "NET-225 lab",
+     "NET-270 1.1.2",
+     "NET-270 10.1.2",
+     "NET-270 11.1.2",
+     "NET-270 11.1.3",
+     "NET-270 12.1.2",
+     "NET-270 12.1.3",
+     "NET-270 15.1.2",
+     "NET-270 15.1.3",
+     "NET-270 15.1.4",
+     "NET-270 15.1.5",
+     "NET-270 15.1.6",
+     "NET-270 16.1.2",
+     "NET-270 16.1.3",
+     "NET-270 16.1.4",
+     "NET-270 16.1.5",
+     "NET-270 2.1.2",
+     "NET-270 24.1.2",
+     "NET-270 24.1.3",
+     "NET-270 24.1.4",
+     "NET-270 24.1.5",
+     "NET-270 24.1.6",
+     "NET-270 26.1.2",
+     "NET-270 26.1.3",
+     "NET-270 26.1.4",
+     "NET-270 26.1.6",
+     "NET-270 28.1.3",
+     "NET-270 28.1.4",
+     "NET-270 28.1.5",
+     "NET-270 3.1.2",
+     "NET-270 4.1.2",
+     "NET-270 5.1.2",
+     "NET-270 5.1.3",
+     "NET-270 5.1.4",
+     "NET-270 6.1.2",
+     "NET-270 6.1.3",
+     "NET-270 8.1.2",
+     "NET-270 9.1.2",
+     "NET-270 9.1.3",
+     "NET-270 lab",
+     "Networking 15.1.5",
+     "Networking 16.1.2",
+     "Networking 16.1.4",
+     "Networking 16.1.5",
+     "Networking 24.1.2",
+     "Networking 24.1.3",
+     "Networking 24.1.4",
+     "Networking 24.1.6"
+    ],
+    "ipv6 address <prefix>/<length>": [
+     "NET-270 1.1.2",
+     "NET-270 11.1.3",
+     "NET-270 12.1.2",
+     "NET-270 12.1.3",
+     "NET-270 15.1.3",
+     "NET-270 15.1.4",
+     "NET-270 15.1.5",
+     "NET-270 16.1.2",
+     "NET-270 24.1.2",
+     "NET-270 24.1.3",
+     "NET-270 24.1.4",
+     "NET-270 24.1.5",
+     "NET-270 24.1.6",
+     "NET-270 6.1.2",
+     "NET-270 6.1.3",
+     "NET-270 lab",
+     "Networking 15.1.5",
+     "Networking 16.1.2",
+     "Networking 24.1.2",
+     "Networking 24.1.3",
+     "Networking 24.1.6"
+    ],
+    "ipv6 unicast-routing": [
+     "NET-270 1.1.2",
+     "NET-270 10.1.2",
+     "NET-270 11.1.3",
+     "NET-270 12.1.2",
+     "NET-270 12.1.3",
+     "NET-270 15.1.3",
+     "NET-270 15.1.4",
+     "NET-270 15.1.5",
+     "NET-270 16.1.2",
+     "NET-270 24.1.2",
+     "NET-270 24.1.3",
+     "NET-270 24.1.4",
+     "NET-270 24.1.5",
+     "NET-270 24.1.6",
+     "NET-270 6.1.2",
+     "NET-270 6.1.3",
+     "NET-270 lab"
+    ]
+   }
+  ],
+  "Multiple spanning tree": [
+   "global > MST configuration",
+   [
+    "spanning-tree mst configuration",
+    "name <region>",
+    "revision <revision>",
+    "instance <instance> vlan <vlan-list>",
+    "show pending",
+    "exit"
+   ],
+   "Match the region parameters on every switch. Switching to MST is a separate disruptive change.",
+   {
+    "instance <instance> vlan <vlan-list>": [
+     "NET-270 4.1.2"
+    ],
+    "name <region>": [
+     "NET-225 lab",
+     "NET-270 1.1.2",
+     "NET-270 12.1.3",
+     "NET-270 15.1.3",
+     "NET-270 15.1.4",
+     "NET-270 15.1.5",
+     "NET-270 15.1.6",
+     "NET-270 2.1.2",
+     "NET-270 24.1.5",
+     "NET-270 24.1.6",
+     "NET-270 26.1.2",
+     "NET-270 3.1.2",
+     "NET-270 4.1.2",
+     "NET-270 5.1.2",
+     "NET-270 6.1.3",
+     "NET-270 lab"
+    ],
+    "revision <revision>": [
+     "NET-270 4.1.2"
+    ],
+    "show pending": [
+     "NET-270 4.1.2"
+    ],
+    "spanning-tree mst configuration": [
+     "NET-270 4.1.2"
+    ]
+   }
+  ],
+  "OSPF adjacency": [
+   "global > router > interface",
+   [
+    "router ospf <process>",
+    "router-id <router-id>",
+    "exit",
+    "interface <port>",
+    "ip ospf <process> area <area>"
+   ],
+   "Use unique router IDs. Adjacent routers must agree on the area. The local process numbers need not match.",
+   {
+    "interface <port>": [
+     "NET-225 10.1.5",
+     "NET-225 10.2.6",
+     "NET-225 10.6.11",
+     "NET-225 10.6.12",
+     "NET-225 10.8.2",
+     "NET-225 12.6.2",
+     "NET-225 2.3.11",
+     "NET-225 2.6.6",
+     "NET-225 5.5.2",
+     "NET-225 lab",
+     "NET-270 1.1.2",
+     "NET-270 10.1.2",
+     "NET-270 11.1.2",
+     "NET-270 11.1.3",
+     "NET-270 12.1.2",
+     "NET-270 12.1.3",
+     "NET-270 15.1.2",
+     "NET-270 15.1.3",
+     "NET-270 15.1.4",
+     "NET-270 15.1.5",
+     "NET-270 15.1.6",
+     "NET-270 16.1.2",
+     "NET-270 16.1.3",
+     "NET-270 16.1.4",
+     "NET-270 16.1.5",
+     "NET-270 2.1.2",
+     "NET-270 24.1.2",
+     "NET-270 24.1.3",
+     "NET-270 24.1.4",
+     "NET-270 24.1.5",
+     "NET-270 24.1.6",
+     "NET-270 26.1.2",
+     "NET-270 26.1.3",
+     "NET-270 26.1.4",
+     "NET-270 26.1.6",
+     "NET-270 28.1.3",
+     "NET-270 28.1.4",
+     "NET-270 28.1.5",
+     "NET-270 3.1.2",
+     "NET-270 4.1.2",
+     "NET-270 5.1.2",
+     "NET-270 5.1.3",
+     "NET-270 5.1.4",
+     "NET-270 6.1.2",
+     "NET-270 6.1.3",
+     "NET-270 8.1.2",
+     "NET-270 9.1.2",
+     "NET-270 9.1.3",
+     "NET-270 lab",
+     "Networking 15.1.5",
+     "Networking 16.1.2",
+     "Networking 16.1.4",
+     "Networking 16.1.5",
+     "Networking 24.1.2",
+     "Networking 24.1.3",
+     "Networking 24.1.4",
+     "Networking 24.1.6"
+    ],
+    "ip ospf <process> area <area>": [
+     "NET-270 15.1.2",
+     "NET-270 16.1.2",
+     "NET-270 8.1.2"
+    ],
+    "router ospf <process>": [
+     "NET-270 16.1.2",
+     "NET-270 16.1.3",
+     "NET-270 16.1.4",
+     "NET-270 16.1.5",
+     "NET-270 24.1.2",
+     "NET-270 24.1.6",
+     "NET-270 26.1.2",
+     "NET-270 8.1.2",
+     "NET-270 9.1.2",
+     "NET-270 9.1.3",
+     "Networking 16.1.2",
+     "Networking 16.1.4",
+     "Networking 16.1.5",
+     "Networking 24.1.2",
+     "Networking 24.1.6"
+    ],
+    "router-id <router-id>": [
+     "NET-270 10.1.2",
+     "NET-270 16.1.2",
+     "NET-270 16.1.3",
+     "NET-270 16.1.4",
+     "NET-270 16.1.5",
+     "NET-270 24.1.2",
+     "NET-270 24.1.6",
+     "NET-270 26.1.2",
+     "NET-270 8.1.2",
+     "NET-270 9.1.2",
+     "NET-270 9.1.3",
+     "Networking 16.1.2",
+     "Networking 16.1.4",
+     "Networking 16.1.5",
+     "Networking 24.1.2",
+     "Networking 24.1.6"
+    ]
+   }
+  ],
+  "OSPFv3": [
+   "global > router > address family",
+   [
+    "router ospfv3 <process>",
+    "router-id <router-id>",
+    "address-family ipv6 unicast",
+    "exit-address-family",
+    "exit",
+    "interface <port>",
+    "ospfv3 <process> ipv6 area <area>"
+   ],
+   "Enable IPv6 routing first. Check support for address-family syntax and verify link-local addressing.",
+   {
+    "address-family ipv6 unicast": [
+     "NET-270 10.1.2",
+     "NET-270 11.1.3",
+     "NET-270 12.1.2",
+     "NET-270 12.1.3"
+    ],
+    "interface <port>": [
+     "NET-225 10.1.5",
+     "NET-225 10.2.6",
+     "NET-225 10.6.11",
+     "NET-225 10.6.12",
+     "NET-225 10.8.2",
+     "NET-225 12.6.2",
+     "NET-225 2.3.11",
+     "NET-225 2.6.6",
+     "NET-225 5.5.2",
+     "NET-225 lab",
+     "NET-270 1.1.2",
+     "NET-270 10.1.2",
+     "NET-270 11.1.2",
+     "NET-270 11.1.3",
+     "NET-270 12.1.2",
+     "NET-270 12.1.3",
+     "NET-270 15.1.2",
+     "NET-270 15.1.3",
+     "NET-270 15.1.4",
+     "NET-270 15.1.5",
+     "NET-270 15.1.6",
+     "NET-270 16.1.2",
+     "NET-270 16.1.3",
+     "NET-270 16.1.4",
+     "NET-270 16.1.5",
+     "NET-270 2.1.2",
+     "NET-270 24.1.2",
+     "NET-270 24.1.3",
+     "NET-270 24.1.4",
+     "NET-270 24.1.5",
+     "NET-270 24.1.6",
+     "NET-270 26.1.2",
+     "NET-270 26.1.3",
+     "NET-270 26.1.4",
+     "NET-270 26.1.6",
+     "NET-270 28.1.3",
+     "NET-270 28.1.4",
+     "NET-270 28.1.5",
+     "NET-270 3.1.2",
+     "NET-270 4.1.2",
+     "NET-270 5.1.2",
+     "NET-270 5.1.3",
+     "NET-270 5.1.4",
+     "NET-270 6.1.2",
+     "NET-270 6.1.3",
+     "NET-270 8.1.2",
+     "NET-270 9.1.2",
+     "NET-270 9.1.3",
+     "NET-270 lab",
+     "Networking 15.1.5",
+     "Networking 16.1.2",
+     "Networking 16.1.4",
+     "Networking 16.1.5",
+     "Networking 24.1.2",
+     "Networking 24.1.3",
+     "Networking 24.1.4",
+     "Networking 24.1.6"
+    ],
+    "ospfv3 <process> ipv6 area <area>": [
+     "NET-270 10.1.2"
+    ],
+    "router ospfv3 <process>": [
+     "NET-270 10.1.2"
+    ],
+    "router-id <router-id>": [
+     "NET-270 10.1.2",
+     "NET-270 16.1.2",
+     "NET-270 16.1.3",
+     "NET-270 16.1.4",
+     "NET-270 16.1.5",
+     "NET-270 24.1.2",
+     "NET-270 24.1.6",
+     "NET-270 26.1.2",
+     "NET-270 8.1.2",
+     "NET-270 9.1.2",
+     "NET-270 9.1.3",
+     "Networking 16.1.2",
+     "Networking 16.1.4",
+     "Networking 16.1.5",
+     "Networking 24.1.2",
+     "Networking 24.1.6"
+    ]
+   }
+  ],
+  "Route redistribution": [
+   "global > route map",
+   [
+    "ip prefix-list <list> seq <sequence> permit <prefix>/<length>",
+    "route-map <policy> permit <sequence>",
+    "match ip address prefix-list <list>"
+   ],
+   "This builds a filter only. Check implicit deny, loop prevention and metrics before applying redistribution.",
+   {
+    "ip prefix-list <list> seq <sequence> permit <prefix>/<length>": [
+     "NET-270 12.1.2",
+     "NET-270 12.1.3"
+    ],
+    "match ip address prefix-list <list>": [
+     "NET-270 12.1.2",
+     "NET-270 12.1.3"
+    ],
+    "route-map <policy> permit <sequence>": [
+     "NET-270 12.1.2",
+     "NET-270 12.1.3"
+    ]
+   }
+  ],
+  "Spanning tree": [
+   "global",
+   [
+    "spanning-tree mode rapid-pvst",
+    "spanning-tree vlan <vlan-id> root primary"
+   ],
+   "Pick the intended root after reviewing the topology. A mode change can trigger reconvergence.",
+   {
+    "spanning-tree mode rapid-pvst": [
+     "NET-270 2.1.2",
+     "NET-270 26.1.2",
+     "NET-270 26.1.6",
+     "NET-270 3.1.2",
+     "NET-270 4.1.2",
+     "NET-270 5.1.2",
+     "NET-270 5.1.4"
+    ],
+    "spanning-tree vlan <vlan-id> root primary": [
+     "NET-270 24.1.6",
+     "NET-270 3.1.2"
+    ]
+   }
+  ],
+  "Time synchronization": [
+   "global",
+   [
+    "ntp server <trusted-server>"
+   ],
+   "Use an approved time source and the authentication policy of the site.",
+   {
+    "ntp server <trusted-server>": [
+     "NET-225 10.8.2",
+     "NET-270 15.1.2",
+     "NET-270 24.1.3",
+     "NET-270 24.1.4",
+     "NET-270 lab",
+     "Networking 24.1.3",
+     "Networking 24.1.4"
+    ]
+   }
+  ],
+  "VLAN and trunks": [
+   "global > interface",
+   [
+    "vlan <vlan-id>",
+    "exit",
+    "interface <port>",
+    "switchport mode access",
+    "switchport access vlan <vlan-id>"
+   ],
+   "Use only on the intended endpoint port. Changing its VLAN interrupts existing connectivity.",
+   {
+    "interface <port>": [
+     "NET-225 10.1.5",
+     "NET-225 10.2.6",
+     "NET-225 10.6.11",
+     "NET-225 10.6.12",
+     "NET-225 10.8.2",
+     "NET-225 12.6.2",
+     "NET-225 2.3.11",
+     "NET-225 2.6.6",
+     "NET-225 5.5.2",
+     "NET-225 lab",
+     "NET-270 1.1.2",
+     "NET-270 10.1.2",
+     "NET-270 11.1.2",
+     "NET-270 11.1.3",
+     "NET-270 12.1.2",
+     "NET-270 12.1.3",
+     "NET-270 15.1.2",
+     "NET-270 15.1.3",
+     "NET-270 15.1.4",
+     "NET-270 15.1.5",
+     "NET-270 15.1.6",
+     "NET-270 16.1.2",
+     "NET-270 16.1.3",
+     "NET-270 16.1.4",
+     "NET-270 16.1.5",
+     "NET-270 2.1.2",
+     "NET-270 24.1.2",
+     "NET-270 24.1.3",
+     "NET-270 24.1.4",
+     "NET-270 24.1.5",
+     "NET-270 24.1.6",
+     "NET-270 26.1.2",
+     "NET-270 26.1.3",
+     "NET-270 26.1.4",
+     "NET-270 26.1.6",
+     "NET-270 28.1.3",
+     "NET-270 28.1.4",
+     "NET-270 28.1.5",
+     "NET-270 3.1.2",
+     "NET-270 4.1.2",
+     "NET-270 5.1.2",
+     "NET-270 5.1.3",
+     "NET-270 5.1.4",
+     "NET-270 6.1.2",
+     "NET-270 6.1.3",
+     "NET-270 8.1.2",
+     "NET-270 9.1.2",
+     "NET-270 9.1.3",
+     "NET-270 lab",
+     "Networking 15.1.5",
+     "Networking 16.1.2",
+     "Networking 16.1.4",
+     "Networking 16.1.5",
+     "Networking 24.1.2",
+     "Networking 24.1.3",
+     "Networking 24.1.4",
+     "Networking 24.1.6"
+    ],
+    "switchport access vlan <vlan-id>": [
+     "NET-270 1.1.2",
+     "NET-270 15.1.3",
+     "NET-270 15.1.4",
+     "NET-270 15.1.5",
+     "NET-270 24.1.5",
+     "NET-270 24.1.6",
+     "NET-270 5.1.2",
+     "NET-270 6.1.3",
+     "NET-270 lab",
+     "Networking 24.1.6"
+    ],
+    "switchport mode access": [
+     "NET-270 1.1.2",
+     "NET-270 15.1.3",
+     "NET-270 15.1.4",
+     "NET-270 15.1.5",
+     "NET-270 15.1.6",
+     "NET-270 24.1.3",
+     "NET-270 24.1.4",
+     "NET-270 24.1.5",
+     "NET-270 24.1.6",
+     "NET-270 26.1.2",
+     "NET-270 26.1.3",
+     "NET-270 26.1.4",
+     "NET-270 26.1.6",
+     "NET-270 5.1.2",
+     "NET-270 6.1.3",
+     "NET-270 lab",
+     "Networking 24.1.6"
+    ],
+    "vlan <vlan-id>": [
+     "NET-225 10.6.11",
+     "NET-225 10.6.12",
+     "NET-225 10.8.2",
+     "NET-225 12.6.1",
+     "NET-225 12.6.2",
+     "NET-225 5.5.2",
+     "NET-270 1.1.2",
+     "NET-270 15.1.2",
+     "NET-270 15.1.3",
+     "NET-270 15.1.4",
+     "NET-270 15.1.5",
+     "NET-270 15.1.6",
+     "NET-270 2.1.2",
+     "NET-270 24.1.3",
+     "NET-270 24.1.4",
+     "NET-270 24.1.5",
+     "NET-270 24.1.6",
+     "NET-270 26.1.2",
+     "NET-270 26.1.3",
+     "NET-270 26.1.4",
+     "NET-270 26.1.6",
+     "NET-270 3.1.2",
+     "NET-270 4.1.2",
+     "NET-270 5.1.2",
+     "NET-270 6.1.3",
+     "NET-270 lab",
+     "Networking 15.1.5",
+     "Networking 24.1.3",
+     "Networking 24.1.4",
+     "Networking 24.1.6"
+    ]
+   }
+  ],
+  "VLAN trunk": [
+   "global > interface",
+   [
+    "interface <port>",
+    "switchport mode trunk",
+    "switchport trunk allowed vlan add <vlan-id>"
+   ],
+   "Coordinate both ends. Add preserves the existing permitted list. Verify the VLAN exists first.",
+   {
+    "interface <port>": [
+     "NET-225 10.1.5",
+     "NET-225 10.2.6",
+     "NET-225 10.6.11",
+     "NET-225 10.6.12",
+     "NET-225 10.8.2",
+     "NET-225 12.6.2",
+     "NET-225 2.3.11",
+     "NET-225 2.6.6",
+     "NET-225 5.5.2",
+     "NET-225 lab",
+     "NET-270 1.1.2",
+     "NET-270 10.1.2",
+     "NET-270 11.1.2",
+     "NET-270 11.1.3",
+     "NET-270 12.1.2",
+     "NET-270 12.1.3",
+     "NET-270 15.1.2",
+     "NET-270 15.1.3",
+     "NET-270 15.1.4",
+     "NET-270 15.1.5",
+     "NET-270 15.1.6",
+     "NET-270 16.1.2",
+     "NET-270 16.1.3",
+     "NET-270 16.1.4",
+     "NET-270 16.1.5",
+     "NET-270 2.1.2",
+     "NET-270 24.1.2",
+     "NET-270 24.1.3",
+     "NET-270 24.1.4",
+     "NET-270 24.1.5",
+     "NET-270 24.1.6",
+     "NET-270 26.1.2",
+     "NET-270 26.1.3",
+     "NET-270 26.1.4",
+     "NET-270 26.1.6",
+     "NET-270 28.1.3",
+     "NET-270 28.1.4",
+     "NET-270 28.1.5",
+     "NET-270 3.1.2",
+     "NET-270 4.1.2",
+     "NET-270 5.1.2",
+     "NET-270 5.1.3",
+     "NET-270 5.1.4",
+     "NET-270 6.1.2",
+     "NET-270 6.1.3",
+     "NET-270 8.1.2",
+     "NET-270 9.1.2",
+     "NET-270 9.1.3",
+     "NET-270 lab",
+     "Networking 15.1.5",
+     "Networking 16.1.2",
+     "Networking 16.1.4",
+     "Networking 16.1.5",
+     "Networking 24.1.2",
+     "Networking 24.1.3",
+     "Networking 24.1.4",
+     "Networking 24.1.6"
+    ],
+    "switchport mode trunk": [
+     "NET-270 1.1.2",
+     "NET-270 15.1.3",
+     "NET-270 15.1.4",
+     "NET-270 15.1.5",
+     "NET-270 2.1.2",
+     "NET-270 24.1.3",
+     "NET-270 24.1.4",
+     "NET-270 24.1.5",
+     "NET-270 24.1.6",
+     "NET-270 26.1.3",
+     "NET-270 26.1.4",
+     "NET-270 3.1.2",
+     "NET-270 4.1.2",
+     "NET-270 5.1.2",
+     "NET-270 5.1.3",
+     "NET-270 5.1.4",
+     "NET-270 6.1.3",
+     "NET-270 lab"
+    ]
+   }
+  ],
+  "VRF forwarding": [
+   "global > VRF",
+   [
+    "vrf definition <vrf>",
+    "address-family ipv4",
+    "exit-address-family"
+   ],
+   "Create the table first. Moving a live interface to a VRF can remove its address.",
+   {
+    "address-family ipv4": [
+     "NET-270 11.1.2",
+     "NET-270 6.1.3"
+    ],
+    "vrf definition <vrf>": [
+     "NET-270 6.1.3"
+    ]
+   }
+  ],
+  "VRRP": [
+   "interface, classic IPv4 syntax",
+   [
+    "vrrp <group> ip <virtual-ip>",
+    "vrrp <group> priority <priority>"
+   ],
+   "Check the VRRP version. Address-family mode uses different syntax.",
+   {}
+  ]
+ },
+ "topics": [
+  [
+   "Interface state",
+   "link down ports address admin shutdown",
+   [
+    "show ip interface brief",
+    "show interfaces",
+    "show interfaces counters"
+   ],
+   "Compare administrative and line protocol state. Check speed, duplex and rising error counters before changing configuration."
+  ],
+  [
+   "VLAN and trunks",
+   "tagging dot1q native vlan switchport network isolation",
+   [
+    "show vlan brief",
+    "show interfaces trunk",
+    "show interfaces switchport"
+   ],
+   "Check VLAN existence, operational trunk state and the allowed list at both ends. Native VLANs should agree."
+  ],
+  [
+   "MAC forwarding",
+   "mac address table learning",
+   [
+    "show mac address-table",
+    "show interfaces status"
+   ],
+   "Locate the learned port in the expected VLAN. An uplink entry may point to another switch."
+  ],
+  [
+   "Spanning tree",
+   "stp rstp root bridge blocked ports loop prevention",
+   [
+    "show spanning-tree root",
+    "show spanning-tree",
+    "show spanning-tree blockedports"
+   ],
+   "Compare root IDs and port roles per VLAN. A blocking alternate path can be normal."
+  ],
+  [
+   "Multiple spanning tree",
+   "mst region instance mapping",
+   [
+    "show spanning-tree mst configuration",
+    "show spanning-tree mst"
+   ],
+   "Compare region name, revision and VLAN mapping before investigating instance roots."
+  ],
+  [
+   "EtherChannel",
+   "lacp bundle port channel suspended members",
+   [
+    "show etherchannel summary",
+    "show lacp neighbor",
+    "show interfaces trunk"
+   ],
+   "Check which links are bundled, partner identities and matching trunk settings on the logical channel."
+  ],
+  [
+   "First hop redundancy",
+   "hsrp standby active gateway failover",
+   [
+    "show standby brief",
+    "show standby",
+    "show track"
+   ],
+   "Check active and standby roles, virtual IP, priorities and tracked objects on both peers."
+  ],
+  [
+   "VRRP",
+   "gateway master backup virtual router",
+   [
+    "show vrrp brief",
+    "show vrrp"
+   ],
+   "Compare the elected router and backup priorities for the same group and interface."
+  ],
+  [
+   "GLBP",
+   "gateway load balancing avg avf",
+   [
+    "show glbp brief",
+    "show glbp"
+   ],
+   "Distinguish the active virtual gateway from the forwarders before diagnosing host distribution."
+  ],
+  [
+   "IPv4 routing",
+   "routing table routes longest prefix administrative distance",
+   [
+    "show ip route",
+    "show ip protocols",
+    "show ip cef"
+   ],
+   "Compare installed routes with protocol advertisements and forwarding entries. Resolve the next hop in the correct routing table."
+  ],
+  [
+   "IPv6 routing",
+   "ipv6 neighbor discovery next hop",
+   [
+    "show ipv6 interface brief",
+    "show ipv6 neighbors",
+    "show ipv6 route"
+   ],
+   "Verify a usable IPv6 address, link-local neighbor resolution and an installed path."
+  ],
+  [
+   "OSPF adjacency",
+   "ospf neighbors stuck exstart full two way",
+   [
+    "show ip ospf neighbor",
+    "show ip ospf interface brief",
+    "show ip ospf interface"
+   ],
+   "Compare areas, network type, timers and MTU. Two DROTHERs can stay 2-Way on a broadcast segment."
+  ],
+  [
+   "OSPF database",
+   "lsa lsdb missing interarea summary routes abr",
+   [
+    "show ip ospf database",
+    "show ip route ospf",
+    "show ip ospf border-routers"
+   ],
+   "Trace the prefix from its originating area through the ABR. An LSA need not become the installed route."
+  ],
+  [
+   "OSPFv3",
+   "ipv6 ospfv3 multiarea adjacency",
+   [
+    "show ospfv3 neighbor",
+    "show ospfv3 interface brief",
+    "show ospfv3 database",
+    "show ipv6 route ospf"
+   ],
+   "Match the address family, area and interface instance. Check the link-local next hop."
+  ],
+  [
+   "EIGRP adjacency",
+   "eigrp neighbors timers passive",
+   [
+    "show ip eigrp neighbors",
+    "show ip eigrp interfaces",
+    "show ip protocols"
+   ],
+   "Compare AS, enabled interfaces and K values. A repeatedly resetting uptime indicates an unstable adjacency."
+  ],
+  [
+   "EIGRP topology",
+   "dual successor feasible distance active",
+   [
+    "show ip eigrp topology",
+    "show ip eigrp traffic",
+    "show ip route"
+   ],
+   "Compare reported and feasible distances. Active means a query is in progress, not a healthy selected route."
+  ],
+  [
+   "BGP sessions",
+   "ebgp ibgp peers idle active established",
+   [
+    "show ip bgp summary",
+    "show ip bgp neighbors",
+    "show ip route"
+   ],
+   "Check peer state, AS and transport reachability. A numeric prefix count can indicate Established even when zero."
+  ],
+  [
+   "BGP selection",
+   "best path local preference as path next hop",
+   [
+    "show ip bgp",
+    "show ip route",
+    "show ip cef"
+   ],
+   "Check next-hop reachability, policy and the selected path. Compare BGP with the installed route."
+  ],
+  [
+   "Route redistribution",
+   "route map prefix list filtering route tags",
+   [
+    "show ip protocols",
+    "show route-map",
+    "show ip prefix-list",
+    "show ip route"
+   ],
+   "Follow the prefix across the protocol boundary. Check sequence order, match counters and route tags."
+  ],
+  [
+   "VRF forwarding",
+   "vrf lite routing separation",
+   [
+    "show vrf",
+    "show ip vrf interfaces",
+    "show ip route vrf <vrf>"
+   ],
+   "Check interface membership and routes inside that VRF. The global table can give a different answer."
+  ],
+  [
+   "MPLS labels",
+   "ldp forwarding table",
+   [
+    "show mpls ldp neighbor",
+    "show mpls forwarding-table",
+    "show ip route"
+   ],
+   "Verify the IGP path before checking LDP adjacency and label operations. Requires an MPLS-capable platform."
+  ],
+  [
+   "GRE tunnel",
+   "tunnel overlay underlay",
+   [
+    "show interfaces tunnel <number>",
+    "show ip route",
+    "show ip interface brief"
+   ],
+   "Check tunnel state and confirm that the path to the outer destination does not depend on the tunnel itself."
+  ],
+  [
+   "Traffic classes",
+   "qos drops policing shaping",
+   [
+    "show policy-map interface",
+    "show class-map",
+    "show policy-map"
+   ],
+   "Check attachment direction and changes in per-class counters during a known workload."
+  ],
+  [
+   "Time synchronization",
+   "ntp clock offset stratum",
+   [
+    "show clock detail",
+    "show ntp status",
+    "show ntp associations"
+   ],
+   "Check selected source, reachability and offset. Clock display alone does not establish synchronization."
+  ],
+  [
+   "IP SLA",
+   "tracking probe latency reachability",
+   [
+    "show ip sla summary",
+    "show ip sla statistics",
+    "show track"
+   ],
+   "Check the latest return code and probe timing before interpreting the tracked state."
+  ],
+  [
+   "NetFlow",
+   "flow exporter monitor telemetry",
+   [
+    "show flow monitor",
+    "show flow exporter",
+    "show ip flow interface"
+   ],
+   "Identify enabled interfaces and compare export counters. Traditional and Flexible NetFlow use different commands."
+  ],
+  [
+   "Hardware health",
+   "inventory environment temperature power",
+   [
+    "show version",
+    "show inventory",
+    "show environment"
+   ],
+   "Identify the platform and software release before comparing component and sensor status. Redact serial numbers when sharing."
+  ],
+  [
+   "NAT status",
+   "address translation statistics",
+   [
+    "show ip nat statistics",
+    "show ip nat translations"
+   ],
+   "Check inside and outside roles and whether a known test connection created a mapping."
+  ],
+  [
+   "Layer two neighbors",
+   "cdp lldp local cabling",
+   [
+    "show cdp neighbors",
+    "show lldp neighbors"
+   ],
+   "On an administered switch, compare the adjacent port with the cabling plan. Missing advertisements do not prove a link is down."
+  ],
+  [
+   "DHCP relay",
+   "dhcp leases pool exhaustion",
+   [
+    "show ip dhcp pool",
+    "show ip dhcp binding",
+    "show ip interface"
+   ],
+   "Check pool capacity on the server and helper addresses on the client VLAN interface."
+  ]
+ ]
+}

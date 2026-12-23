@@ -1,0 +1,168 @@
+#!/usr/bin/python3 -I
+"""Read-only Herizon boot identity diagnostics; never a firmware repair command.
+
+The inherited Debian EFI directory can be required by the signed GRUB binary.
+No label observation here authorizes rewriting that loader, firmware variables,
+BootOrder/BootNext, Secure Boot, an ESP directory, a timeout or a default.
+"""
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+import uuid
+
+EFIBOOTMGR = '/usr/bin/efibootmgr'
+FINDMNT = '/usr/bin/findmnt'
+EXPECTED_LABELS = frozenset(('Herizon', 'Herizon Linux', 'Herizon OS'))
+
+
+def _plain_bytes(root, relative, limit=131072):
+    path = root / relative
+    for parent in (path.parent, *path.parents):
+        if parent == root:
+            break
+        if parent.is_symlink():
+            raise ValueError('Linked identity/configuration parent')
+    if path.is_symlink() or not path.is_file() or path.stat().st_nlink != 1 or path.stat().st_size > limit:
+        raise ValueError('Missing, linked or oversized identity/configuration file')
+    return path.read_bytes()
+
+
+def _identity(root, relative):
+    path = root / relative
+    if relative == 'etc/os-release' and path.is_symlink():
+        if os.readlink(path) != '../usr/lib/os-release':
+            raise ValueError('Foreign os-release link')
+        relative = 'usr/lib/os-release'
+    fields = {}
+    for line in _plain_bytes(root, relative, 4096).decode('utf-8').splitlines():
+        if not line or line.startswith('#'):
+            continue
+        if '=' not in line:
+            raise ValueError('Malformed release identity')
+        key, value = line.split('=', 1)
+        if key in fields:
+            raise ValueError('Duplicate release identity field')
+        fields[key] = value.strip('\"\'')
+    return fields
+
+
+def _parse_firmware(text):
+    current = re.findall(r'^BootCurrent: ([0-9A-Fa-f]{4})$', text, re.M)
+    orders = re.findall(r'^BootOrder: ([0-9A-Fa-f,]+)$', text, re.M)
+    if len(current) != 1 or len(orders) != 1:
+        raise ValueError('Missing or ambiguous BootCurrent/BootOrder')
+    entries = []
+    for line in text.splitlines():
+        match = re.fullmatch(r'Boot([0-9A-Fa-f]{4})(\*)?\s+(.+?)[\t ]+((?:HD|PciRoot|VenHw|BBS|FvFile|USB|MAC)\(.*)', line)
+        if match:
+            entries.append(dict(number=match[1].upper(), active=bool(match[2]), label=match[3], device_path=match[4]))
+    if len({row['number'] for row in entries}) != len(entries):
+        raise ValueError('Duplicate firmware entry number')
+    selected = [row for row in entries if row['number'] == current[0].upper()]
+    if len(selected) != 1:
+        raise ValueError('Current entry is absent or unparseable')
+    order = [value.upper() for value in orders[0].split(',')]
+    if len(set(order)) != len(order):
+        raise ValueError('BootOrder contains duplicate numbers')
+    return selected[0], order, [row for row in entries if row is not selected[0]]
+
+
+def _command(argv, runner):
+    result = runner(argv, capture_output=True, text=True, encoding='utf-8', errors='replace',
+                    timeout=5, check=False, env={'PATH': '/usr/sbin:/usr/bin:/sbin:/bin', 'LC_ALL': 'C'})
+    if result.returncode != 0:
+        raise RuntimeError('Read-only command failed: ' + Path(argv[0]).name + ': ' + str(result.stderr)[-300:])
+    if not isinstance(result.stdout, str) or len(result.stdout.encode('utf-8')) > 131072:
+        raise RuntimeError('Read-only command returned oversized or nontext data')
+    return result.stdout
+
+
+def audit(root=Path('/'), *, runner=None, tool_available=None):
+    """Inspect metadata only. A GPT match is not proof of boot-chain integrity."""
+    root = Path(root).resolve(strict=True)
+    result = dict(schema='herizon/boot-identity-audit/v1', status='NOT_CHECKED',
+                  firmware_mutated=False, firmware_repair_supported=False,
+                  note='Read-only metadata; no native boot/reboot or complete BOOT-09 acceptance.')
+    try:
+        installed = _identity(root, 'etc/os-release')
+        packaged = _identity(root, 'usr/share/herizon/os-release')
+        _plain_bytes(root, 'etc/herizon/installed', 4096)
+        if installed.get('ID') != 'herizon' or packaged.get('ID') != 'herizon':
+            return dict(result, status='REFUSED_IDENTITY')
+        if (not installed.get('VERSION_ID') or not packaged.get('VERSION_ID')
+                or installed['VERSION_ID'] != packaged['VERSION_ID']):
+            return dict(result, status='STALE_RELEASE_IDENTITY', installed_version=installed.get('VERSION_ID'), packaged_version=packaged.get('VERSION_ID'))
+    except (OSError, ValueError, UnicodeError) as exc:
+        return dict(result, status='REFUSED_IDENTITY', error=str(exc))
+    grub = dict(readable=False)
+    try:
+        import hashlib
+        raw = _plain_bytes(root, 'boot/grub/grub.cfg')
+        text = raw.decode('utf-8')
+        grub = dict(readable=True, sha256=hashlib.sha256(raw).hexdigest(),
+                    defaults=re.findall(r'^\s*set default=(.+)$', text, re.M),
+                    timeouts=re.findall(r'^\s*set timeout=(.+)$', text, re.M),
+                    herizon_menu_present='Herizon' in text,
+                    interpretation='Literal definitions only; conditional GRUB code is not evaluated.')
+    except (OSError, ValueError, UnicodeError) as exc:
+        grub['error'] = str(exc)
+    result['grub_config'] = grub
+    if not (root / 'sys/firmware/efi').is_dir():
+        return dict(result, status='NOT_APPLICABLE_LEGACY_BIOS')
+    available = tool_available or (lambda p: Path(p).is_file() and os.access(p, os.X_OK))
+    missing = [tool for tool in (EFIBOOTMGR, FINDMNT) if not available(tool)]
+    if missing:
+        return dict(result, status='NOT_CHECKED_MISSING_TOOL', missing_tools=missing)
+    execute = runner or subprocess.run
+    try:
+        version = _command([EFIBOOTMGR, '--version'], execute).strip()[:200]
+        firmware = _command([EFIBOOTMGR, '--verbose'], execute)
+        mount = json.loads(_command([FINDMNT, '--json', '--target', '/boot/efi', '--output', 'TARGET,SOURCE,FSTYPE,PARTUUID'], execute))
+    except (OSError, RuntimeError, subprocess.TimeoutExpired) as exc:
+        return dict(result, status='NOT_CHECKED_COMMAND_FAILED', error=str(exc))
+    except (ValueError, TypeError) as exc:
+        return dict(result, status='NOT_CHECKED_MOUNT_FIELDS', error=str(exc))
+    result['efibootmgr_version'] = version
+    try:
+        selected, order, others = _parse_firmware(firmware)
+    except ValueError as exc:
+        return dict(result, status='NOT_CHECKED_AMBIGUOUS_FIRMWARE', error=str(exc))
+    result.update(current_entry=selected, boot_order=order, other_entries=others)
+    next_entries = re.findall(r'^BootNext: ([0-9A-Fa-f]{4})$', firmware, re.M)
+    timeouts = re.findall(r'^Timeout: ([0-9]{1,8}) seconds$', firmware, re.M)
+    if len(next_entries) > 1 or len(timeouts) > 1:
+        return dict(result, status='NOT_CHECKED_AMBIGUOUS_FIRMWARE')
+    result['boot_next'] = next_entries[0].upper() if next_entries else None
+    result['firmware_timeout_seconds'] = int(timeouts[0]) if timeouts else None
+    try:
+        filesystems = mount['filesystems']
+        if not isinstance(filesystems, list) or len(filesystems) != 1:
+            raise ValueError('Exactly one ESP mount required')
+        esp = filesystems[0]
+        if esp.get('target') != '/boot/efi' or esp.get('fstype') not in ('vfat', 'fat', 'msdos'):
+            raise ValueError('Expected exact mounted FAT ESP')
+        partuuid = str(uuid.UUID(esp['partuuid']))
+        device = selected['device_path']
+        harddrive = re.fullmatch(r'HD\([0-9]+,GPT,([0-9A-Fa-f-]{36}),0x[0-9a-fA-F]+,0x[0-9a-fA-F]+\)/File\((\\EFI\\[^)]+\.EFI)\).*', device, re.I)
+        if harddrive is None:
+            raise ValueError('Current loader is not one unambiguous GPT EFI file path')
+        entry_uuid = str(uuid.UUID(harddrive[1]))
+        selected['loader'] = harddrive[2]
+        result['mounted_esp_partuuid'] = partuuid
+        result['mounted_esp_source'] = esp.get('source')
+        if entry_uuid != partuuid:
+            return dict(result, status='ESP_MISMATCH')
+    except (KeyError, ValueError, TypeError, AttributeError) as exc:
+        return dict(result, status='NOT_CHECKED_MOUNT_FIELDS', error=str(exc))
+    return dict(result, status='LABEL_MATCH_METADATA_ONLY' if selected['label'] in EXPECTED_LABELS else 'LABEL_MISMATCH',
+                attribution='Current entry targets the mounted ESP; this does not establish a trusted loader/root chain.',
+                repair='No in-place label rename is exposed by the reviewed efibootmgr main source. Preserve the existing loader and all firmware variables; no delete/recreate fallback.')
+
+
+if __name__ == '__main__':
+    import sys
+    if len(sys.argv) != 1:
+        raise SystemExit('boot-identity takes no arguments and performs read-only diagnostics')
+    print(json.dumps(audit(), indent=2))

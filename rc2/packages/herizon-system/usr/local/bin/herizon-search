@@ -1,0 +1,4 @@
+#!/bin/sh
+export PYTHONPATH=/opt/herizon:/opt/herizon/python
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 TOKENIZERS_PARALLELISM=false
+exec /usr/bin/python3 -m li.search_ui "$@"

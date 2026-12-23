@@ -1,0 +1,8 @@
+Package: herizon-development-tools
+Version: 1.2.4.1~rc.2-11
+Architecture: amd64
+Maintainer: JE Horizon LLC <support@jehorizon.com>
+Section: misc
+Priority: optional
+Depends: libc6 (>= 2.36)
+Description: Herizon installed system integration
