@@ -1,0 +1,41 @@
+[Unit]
+Description=Herizon owner settings peer verifier
+
+[Service]
+Type=exec
+User=root
+Group=root
+ExecStart=/usr/bin/python3 -IB /usr/lib/herizon/herizon-owner-check.py
+StandardInput=socket
+StandardOutput=socket
+StandardError=journal
+RuntimeMaxSec=5s
+
+# The capability is scoped to this fixed-purpose verifier. Procfs uses the
+# ptrace access check to protect the executable inode of a privileged peer.
+CapabilityBoundingSet=CAP_SYS_PTRACE
+AmbientCapabilities=
+NoNewPrivileges=yes
+SystemCallArchitectures=native
+SystemCallFilter=~@debug @mount @module @raw-io @reboot @swap
+SystemCallFilter=~ptrace process_vm_readv process_vm_writev pidfd_getfd kcmp
+SystemCallErrorNumber=EPERM
+RestrictAddressFamilies=AF_UNIX
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+PrivateNetwork=yes
+PrivateDevices=yes
+PrivateTmp=yes
+ProcSubset=pid
+ProtectHome=yes
+ProtectSystem=strict
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+UMask=0077

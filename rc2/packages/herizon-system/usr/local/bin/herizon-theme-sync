@@ -1,0 +1,168 @@
+#!/usr/bin/env python3
+"""Synchronize XFCE 4.20 Appearance theme globally across XFWM4, panel, icons, GTK3/4, and Herizon apps."""
+from __future__ import annotations
+
+import os
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+DARK_FALLBACK_GTK = "Greybird-dark"
+LIGHT_FALLBACK_GTK = "Greybird"
+DARK_FALLBACK_WM = "Greybird-dark"
+LIGHT_FALLBACK_WM = "Greybird"
+THEMES_DIR = Path("/usr/share/themes")
+ICONS_DIR = Path("/usr/share/icons")
+
+
+def _xfconf_get(channel: str, prop: str) -> str:
+    try:
+        r = subprocess.run(
+            ["xfconf-query", "-c", channel, "-p", prop],
+            capture_output=True, text=True, timeout=5,
+        )
+        return r.stdout.strip() if r.returncode == 0 else ""
+    except (OSError, subprocess.SubprocessError):
+        return ""
+
+
+def _xfconf_set(channel: str, prop: str, value: str, vtype: str = "string") -> None:
+    try:
+        r = subprocess.run(
+            ["xfconf-query", "-c", channel, "-p", prop, "-s", value],
+            capture_output=True, text=True, timeout=5,
+        )
+        if r.returncode != 0:
+            subprocess.run(
+                ["xfconf-query", "-c", channel, "-p", prop, "--create", "-t", vtype, "-s", value],
+                capture_output=True, text=True, timeout=5,
+            )
+    except (OSError, subprocess.SubprocessError):
+        pass
+
+
+def is_dark_theme(theme_name: str) -> bool:
+    name = (theme_name or "").strip().lower()
+    if not name:
+        return True
+    return "dark" in name or "noir" in name or "night" in name or "black" in name
+
+
+def _update_gtk_ini(path: Path, theme_name: str, dark: bool) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    lines = path.read_text(encoding="utf-8", errors="replace").splitlines() if path.is_file() else []
+    if not any(l.strip() == "[Settings]" for l in lines):
+        lines.insert(0, "[Settings]")
+    updates = {
+        "gtk-application-prefer-dark-theme": "1" if dark else "0",
+        "gtk-theme-name": theme_name,
+    }
+    seen = set()
+    out = []
+    for line in lines:
+        m = re.match(r"^\s*([A-Za-z0-9_-]+)\s*=", line)
+        if m and m.group(1) in updates:
+            key = m.group(1)
+            out.append(f"{key}={updates[key]}")
+            seen.add(key)
+        else:
+            out.append(line)
+    for key, val in updates.items():
+        if key not in seen:
+            out.append(f"{key}={val}")
+    tmp = path.with_suffix(".ini.tmp")
+    tmp.write_text("\n".join(out) + "\n", encoding="utf-8")
+    os.replace(tmp, path)
+
+
+def _write_mode_marker(dark: bool) -> None:
+    cfg = Path(os.environ.get("XDG_CONFIG_HOME") or (Path.home() / ".config")) / "herizon"
+    cfg.mkdir(parents=True, exist_ok=True)
+    target = cfg / "theme-mode"
+    tmp = cfg / "theme-mode.tmp"
+    tmp.write_text("dark\n" if dark else "light\n", encoding="utf-8")
+    os.replace(tmp, target)
+
+
+def sync_from_gtk_theme(theme_name: str) -> str:
+    theme_name = (theme_name or "").strip() or DARK_FALLBACK_GTK
+    dark = is_dark_theme(theme_name)
+
+    # 1. Sync XFWM4 window borders
+    if (THEMES_DIR / theme_name / "xfwm4").is_dir():
+        wm_theme = theme_name
+    else:
+        wm_theme = DARK_FALLBACK_WM if dark else LIGHT_FALLBACK_WM
+    if _xfconf_get("xfwm4", "/general/theme") != wm_theme:
+        _xfconf_set("xfwm4", "/general/theme", wm_theme, "string")
+
+    # 2. Sync XFCE 4.20 panel dark-mode toggle
+    want_panel_dark = "true" if dark else "false"
+    if _xfconf_get("xfce4-panel", "/panels/dark-mode") != want_panel_dark:
+        _xfconf_set("xfce4-panel", "/panels/dark-mode", want_panel_dark, "bool")
+
+    # 3. Sync Papirus icons if using default Papirus family
+    cur_icons = _xfconf_get("xsettings", "/Net/IconThemeName")
+    if not cur_icons or cur_icons.startswith("Papirus"):
+        if dark and (ICONS_DIR / "Papirus-Dark").is_dir():
+            want_icons = "Papirus-Dark"
+        elif not dark and (ICONS_DIR / "Papirus-Light").is_dir():
+            want_icons = "Papirus-Light"
+        elif (ICONS_DIR / "Papirus").is_dir():
+            want_icons = "Papirus"
+        else:
+            want_icons = cur_icons
+        if want_icons and want_icons != cur_icons:
+            _xfconf_set("xsettings", "/Net/IconThemeName", want_icons, "string")
+
+    # 4. Sync GTK 3 & GTK 4 settings.ini so Firefox, LibreOffice, and GTK apps follow
+    xdg_cfg = Path(os.environ.get("XDG_CONFIG_HOME") or (Path.home() / ".config"))
+    _update_gtk_ini(xdg_cfg / "gtk-3.0" / "settings.ini", theme_name, dark)
+    _update_gtk_ini(xdg_cfg / "gtk-4.0" / "settings.ini", theme_name, dark)
+
+    # 5. Write fast marker for Herizon Qt apps
+    _write_mode_marker(dark)
+    return "dark" if dark else "light"
+
+
+def set_mode(mode: str) -> str:
+    mode = mode.strip().lower()
+    if mode not in ("dark", "light"):
+        raise SystemExit("usage: herizon-theme-sync --set dark|light")
+    target_theme = DARK_FALLBACK_GTK if mode == "dark" else LIGHT_FALLBACK_GTK
+    _xfconf_set("xsettings", "/Net/ThemeName", target_theme, "string")
+    return sync_from_gtk_theme(target_theme)
+
+
+def watch() -> int:
+    sync_from_gtk_theme(_xfconf_get("xsettings", "/Net/ThemeName"))
+    proc = subprocess.Popen(
+        ["xfconf-query", "-c", "xsettings", "-m"],
+        stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True, bufsize=1,
+    )
+    assert proc.stdout is not None
+    try:
+        for line in proc.stdout:
+            if "/Net/ThemeName" in line:
+                sync_from_gtk_theme(_xfconf_get("xsettings", "/Net/ThemeName"))
+    except KeyboardInterrupt:
+        pass
+    finally:
+        proc.terminate()
+    return 0
+
+
+def main(argv=None) -> int:
+    args = list(sys.argv[1:] if argv is None else argv)
+    if args == ["--apply"]:
+        print(sync_from_gtk_theme(_xfconf_get("xsettings", "/Net/ThemeName")))
+        return 0
+    if len(args) == 2 and args[0] == "--set":
+        print(set_mode(args[1]))
+        return 0
+    return watch()
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

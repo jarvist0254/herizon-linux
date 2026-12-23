@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Herizon Linux by JE Horizon 1.2.4.1-rc.2 — Searchable Offline User Manual</title>
+<meta name="description" content="Official searchable offline User Manual for Herizon Linux by JE Horizon 1.2.4.1-rc.2 (Debian 13 + XFCE 4.20 with local CPU-only AI).">
+<style>
+:root {
+  --bg: #f6f8fa;
+  --surface: #ffffff;
+  --border: #d0dce3;
+  --text: #13232c;
+  --muted: #4b616e;
+  --accent: #0d7480;
+  --accent-bg: #e4f4f6;
+  --code-bg: #edf2f5;
+  --hero-bg: #102a36;
+  --hero-text: #f7f5ef;
+  --mark-bg: #ffe58f;
+  --mark-text: #13232c;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101b22;
+    --surface: #182630;
+    --border: #334955;
+    --text: #e5edf3;
+    --muted: #a4b8c4;
+    --accent: #79d4d9;
+    --accent-bg: #1f3942;
+    --code-bg: #0e1920;
+    --hero-bg: #0c1f29;
+    --hero-text: #f3f7f9;
+    --mark-bg: #e66a24;
+    --mark-text: #ffffff;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Noto Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+header.hero {
+  background: var(--hero-bg);
+  color: var(--hero-text);
+  padding: 32px 24px 28px;
+  border-bottom: 3px solid #e66a24;
+}
+header.hero .inner { max-width: 1140px; margin: 0 auto; }
+header.hero h1 { margin: 0 0 8px; font-size: clamp(26px, 4vw, 38px); line-height: 1.15; }
+header.hero p { margin: 4px 0; color: #cfdce3; font-size: 15px; }
+.badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(121, 212, 217, 0.16);
+  border: 1px solid rgba(121, 212, 217, 0.45);
+  color: #d4f5f4;
+  font-size: 13px;
+  font-weight: 600;
+}
+.search-bar {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.search-bar input {
+  flex: 1 1 320px;
+  max-width: 540px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #496675;
+  background: #142b37;
+  color: #f3f7f9;
+  font-size: 15px;
+}
+.search-bar input:focus { outline: 2px solid #79d4d9; border-color: #79d4d9; }
+.search-bar button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid #496675;
+  background: #203c4a;
+  color: #f3f7f9;
+  font-weight: 600;
+  cursor: pointer;
+}
+.search-bar button:hover { background: #294e60; }
+#search-status { font-size: 14px; color: #b5eff0; }
+.layout {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 26px 20px 64px;
+  display: grid;
+  grid-template-columns: 270px minmax(0, 1fr);
+  gap: 26px;
+  align-items: start;
+}
+nav.toc {
+  position: sticky;
+  top: 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px;
+}
+nav.toc h2 { margin: 0 0 10px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+nav.toc ol { margin: 0; padding-left: 18px; }
+nav.toc li { margin: 6px 0; font-size: 14px; }
+nav.toc a { color: var(--text); text-decoration: none; }
+nav.toc a:hover { color: var(--accent); text-decoration: underline; }
+main.doc {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 28px 34px;
+}
+main.doc section { padding-top: 20px; margin-top: 20px; border-top: 1px solid var(--border); }
+main.doc section:first-child { padding-top: 0; margin-top: 0; border-top: 0; }
+main.doc section.hidden { display: none; }
+h2 { margin: 0 0 12px; font-size: 22px; line-height: 1.25; }
+h3 { margin: 18px 0 8px; font-size: 17px; }
+a { color: var(--accent); }
+mark { background: var(--mark-bg); color: var(--mark-text); padding: 0 2px; border-radius: 3px; }
+code {
+  font-family: "DejaVu Sans Mono", Consolas, monospace;
+  font-size: 0.9em;
+  background: var(--code-bg);
+  padding: 2px 6px;
+  border-radius: 5px;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-size: 14px;
+  line-height: 1.5;
+}
+pre code { background: none; padding: 0; }
+.callout {
+  background: var(--accent-bg);
+  border-left: 4px solid var(--accent);
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin: 14px 0;
+}
+table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 15px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { background: var(--code-bg); font-weight: 600; }
+ul, ol { padding-left: 22px; }
+li { margin: 6px 0; }
+#no-results { display: none; padding: 24px; text-align: center; color: var(--muted); }
+footer { max-width: 1140px; margin: 0 auto; padding: 0 24px 36px; font-size: 14px; color: var(--muted); }
+@media (max-width: 820px) {
+  .layout { grid-template-columns: 1fr; }
+  nav.toc { position: static; }
+  main.doc { padding: 22px 18px; }
+}
+</style>
+</head>
+<body><nav>Quick guides · <a lang="tr" href="tr.html">Türkçe</a> · <a lang="de" href="de.html">Deutsch</a> · <a lang="it" href="it.html">Italiano</a> · <a lang="ru" href="ru.html">Русский</a> · <a lang="ko" href="ko.html">한국어</a> · <a lang="id" href="id.html">Bahasa Indonesia</a> · <a lang="es" href="es.html">Español</a> · <a lang="fr" href="fr.html">Français</a> · <a lang="pt" href="pt.html">Português</a> · <a lang="ar" href="ar.html">العربية</a> · <a lang="hi" href="hi.html">हिन्दी</a> · <a lang="zh" href="zh.html">简体中文</a> · <a lang="ja" href="ja.html">日本語</a> · <a lang="nl" href="nl.html">Nederlands</a> · <a lang="pl" href="pl.html">Polski</a> · <a lang="uk" href="uk.html">Українська</a> · <a lang="vi" href="vi.html">Tiếng Việt</a> · <a lang="bn" href="bn.html">বাংলা</a> · </nav>
+<header class="hero">
+  <div class="inner">
+    <h1>Herizon Linux by JE Horizon 1.2.4.1-rc.2 — User Manual</h1>
+    <p>Debian 13 (Trixie) with XFCE 4.20 and private, CPU-local offline AI built in.</p>
+    <div class="badges">
+      <span class="badge">Herizon 1.2.4.1-rc.2</span>
+      <span class="badge">Debian 13 (Trixie)</span>
+      <span class="badge">XFCE 4.20</span>
+      <span class="badge">100% Offline &amp; Searchable</span>
+    </div>
+    <div class="search-bar" role="search">
+      <input id="manual-search" type="search" placeholder="Search this offline manual (press / to focus, e.g. theme, docx, folder, scope, mothership)…" aria-label="Search Herizon Linux manual">
+      <button id="manual-clear" type="button">Clear</button>
+      <span id="search-status" aria-live="polite">12 sections · offline search ready</span>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="toc" aria-label="Manual sections">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#welcome">1. Welcome &amp; Accessing This Manual</a></li>
+      <li><a href="#quickstart">2. First-Time Linux Quick Start</a></li>
+      <li><a href="#desktop">3. Desktop Tour &amp; Apps</a></li>
+      <li><a href="#themes">4. Changing Themes (Light / Dark)</a></li>
+      <li><a href="#chatbot">5. Herizon Chatbot &amp; Settings</a></li>
+      <li><a href="#privacy">6. Privacy, Permissions &amp; Receipts</a></li>
+      <li><a href="#search">7. Native Search &amp; Owner Scope</a></li>
+      <li><a href="#terminal">8. Smart Terminal (Shift+Tab)</a></li>
+      <li><a href="#software">9. Software, App Packs &amp; Updates</a></li>
+      <li><a href="#diagnostics">10. Diagnostics &amp; CLI Reference</a></li>
+      <li><a href="#roles">11. Roles: Desktop, Mothership, Sidecar</a></li>
+      <li><a href="#troubleshooting">12. Troubleshooting &amp; VMs</a></li>
+    </ol>
+  </nav>
+
+  <main class="doc" id="manual-doc">
+    <div id="no-results">No manual section matched your search. Try terms like <code>theme</code>, <code>docx</code>, <code>folder</code>, <code>scope</code>, <code>Shift+Tab</code>, or <code>Mothership</code>.</div>
+
+    <section id="welcome" data-keywords="version debian 13 xfce 4.20 manual documentation path man herizon">
+      <h2>1. Welcome &amp; Accessing This Manual</h2>
+      <p>Herizon Linux <code>1.2.4.1-rc.2</code> is built on <strong>Debian 13 (Trixie)</strong> with the <strong>XFCE 4.20</strong> desktop environment and private, CPU-local offline AI integrated across the desktop, file search, and Bash terminal.</p>
+      <ul>
+        <li><strong>Exact versions:</strong> Herizon Linux <code>1.2.4.1-rc.2</code> · Base OS: <strong>Debian 13 (Trixie)</strong> · Desktop: <strong>XFCE 4.20</strong> (never confuse Debian 13 with XFCE 4.20).</li>
+        <li><strong>100% local &amp; offline:</strong> Powered by a local <code>0.6 model</code> (Q8_0) plus local advisory models running on your CPU. No GPU or cloud account is required.</li>
+      </ul>
+      <div class="callout">
+        <strong>Where to open this manual anytime:</strong><br>
+        • Desktop menu: <strong>Herizon (top-left) → Herizon Linux Manual</strong><br>
+        • Chatbot: click <strong>Manual</strong> or <strong>Settings → Open User Manual…</strong><br>
+        • Terminal: <code>herizon-manual</code> (HTML), <code>herizon-manual --text</code>, or <code>man herizon</code><br>
+        • Files on disk: <code>/usr/share/doc/herizon/manual.html</code> and <code>/usr/share/doc/herizon/USER_MANUAL.md</code>
+      </div>
+    </section>
+
+    <section id="quickstart" data-keywords="word docx doc libreoffice writer folder directory mkdir create install software apps apt">
+      <h2>2. First-Time Linux Quick Start</h2>
+      <h3>Open or Edit a Microsoft Word (<code>.docx</code> / <code>.doc</code>) File</h3>
+      <p><strong>LibreOffice Writer</strong> is preinstalled (alongside Calc for <code>.xlsx</code> and Impress for <code>.pptx</code>):</p>
+      <ol>
+        <li>Double-click any <code>.docx</code> file in <strong>Thunar</strong> (File Manager), or right-click → <strong>Open With "LibreOffice Writer"</strong>.</li>
+        <li>Or open <strong>Herizon (top-left) → Office → LibreOffice Writer</strong> and press <code>Ctrl+O</code>.</li>
+        <li>In Terminal: <code>libreoffice /path/to/file.docx</code>.</li>
+      </ol>
+      <h3>Create a New Folder (Directory)</h3>
+      <ul>
+        <li><strong>File Manager (Thunar):</strong> Press <code>Ctrl+Shift+N</code> or right-click empty space → <strong>Create Folder…</strong>.</li>
+        <li><strong>Desktop:</strong> Right-click empty wallpaper → <strong>Create Folder…</strong>.</li>
+        <li><strong>Terminal:</strong> <code>mkdir -p ~/Documents/MyNewFolder</code></li>
+      </ul>
+      <h3>Install Software &amp; Applications</h3>
+      <ul>
+        <li><strong>Offline App Packs:</strong> Open <strong>Herizon Menu → Herizon App Packs</strong> (<code>herizon-app_pack_ui</code>) for Office, Creative, Development, Science, and Cybersecurity bundles.</li>
+        <li><strong>Debian 13 APT (online):</strong> Run <code>sudo apt update &amp;&amp; sudo apt install &lt;package&gt;</code> (for example, <code>sudo apt install gimp</code>).</li>
+      </ul>
+    </section>
+
+    <section id="desktop" data-keywords="xfce 4.20 panel dock chat bubble roll up shade window firefox libreoffice keepassxc vlc">
+      <h2>3. Desktop Tour &amp; Included Applications</h2>
+      <p>Herizon Linux uses <strong>XFCE 4.20</strong> with a top panel, bottom dock, and movable floating <strong>Chat</strong> launcher.</p>
+      <ul>
+        <li><strong>Move or reset Chat button:</strong> Drag with the mouse, or focus and press <strong>Arrow keys</strong> (<code>Shift+Arrow</code> for larger steps); press <strong>Home</strong> to reset to bottom-right.</li>
+        <li><strong>Window roll-up (shading):</strong> Click the upward arrow in any title bar to roll the window up; click the downward arrow to unshade.</li>
+        <li><strong>Preinstalled apps:</strong> Firefox ESR, LibreOffice, KeePassXC, VLC, Thunar, XFCE Terminal, Mousepad, and standard Debian utilities.</li>
+      </ul>
+    </section>
+
+    <section id="themes" data-keywords="theme dark light appearance style greybird adwaita xfwm4 panel icons herizon-theme-sync window manager tweaks">
+      <h2>4. Changing Themes &amp; Desktop Appearance (Light / Dark)</h2>
+      <p>Herizon defaults to <code>Greybird-dark</code> with <code>Papirus-Dark</code> icons and keeps Dark/Light switching synchronized globally across XFCE 4.20 and all Herizon native apps.</p>
+      <ol>
+        <li>Click <strong>Herizon (top-left) → Settings → Appearance</strong>.</li>
+        <li>Open the <strong>Style</strong> tab.</li>
+        <li>Pick a <strong>Light</strong> theme (<code>Greybird</code>, <code>Greybird-bright</code>, <code>Adwaita</code>) or <strong>Dark</strong> theme (<code>Greybird-dark</code>, <code>Adwaita-dark</code>).</li>
+      </ol>
+      <p><code>herizon-theme-sync</code> automatically updates XFWM4 window borders, the XFCE 4.20 panel dark-mode toggle, Papirus icons (<code>Papirus-Light</code> / <code>Papirus-Dark</code>), GTK 3/4 dark preference (Firefox, LibreOffice), and all Herizon Qt apps (Chatbot, Settings, Search, App Packs, Updates, Sidecar Control, and the <code>Shift+Tab</code> chooser).</p>
+      <div class="callout">
+        <strong>One-click toggle:</strong> Open <strong>Herizon Chatbot → Settings</strong> and click <strong>Dark theme</strong> or <strong>Light theme</strong>, or run <code>herizon-theme-sync --set light</code> / <code>dark</code>. For separate border or compositor tweaks, open <strong>Settings → Window Manager → Style</strong> or <strong>Settings → Window Manager Tweaks</strong>.
+      </div>
+    </section>
+
+    <section id="chatbot" data-keywords="chatbot assistant settings conversations receipts theme voice audio scope pause hide details">
+      <h2>5. Using &amp; Customizing the Herizon Chatbot</h2>
+      <table>
+        <thead><tr><th>Control</th><th>Purpose</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Settings</strong></td><td>Configure conversation/receipt retention, Dark/Light theme, terminal &amp; appearance integration, voice &amp; audio mixer, native search scope, and User Manual.</td></tr>
+          <tr><td><strong>Manual</strong></td><td>Opens this searchable offline manual directly.</td></tr>
+          <tr><td><strong>Details</strong></td><td>Show or hide local advisory head labels beneath the status line.</td></tr>
+          <tr><td><strong>Hide window</strong></td><td>Minimizes chat while keeping background assistance and <code>Shift+Tab</code> active.</td></tr>
+          <tr><td><strong>Show chat bubble</strong></td><td>Show or hide the floating launcher independently from local assistance.</td></tr>
+          <tr><td><strong>Pause assistance</strong></td><td>Immediately halts local inference and cancels active requests until unchecked.</td></tr>
+          <tr><td><strong>Sidecar control</strong></td><td>Opens the multi-machine Sidecar fleet monitor.</td></tr>
+        </tbody>
+      </table>
+      <h3>Inside Herizon Settings</h3>
+      <ul>
+        <li><strong>Save completed conversations</strong> &amp; <strong>Retain completed action receipts</strong> (click <strong>Apply</strong> to save).</li>
+        <li><strong>Dark theme / Light theme:</strong> Global one-click theme toggle for XFCE 4.20 and Herizon apps.</li>
+        <li><strong>Terminal and appearance…:</strong> Preview and apply/restore <code>Shift+Tab</code> Bash suggestions and GTK focus styles.</li>
+        <li><strong>Voice and audio availability…:</strong> Read-only hardware/engine probe plus <strong>Open Audio Settings…</strong> to configure volume and input/output devices.</li>
+        <li><strong>Native search scope…:</strong> Manage Full vs. Restricted roots, exclusions, and indexing pause via <strong>Apply as owner</strong>.</li>
+        <li><strong>Open User Manual…:</strong> Launches this manual.</li>
+      </ul>
+    </section>
+
+    <section id="privacy" data-keywords="privacy permissions pkexec polkit security offline receipts pause authority">
+      <h2>6. Privacy, Permissions &amp; Action Receipts</h2>
+      <ul>
+        <li><strong>No cloud calls:</strong> Inference, search, and terminal suggestions stay on your computer.</li>
+        <li><strong>No silent actions:</strong> The AI cannot execute shell commands, open files, or widen permissions on its own. File reads are re-verified by size, mtime, and SHA-256 hash.</li>
+        <li><strong>Owner-confirmed policy changes:</strong> Changes to native search scope go through <code>/usr/lib/herizon/herizon-core-settings-helper</code> only after interactive administrator authentication via <code>pkexec</code>.</li>
+      </ul>
+    </section>
+
+    <section id="search" data-keywords="native search scope authority roots exclusions restricted full apply as owner herizon-core">
+      <h2>7. System-Wide Native Search &amp; Owner Scope</h2>
+      <p>One shared native search core (<code>herizon-core</code>) serves <strong>Herizon Search</strong>, desktop search, terminal, and Chatbot.</p>
+      <ol>
+        <li>Open <strong>Herizon Chatbot → Settings → Native search scope…</strong> (or <strong>Herizon Search → Native search settings…</strong>).</li>
+        <li>Choose <strong>Search this computer (Full)</strong> or <strong>Restricted: only these owner-named roots</strong>.</li>
+        <li>In Restricted mode, use <strong>Add allowed folder…</strong> and <strong>Remove selected folder</strong> to manage allowed roots.</li>
+        <li>Use <strong>Add excluded folder…</strong> and <strong>Remove selected exclusion</strong> to exclude private paths.</li>
+        <li>Optionally check <strong>Pause indexing</strong>, then click <strong>Apply as owner</strong> and confirm via <code>pkexec</code>.</li>
+      </ol>
+    </section>
+
+    <section id="terminal" data-keywords="shift+tab bash terminal suggestions completion insertion">
+      <h2>8. Smart Terminal Suggestions (<code>Shift+Tab</code>)</h2>
+      <p>In any interactive Bash window, type a partial command and press <strong>Shift+Tab</strong> to preview explained suggestions verified against installed programs. Suggestions are <strong>insertion-only</strong>—nothing executes until you press <strong>Enter</strong>. Normal <strong>Tab</strong> completion works unchanged.</p>
+    </section>
+
+    <section id="software" data-keywords="app packs office creative development science cybersecurity uv ruff nuclei trivy updates apt">
+      <h2>9. Software Management, Offline App Packs &amp; Signed Updates</h2>
+      <ul>
+        <li><strong>Herizon App Packs (<code>herizon-app_pack_ui</code>):</strong> Offline packs for Office, Creative, Development (pinned <code>uv</code>, <code>Ruff</code>), Science, and Cybersecurity (pinned <code>Nuclei</code>, <code>Trivy</code>).</li>
+        <li><strong>Debian 13 APT:</strong> Use <code>sudo apt update</code> and <code>sudo apt install &lt;pkg&gt;</code> when online.</li>
+        <li><strong>Herizon Updates (<code>herizon-updates</code>):</strong> Signed, pinned updates verified with <code>/usr/share/keyrings/herizon-archive-keyring.asc</code>.</li>
+      </ul>
+    </section>
+
+    <section id="diagnostics" data-keywords="diagnostics cli herizon status test intent ask man systemctl paths">
+      <h2>10. Diagnostics &amp; Command-Line Reference</h2>
+<pre><code>herizon status                           # OS version, release track, local model status
+herizon --json status                    # JSON status output
+herizon ask "What version of Xfce?"      # Query Herizon from the terminal
+herizon intent inspect system            # Preview read-only system inspection
+herizon intent --execute inspect system  # Execute verified read-only inspection
+herizon test                             # Run the 11-check local runtime self-test
+herizon-manual                           # Open this searchable offline manual
+man herizon                              # View the manual page
+herizon-theme-sync --set light|dark      # Switch desktop &amp; Herizon theme globally
+systemctl --failed                       # List any failed system units</code></pre>
+      <ul>
+        <li>User state: <code>~/.local/state/herizon/</code> · Role marker: <code>/etc/herizon/install-role</code></li>
+        <li>Manual files: <code>/usr/share/doc/herizon/manual.html</code> &amp; <code>/usr/share/doc/herizon/USER_MANUAL.md</code></li>
+        <li>AI contract: <code>/usr/share/doc/herizon-core/NATIVE_OS_AI_CONTRACT.md</code></li>
+      </ul>
+    </section>
+
+    <section id="roles" data-keywords="install calamares desktop mothership sidecar ca sqlite hostname pxe">
+      <h2>11. Installation &amp; System Roles (Desktop, Mothership, Sidecar)</h2><p>Mothership and Sidecar are RC1 features. Mothership starts on loopback. Before connecting a remote node, configure the trusted network and enroll that node. Sidecar needs a valid agent profile. The fleet view uses /etc/herizon-sidecar/control-center.json. Check with sidecar-mode-control status. To leave Sidecar, sign in at the console, run sudo sidecar-mode-control disable and reboot. This restores the previous role.</p>
+      <p>Launch <strong>Install Herizon</strong> from the live desktop to choose a role before Calamares installs to disk:</p>
+      <ul>
+        <li><strong>Desktop (default):</strong> Full XFCE 4.20 graphical workstation; live autologin and passwordless live rules are scrubbed automatically on install.</li>
+        <li><strong>Mothership:</strong> Enables <code>herizon-mothership-provision.service</code> and <code>herizon-mothership.service</code>. First boot creates a local EC P-256 CA, separated controller/operator credentials, and a persistent SQLite ledger at <code>/var/lib/herizon-mothership/controller.sqlite3</code>.</li>
+        <li><strong>Sidecar:</strong> Headless role for diskless or managed nodes with unique automatic hostnames (<code>herizon-&lt;id&gt;</code>). Restore the desktop anytime with <code>sudo sidecar-mode-control disable</code>.</li>
+      </ul>
+    </section>
+
+    <section id="troubleshooting" data-keywords="troubleshooting virtualbox hyper-v no_timer_check vm reboot pause gpg sha256">
+      <h2>12. Troubleshooting &amp; Virtual Machine Tips</h2>
+      <ul>
+        <li><strong>Assistant paused or unavailable:</strong> Uncheck <strong>Pause assistance</strong> or click <strong>Retry</strong>. Inspect <code>systemctl --user status herizon-assistance.service</code>.</li>
+        <li><strong>Chat button off-screen:</strong> Focus the floating button and press <strong>Home</strong>.</li>
+        <li><strong>VirtualBox on Windows Hyper-V hosts:</strong> Herizon <code>1.2.4.1-rc.2</code> includes <code>no_timer_check</code> in live and installed GRUB configs. Recommended VM settings: 2 CPU cores, 4–8 GB RAM, VMSVGA (128 MB), Paravirtualization: Hyper-V, HPET: On.</li>
+        <li><strong>Verify downloads:</strong> <code>sha256sum -c SHA256SUMS --ignore-missing</code> and <code>gpg --verify SHA256SUMS.asc SHA256SUMS</code>.</li>
+        <li><strong>Issues:</strong> <a href="https://github.com/jarvist0254/herizon-linux/issues">github.com/jarvist0254/herizon-linux/issues</a></li>
+      </ul>
+    </section>
+  </main>
+</div>
+
+<footer>
+  &copy; 2026 J.E. Herizon LLC · Herizon Linux 1.2.4.1-rc.2 · Debian 13 (Trixie) + XFCE 4.20
+</footer>
+
+<script>
+(function () {
+  const input = document.getElementById("manual-search");
+  const clearBtn = document.getElementById("manual-clear");
+  const status = document.getElementById("search-status");
+  const noResults = document.getElementById("no-results");
+  const sections = Array.from(document.querySelectorAll("#manual-doc section"));
+  const originals = sections.map(s => s.innerHTML);
+
+  function escapeRegExp(str) {
+    return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  }
+
+  function highlightNode(root, terms) {
+    if (!terms.length) return;
+    const re = new RegExp("(" + terms.map(escapeRegExp).join("|") + ")", "gi");
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
+    const nodes = [];
+    while (walker.nextNode()) {
+      const p = walker.currentNode.parentNode;
+      if (p && !["SCRIPT", "STYLE", "MARK"].includes(p.nodeName)) {
+        nodes.push(walker.currentNode);
+      }
+    }
+    for (const node of nodes) {
+      if (!re.test(node.nodeValue)) continue;
+      re.lastIndex = 0;
+      const frag = document.createDocumentFragment();
+      let last = 0;
+      node.nodeValue.replace(re, (match, _g, offset) => {
+        if (offset > last) frag.appendChild(document.createTextNode(node.nodeValue.slice(last, offset)));
+        const mark = document.createElement("mark");
+        mark.textContent = match;
+        frag.appendChild(mark);
+        last = offset + match.length;
+      });
+      if (last < node.nodeValue.length) frag.appendChild(document.createTextNode(node.nodeValue.slice(last)));
+      node.parentNode.replaceChild(frag, node);
+    }
+  }
+
+  function runSearch() {
+    const q = input.value.trim().toLowerCase();
+    const terms = q.split(/\s+/).filter(Boolean);
+    let visible = 0;
+    sections.forEach((sec, idx) => {
+      sec.innerHTML = originals[idx];
+      const hay = (sec.textContent + " " + (sec.dataset.keywords || "")).toLowerCase();
+      const matched = !terms.length || terms.every(t => hay.includes(t));
+      sec.classList.toggle("hidden", !matched);
+      if (matched) {
+        visible += 1;
+        if (terms.length) highlightNode(sec, terms);
+      }
+    });
+    noResults.style.display = visible === 0 ? "block" : "none";
+    status.textContent = terms.length
+      ? `${visible} of ${sections.length} section(s) matched "${input.value.trim()}"`
+      : `${sections.length} sections · offline search ready`;
+  }
+
+  input.addEventListener("input", runSearch);
+  clearBtn.addEventListener("click", () => { input.value = ""; runSearch(); input.focus(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "/" && document.activeElement !== input) {
+      e.preventDefault();
+      input.focus();
+    } else if (e.key === "Escape" && document.activeElement === input) {
+      input.value = "";
+      runSearch();
+    }
+  });
+})();
+</script>
+<section><h2>Herizon Voice</h2><p>Open Herizon Voice from Welcome or Chat. Select Listen, say “open calculator”, then select Finish. Speech recognition runs locally. For a fact lookup, say “research planet Mars”, enable Online research, review the text and select Search online. Switch research off to stop a lookup. This switch only affects Herizon Voice.</p></section><section><h2>Software and updates</h2><p>In Chat or Voice, ask “search GitHub for GitHub CLI” or “install cli/cli from GitHub”. Enable requests in GitHub software, review the owner and choose a release file. Downloads require a SHA-256 supplied by GitHub and a folder that supports hard links. Only compatible Debian packages can be installed. A package can run scripts as administrator. Verify the publisher before continuing. Say “update Debian” to open Updates. Debian packages checks the signed Debian 13, security and point update repositories. Review the terminal plan before confirming. Herizon updates use the separate signed Herizon channel. Other third-party software follows its own update policy.</p></section><section><h2>Cybersecurity and system administration</h2><p>Ask “What is red teaming?”, “How do I check local listening ports?” or “How can I review failed SSH logins?” Herizon explains the commands. It does not run these checks for you. Local journal visibility depends on your permissions. A listening socket alone does not establish network exposure. Keep credentials, tokens and personal logs out of chat. For hands-on exercises, work in an isolated lab with authorized systems.</p></section><section><h2>What Herizon can and cannot do</h2><p>Herizon Chat uses the local Qwen3 0.6B model. Try a short question about the desktop, a calculation, a checklist or a note. Type “Manual:” before a question to search the installed guide. Herizon may make mistakes. It can misunderstand long instructions, invent facts or miss details. Check important answers against the manual or another trusted source. Read scripts before running them. A draft is not proof that a task was completed. Local chat does not check the live internet. Use online research separately when you need current information.</p></section><section><h2>Everyday questions</h2><p>Try “What is 15% of 85?” or “Convert 32 F to C”. Chat can also sort lists, shift a clock time, draft a short invitation or turn a list into a checklist. Local reference answers cover selected topics. For a fact you need to verify, use online research and read the source. A reply alone does not mean Chat sent a message, installed software or changed a setting.</p></section><section><h2>Planning with /goal</h2><p>If a generated plan repeats itself or drifts off topic, Herizon may offer a labeled built-in planning guide with milestones and checks. It is a starting point. Read it and supply missing details before acting. Sensitive or unsupported requests can pause without an output file.</p></section><section><h2>Saved memories</h2><p>Type “Remember that my project is Cedar” to save a detail for future chats. Ask “What is my project?” or “Show memories”. Repeat the save command to replace the value. “Forget my project” removes one detail. “Forget all saved memories” clears these facts and working context. New chat keeps saved memories. Facts are stored as readable text in the account’s private state folder, normally ~/.local/state/herizon/haven-memory/facts.json. They are separate from chat history. Avoid saving sensitive details. Anyone with access to your account can read this file.</p></section><section><h2>Draft a script with /goal</h2><p>In Chat, try “/goal create a Python file inventory with duplicate detection”, “/goal summarize a CSV in Markdown” or “/goal write a Bash system health report”. These reports use built-in templates. Other goals can use local model drafts. Type “/goal list” to find a goal ID, then use “/goal status ID”, “/goal cancel ID” or “/goal resume ID”. Drafts stay under ~/.local/state/herizon/goals. A syntax check cannot verify what a script will do. Read the file before running it. Herizon does not run these scripts for you.</p></section><section><h2>Conversions without internet access</h2><p>Ask “How many hours in a day?” and then “In minutes?” for the same duration. A standard day has 24 hours or 1,440 minutes. Specify a common year or a leap year for calendar conversions. You can also convert lengths and weights, or ask “What is 7 times 8?”</p></section><section><h2>Conversation memory and privacy</h2><p>Chat uses a 4,096-token working window that includes instructions and reply space. It keeps up to ten recent exchanges in memory. Older messages drop out as space runs low. Try “My project is Cedar”, “Actually, my project is Indigo”, then “What is my project?” Short details such as a name, project or deadline can stay in this chat after older exchanges drop out. Type “new chat” to clear working context. Pausing assistance also clears it. Saved history is controlled separately in Settings. Do not share passwords or private information. Online research includes checks for common secrets but cannot detect everything. Review the text before sending.</p></section><section><h2>Meet Herizon Chat</h2><p>Herizon Chat is the local AI assistant in Herizon Linux by JE Horizon. JE Horizon LLC, founded by Thomas D. Jarvis, integrated the Qwen3 0.6B Q8_0 model from the Qwen team at Alibaba Cloud. The model and license are in /opt/herizon/controller. See QWEN.md for credits. It uses the CPU and works offline without an account. Online research is optional. Open Chat and ask “Who are you?” or “Manual: how do I change search scope?” Chat uses local product information for identity questions and a calculator for simple two-number arithmetic, such as “17 times 6”. Other generated answers can contain errors. Verify commands before use. See /opt/herizon/controller/HAVEN.md for model details.</p></section><section><h2>Ask the offline manual</h2><p>Start a Chat question with “Manual:” to search the installed guide. Try “Manual: how do I use Gaming mode?” or “Manual: how do I change search scope?” The onboard Q-RAG index retrieves local passages. Chat displays the top verified excerpt, its file, line and heading without waiting for model startup. No settings change. If no verified passage is available, try another term or open Manual. Manual mode uses no web service or personal folders.</p></section><section><h2>Read-only terminal commands</h2><p>To see where you are in a terminal, use pwd. It prints the current working directory. The cd command changes directories. Use df -h to see disk space, free -h for memory and uname -r for the running kernel version. Ask Chat which command to use, or add “just the command” for a short answer. Herizon does not run a command by explaining it.</p></section><section><h2>Chat help and permissions</h2><p>Choose Manual in Chat to read the installed guide without a browser. Enter a phrase and select Find next. With Chat enabled, type “open manual”, “open chat settings” or “open search scope”. These shortcuts open local windows without asking the model. For folder access choose Settings → Native search scope…, select Restricted, review folders and exclusions, then use Apply as owner. Opening a dialog never changes permissions. For terminal help run herizon-manual --text.</p></section><section><h2>Updating Debian packages</h2><p>Save your work and connect to the internet. Open a terminal and run sudo apt update to refresh package lists. This step installs nothing. If a repository reports an error or a signature check fails, stop and resolve it first. Run apt list --upgradable to see available updates. Run sudo apt upgrade to review and install the proposed updates. Read the summary before accepting. Restart after a kernel update. These commands use the repositories configured on your system and keep your current Debian release.</p></section><section><h2>Checking your Herizon RC2 installation</h2><p>Back up your files and any custom settings to another drive before updating. Check that the backup opens. Use the signed Herizon update channel and keep the computer connected to power. If verification fails, stop. After restarting, check the installed release in /etc/os-release. This RC2 preview is a local test image, not a signed upgrade from RC1.</p></section><section><h2>Checking settings and updates</h2><p>Unreadable settings, symbolic links and special files fall back to Automatic. Supply only one option to herizon-performance. The offline installer rejects extra arguments and checks the final version and installed state of all four packages. If the package audit reports a problem, review its output before proceeding.</p></section><section><h2>Herizon Adaptive Performance</h2><p>Open Applications → Settings → Herizon Adaptive Performance or run herizon-performance. Choose a mode and select Apply settings. Check available memory, head thread count, idle policy and local troubleshooting suggestions. This utility works without enabling the AI assistant. It does not upload readings or change system-wide CPU settings.</p></section><section><h2>Choose a performance mode</h2><p>Automatic is the default. It reduces AI work on battery power, when memory runs low, at high reported temperatures, or on machines with at most two available CPUs or 4 GiB of memory. Economy keeps the lower CPU budget. Choose Gaming before starting a game to reduce AI CPU use and release idle workers sooner. Switch back to Automatic afterwards. Off restores standard AI resource settings. Use the separate assistant switch to disable AI entirely.</p></section><section><h2>Command line and timing</h2><p>Run herizon-performance status for local JSON diagnostics. Set a mode with herizon-performance auto, herizon-performance eco, herizon-performance game or herizon-performance off. Settings apply to your account. Head workers refresh the thread budget on requests after a short delay. A running chat controller takes its new CPU budget when restarted. Toggle the assistant off and back on after finishing current work to restart immediately.</p></section><section><h2>Memory, power and temperature</h2><p>Constrained mode targets one thread for the specialist heads and one for a newly started controller. Otherwise the limits are two and four respectively, bounded by available CPUs. After about 30 seconds of inactivity, Gaming, low memory or a thermal zone at 85 °C or above can release the assistant workers. Battery, Economy and smaller machines use about five minutes. Checks occur every 30 seconds. Active requests finish first. A later query reloads the models and may take several seconds. Missing sensors cannot trigger their corresponding optimizations.</p></section><section><h2>Local diagnostics</h2><p>The panel suggests steps for low memory, high temperature, a discharging battery or less than 2 GiB free on the home volume. Review the advice before taking action. For a broader local report run herizon-checkup. Run herizon test to check the assistant. The panel never deletes files, stops other applications or changes fan settings.</p></section><section><h2>Background search</h2><p>The system indexer checks hardware conditions independently of your personal mode. Under pressure it processes up to 32 queued entries per batch and yields between batches. New files can take longer to appear. Paused indexing checks less frequently. Changing the desktop mode does not override the system service.</p></section><section><h2>Optional application warming</h2><p>Select Warm frequent apps and apply before your next Xfce login. In Automatic mode, after a 90-second delay and only under light load, Herizon uses local App Finder history to request caching for up to three supported program files used at least twice. It reads up to 1 MiB per program without launching it or opening your documents. It skips unsupported apps, busy machines and constrained profiles. Clear the checkbox and apply to opt out. This is off by default.</p></section><section><h2>Local intelligence and updates</h2><p>Twelve specialist heads and one router share work within each request. The heads advise on intent, document type, relevance, compatibility, errors and recovery. They cannot grant permission to act. Quantized weights reduce disk usage. Qwen3 0.6B is the separate on-device language model. It runs offline. The separate Herizon Adaptive Performance manager controls resource use. App Pack checks stream large downloads, session checks avoid redundant writes, and new installations can share identical offline archives. Existing installed caches are left intact.</p></section><section><h2>Upgrading from Beta 1.2</h2><p>Back up personal files and take a snapshot before upgrading. Install the four signed Herizon updates together. If the channel is disabled, follow the signed instructions at https://jehorizon.com/herizon-linux/apt/BOOTSTRAP.txt after verifying the detached signature with the installed Herizon archive key. Cancel if you see a signature error, a requested package removal or an unexpected version. Restart and check the release in /etc/os-release. Keep your backup until you have checked your files and settings.</p></section></body>
+</html>

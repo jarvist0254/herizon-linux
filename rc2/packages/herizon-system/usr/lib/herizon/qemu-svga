@@ -1,0 +1,24 @@
+#!/bin/sh
+set -eu
+sys=${1:-/sys}
+run=${2:-/run}
+[ -d "$sys/firmware/efi" ] || exit 0
+[ "$(cat "$sys/class/dmi/id/sys_vendor" 2>/dev/null)" = QEMU ] || exit 0
+[ "$(cat "$sys/class/graphics/fb0/name" 2>/dev/null)" = 'EFI VGA' ] || exit 0
+for pci in "$sys"/bus/pci/devices/*;do
+ [ "$(cat "$pci/class" 2>/dev/null)" = 0x030000 ] || continue
+ [ "$(cat "$pci/boot_vga" 2>/dev/null)" = 1 ] || continue
+ [ "$(cat "$pci/vendor")" = 0x15ad ] && [ "$(cat "$pci/device")" = 0x0405 ] || continue
+ mkdir -p "$run/modprobe.d" "$run/herizon-svga"
+ echo 'blacklist vmwgfx' >"$run/modprobe.d/herizon-qemu-svga.conf"
+ cat >"$run/herizon-svga/fb.conf" <<'EOF'
+Section "Device"
+ Identifier "Herizon EFI display"
+ Driver "fbdev"
+ Option "fbdev" "/dev/fb0"
+ Option "ShadowFB" "true"
+EndSection
+EOF
+ echo 'Herizon QEMU SVGA: retaining firmware framebuffer'
+ exit 0
+done

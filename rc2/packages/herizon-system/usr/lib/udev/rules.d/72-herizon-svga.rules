@@ -1,0 +1,1 @@
+ACTION=="add|change", SUBSYSTEM=="graphics", KERNEL=="fb0", TEST=="/run/herizon-svga/fb.conf", TAG+="master-of-seat"

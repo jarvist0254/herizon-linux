@@ -1,0 +1,20 @@
+#!/usr/bin/python3
+"""Start a provisioned agent; optional one-use token stays out of argv."""
+import os,stat
+from pathlib import Path
+path=Path('/run/herizon-sidecar/enrollment-token')
+env=dict(os.environ)
+env.pop("HERIZON_SIDECAR_TOKEN",None)
+try:
+ fd=os.open(path,os.O_RDONLY|os.O_NOFOLLOW|os.O_NONBLOCK)
+except FileNotFoundError:
+ pass
+else:
+ try:
+  info=os.fstat(fd)
+  if not stat.S_ISREG(info.st_mode) or info.st_uid!=os.geteuid() or stat.S_IMODE(info.st_mode)!=0o600 or info.st_size>4096:raise SystemExit('enrollment token custody refused')
+  token=os.read(fd,4097).decode('ascii').strip()
+  if not token or any(c.isspace() for c in token):raise SystemExit('invalid enrollment token')
+  env['HERIZON_SIDECAR_TOKEN']=token
+ finally:os.close(fd)
+os.execve('/usr/bin/herizon-native-agent',['herizon-native-agent','--config','/run/herizon-sidecar/agent.json'],env)

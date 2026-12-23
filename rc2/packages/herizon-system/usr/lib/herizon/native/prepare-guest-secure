@@ -1,0 +1,132 @@
+#!/usr/bin/python3
+"""Install an already-issued diskless profile into root-controlled /run; no services started."""
+import argparse,ctypes,errno,ipaddress,json,os,pathlib,re,stat,subprocess,sys,uuid
+PROFILE='/run/herizon-profile'
+EXPECTED={'node_id','device_id','controller_host','controller_hostname','mac','smbios_uuid'}
+def validate_manifest(x):
+ if not isinstance(x,dict) or set(x)!=EXPECTED:raise ValueError('invalid manifest fields')
+ if not isinstance(x['node_id'],str) or not re.fullmatch(r'lab0[1-5]',x['node_id']):raise ValueError('invalid node')
+ for key in ('device_id','smbios_uuid'):
+  try:u=uuid.UUID(x[key])
+  except (ValueError,TypeError,AttributeError):raise ValueError('invalid identity') from None
+  if str(u)!=x[key] or not u.int:raise ValueError('noncanonical identity')
+ if not re.fullmatch(r'02:77:00:00:00:0[1-5]',x['mac']) or x['mac'][-1]!=x['node_id'][-1]:raise ValueError('invalid node MAC')
+ try:ip=ipaddress.ip_address(x['controller_host'])
+ except (ValueError,TypeError):raise ValueError('invalid controller IP') from None
+ if ip.version!=4 or ip.is_unspecified or ip.is_multicast:raise ValueError('invalid controller IP')
+ if not isinstance(x['controller_hostname'],str) or len(x['controller_hostname'])>253 or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9.-]*',x['controller_hostname']):raise ValueError('invalid controller hostname')
+ return x
+
+def open_root_chain(path):
+ p=pathlib.Path(path)
+ if not p.is_absolute() or '..' in p.parts:raise ValueError('absolute contained path required')
+ handles=[]
+ try:
+  fd=os.open('/',os.O_RDONLY|os.O_DIRECTORY|os.O_NOFOLLOW);handles.append(fd);require_no_acl(fd,True)
+  for part in p.parts[1:]:
+   fd=os.open(part,os.O_RDONLY|os.O_DIRECTORY|os.O_NOFOLLOW,dir_fd=fd);handles.append(fd)
+   st=os.fstat(fd)
+   if st.st_uid!=0 or stat.S_IMODE(st.st_mode)&0o022:raise ValueError('unprotected directory ancestry')
+   require_no_acl(fd,True)
+  return handles
+ except BaseException:
+  for h in reversed(handles):os.close(h)
+  raise
+
+def read_input(fd,name,mode):
+ f=os.open(name,os.O_RDONLY|os.O_NOFOLLOW|os.O_NONBLOCK,dir_fd=fd)
+ try:
+  st=os.fstat(f)
+  if not stat.S_ISREG(st.st_mode) or st.st_uid!=0 or stat.S_IMODE(st.st_mode)!=mode or st.st_size<=0 or st.st_size>1048576:raise ValueError('input custody refused: '+name)
+  require_no_acl(f)
+  data=b''
+  while len(data)<st.st_size:
+   part=os.read(f,min(65536,st.st_size-len(data)))
+   if not part:raise EOFError('short input')
+   data+=part
+  return data
+ finally:os.close(f)
+
+def require_no_acl(fd, directory=False):
+ for name in (('system.posix_acl_access','system.posix_acl_default') if directory else ('system.posix_acl_access',)):
+  try:os.getxattr(fd,name)
+  except OSError as error:
+   if error.errno==errno.ENODATA:continue
+   raise ValueError('ACL verification unavailable') from error
+  raise ValueError('extended ACL refused')
+
+def write_file(fd,name,data,gid,mode=0o440):
+ f=os.open(name,os.O_WRONLY|os.O_CREAT|os.O_EXCL|os.O_NOFOLLOW,0o600,dir_fd=fd)
+ try:
+  os.fchown(f,0,gid);os.fchmod(f,mode);require_no_acl(f)
+  with os.fdopen(f,'wb',closefd=False) as out:out.write(data);out.flush();os.fsync(out.fileno())
+ finally:os.close(f)
+
+def require_idle(uid):
+ result=subprocess.run(['/usr/bin/systemctl','show','herizon-sidecar.service','--property=ActiveState','--value'],capture_output=True,text=True,check=False)
+ if result.returncode!=0 or result.stdout.strip() not in ('inactive','failed') or result.stderr.strip():raise ValueError('sidecar service not verifiably inactive')
+ for proc in pathlib.Path('/proc').iterdir():
+  if not proc.name.isdigit():continue
+  try:
+   lines=(proc/'status').read_text().splitlines()
+  except FileNotFoundError:continue
+  uid_lines=[line for line in lines if line.startswith('Uid:')]
+  if len(uid_lines)!=1:raise ValueError('process ownership unavailable')
+  if int(uid_lines[0].split()[1])==uid:raise ValueError('service-user process exists')
+
+def rename_noreplace(srcfd,name,dstfd,dest):
+ libc=ctypes.CDLL(None,use_errno=True);fn=libc.renameat2;fn.argtypes=[ctypes.c_int,ctypes.c_char_p,ctypes.c_int,ctypes.c_char_p,ctypes.c_uint];fn.restype=ctypes.c_int
+ if fn(srcfd,os.fsencode(name),dstfd,os.fsencode(dest),1)!=0:raise OSError(ctypes.get_errno(),'atomic publish refused')
+
+def main():
+ import pwd,socket,secrets
+ a=argparse.ArgumentParser();a.add_argument('--bundle',required=True);args=a.parse_args()
+ if os.geteuid()!=0:raise PermissionError('root required')
+ source_handles=open_root_chain(args.bundle);run_handles=open_root_chain('/run');src=source_handles[-1];run=run_handles[-1]
+ stage='.herizon-profile-'+secrets.token_hex(8);stagefd=None;published=False
+ try:
+  obj=validate_manifest(json.loads(read_input(src,'identity.json',0o644)))
+  observed=pathlib.Path('/sys/class/dmi/id/product_uuid').read_text().strip().lower()
+  macs={q.read_text().strip().lower() for q in pathlib.Path('/sys/class/net').glob('*/address')}
+  if observed!=obj['smbios_uuid'] or obj['mac'] not in macs:raise ValueError('actual guest identity mismatch')
+  user=pwd.getpwnam('herizon-sidecar')
+  require_idle(user.pw_uid)
+  try:os.stat('herizon-profile',dir_fd=run,follow_symlinks=False)
+  except FileNotFoundError:pass
+  else:raise FileExistsError('profile exists')
+  files={name:read_input(src,name,mode) for name,mode in (('ca.pem',0o644),('device.pem',0o644),('device.key',0o600),('enrollment-token',0o600),('workloads.json',0o644))}
+  token=files['enrollment-token'].decode('ascii').strip()
+  if not token or len(token)>4096 or any(c.isspace() for c in token):raise ValueError('invalid token')
+  os.mkdir(stage,0o700,dir_fd=run);stagefd=os.open(stage,os.O_RDONLY|os.O_DIRECTORY|os.O_NOFOLLOW,dir_fd=run)
+  if os.fstat(stagefd).st_uid!=0:raise ValueError('staging ownership mismatch')
+  require_no_acl(stagefd,True)
+  for name,data in files.items():write_file(stagefd,name,data,user.pw_gid)
+  def config(prefix):
+   return {'config_version':'herizon-sidecar-agent/1','controller_host':obj['controller_host'],'controller_hostname':obj['controller_hostname'],'enrollment_port':49400,'worker_port':49401,'ca_bundle':prefix+'/ca.pem','device_certificate':prefix+'/device.pem','device_key':prefix+'/device.key','state_path':'/run/herizon-sidecar/state','workspace_root':'/run/herizon-sidecar/workspace','workload_registry':prefix+'/workloads.json','device_class':'diskless','heartbeat_interval_seconds':5.0,'claim_lease_seconds':30.0,'job_deadline_seconds':300.0,'max_output_bytes':262144,'max_artifact_bytes':4194304,'max_artifact_files':16}
+  sys.path.insert(0,'/usr/lib/herizon/native')
+  from li.sidecar_agent import AgentConfig
+  parsed=AgentConfig.parse(config('/run/'+stage));parsed.check()
+  if parsed.credential_device_id()!=obj['device_id']:raise ValueError('certificate worker identity mismatch')
+  runtime=os.open('herizon-sidecar',os.O_RDONLY|os.O_DIRECTORY|os.O_NOFOLLOW,dir_fd=run)
+  try:
+   runtime_info=os.fstat(runtime)
+   if runtime_info.st_uid!=user.pw_uid or runtime_info.st_gid!=user.pw_gid or stat.S_IMODE(runtime_info.st_mode)!=0o700:raise ValueError('runtime workspace custody refused')
+   for name in ('state','workspace'):
+    os.mkdir(name,0o700,dir_fd=runtime)
+    fd=os.open(name,os.O_RDONLY|os.O_DIRECTORY|os.O_NOFOLLOW,dir_fd=runtime)
+    try:os.fchown(fd,user.pw_uid,user.pw_gid);os.fchmod(fd,0o700);require_no_acl(fd,True)
+    finally:os.close(fd)
+  finally:os.close(runtime)
+  write_file(stagefd,'agent.json',(json.dumps(config(PROFILE),sort_keys=True)+'\n').encode(),user.pw_gid)
+  os.fchown(stagefd,0,user.pw_gid);os.fchmod(stagefd,0o750);require_no_acl(stagefd,True);os.fsync(stagefd)
+  require_idle(user.pw_uid)
+  rename_noreplace(run,stage,run,'herizon-profile');published=True;os.fsync(run)
+  print(json.dumps({'result':'PROFILE_PUBLISHED_NOT_STARTED','node_id':obj['node_id'],'device_id':obj['device_id'],'ephemeral':True,'hostname':'NOT_CONFIGURED','ssh':'NOT_CONFIGURED'}))
+ except BaseException as e:
+  print(json.dumps({'result':'REFUSED_OR_PARTIAL','stage_name':stage,'published':published,'error_type':type(e).__name__}),file=sys.stderr)
+  raise
+ finally:
+  if stagefd is not None:os.close(stagefd)
+  for h in reversed(run_handles):os.close(h)
+  for h in reversed(source_handles):os.close(h)
+if __name__=='__main__':main()

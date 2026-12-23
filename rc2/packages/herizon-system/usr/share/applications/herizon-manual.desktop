@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Herizon Linux Manual
+GenericName=Searchable User Manual
+Comment=Read and search the offline Herizon Linux 1.2.4 Beta 1 User Manual
+Exec=/usr/local/bin/herizon-manual
+Icon=herizon-logo
+Terminal=false
+Categories=System;Documentation;Utility;
+Keywords=help;manual;documentation;guide;herizon;xfce;chatbot;theme;

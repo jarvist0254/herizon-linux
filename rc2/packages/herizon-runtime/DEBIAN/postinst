@@ -1,0 +1,35 @@
+#!/bin/sh
+set -eu
+case "$1" in
+  configure)
+python3 -I - <<'PY'
+from pathlib import Path
+import os,hashlib,json,tempfile
+def check(p,allowed):
+    if not p.is_file() or p.is_symlink() or p.resolve()!=p:
+        raise SystemExit('Missing or linked controller component: '+str(p)+'. Restore the stock beta files before updating.')
+    with p.open('rb') as f:
+        if hashlib.file_digest(f,'sha256').hexdigest() not in allowed:
+            raise SystemExit('Unexpected controller component: '+str(p)+'. Back up custom files and restore stock files before updating.')
+c=Path('/opt/herizon/controller')
+s=Path('/etc/herizon/controller-model.json')
+check(c/'Qwen3-0.6B-Q8_0.gguf',{'9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031'})
+check(c/'controller.json',['0e8d6a1cc4fa6c7a1f9eef4ea2d8d0ace2e01145eeae4a565c7ec3d17bfefd4f'])
+check(c/'APACHE-2.0.txt',{'cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30'})
+check(c/'MODEL_NOTICES.md',{'c4a189925d8a49942e09fbca16765b11e1742dffe5400c942a01930327511449'})
+check(s,{'9b9f8807506f21606ed8628ba2985f44b9d99d895203a1456338358cbc31e6ae','5932d7d38f76577192919a68ece7038899a525e8fb5c188350a5bbca24c707f8'})
+info=c/'QWEN.md'
+if info.is_symlink() or info.exists():
+    check(info,{'f53a6313e76ccd5f320d85db68f917e02b769cc70b484883178ce746d04067e4'})
+check(c/'route-head/manifest.json',['011d39e6757ba72950d037ce98e724869edaba6ddf8c93ad19ea02e462ece375'])
+target=b'{\n  "schema": "herizon-controller-model-slot-v1",\n  "slot": "default",\n  "model_file": "/opt/herizon/controller/Qwen3-0.6B-Q8_0.gguf",\n  "sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",\n  "registry": "/opt/herizon/controller/controller.json",\n  "quantization": "Q8_0",\n  "note": "Herizon Chat uses local Qwen3 0.6B Q8_0. See /opt/herizon/controller/QWEN.md."\n}\n'
+if s.read_bytes()!=target:
+    with tempfile.NamedTemporaryFile(dir=s.parent,delete=False) as f:
+        os.fchmod(f.fileno(),0o644)
+        f.write(target)
+        f.flush()
+        os.fsync(f.fileno())
+    os.replace(f.name,s)
+PY
+  ;;
+esac

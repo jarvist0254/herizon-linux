@@ -1,0 +1,6 @@
+Types: deb
+URIs: file:/var/cache/herizon/app-packs
+Suites: trixie-herizon
+Components: development
+Architectures: amd64
+Signed-By: /etc/apt/keyrings/herizon-app-packs.gpg

@@ -1,0 +1,8 @@
+Package: herizon-runtime
+Version: 1.2.4.1~rc.2-11
+Architecture: all
+Maintainer: JE Horizon LLC <support@jehorizon.com>
+Section: misc
+Priority: optional
+Depends: python3 (>= 3.13), python3-pyside6.qtwidgets, python3-pyside6.qtgui, python3-pyside6.qtcore (>= 6.8), python3-psutil, fonts-noto-cjk, xz-utils
+Description: Herizon installed system integration

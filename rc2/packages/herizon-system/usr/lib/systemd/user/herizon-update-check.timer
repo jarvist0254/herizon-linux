@@ -1,0 +1,17 @@
+[Unit]
+Description=Daily passive Herizon signed update availability refresh
+
+[Timer]
+# Delayed first check, daily cadence, no catch-up storm: OnActiveSec counts from the moment this
+# timer unit becomes active rather than from system start, so a machine that was off is not
+# burst-triggered by a delay it already missed; RandomizedDelaySec spreads a fleet of machines
+# across the window, and Persistent=false means a machine that was off waits for the next cycle.
+OnActiveSec=15min
+OnUnitActiveSec=24h
+RandomizedDelaySec=3h
+AccuracySec=1h
+Persistent=false
+Unit=herizon-update-check.service
+
+[Install]
+WantedBy=timers.target

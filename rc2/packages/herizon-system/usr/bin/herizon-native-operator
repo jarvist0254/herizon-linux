@@ -1,0 +1,3 @@
+#!/bin/sh
+export PYTHONPATH=/usr/lib/herizon/native:/usr/lib/herizon/native/li
+exec /usr/bin/python3 /usr/lib/herizon/native/operator/sidecar_operator.py "$@"

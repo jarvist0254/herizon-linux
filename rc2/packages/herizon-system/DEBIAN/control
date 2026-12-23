@@ -1,0 +1,9 @@
+Package: herizon-system
+Version: 1.2.4.1~rc.2-11
+Architecture: amd64
+Maintainer: JE Horizon LLC <support@jehorizon.com>
+Section: misc
+Priority: optional
+Replaces: herizon-voice (<= 1.2.4-beta.1.2+voice1)
+Depends: pulseaudio-utils, python3-pyside6.qtwidgets, ca-certificates, herizon-runtime (= 1.2.4.1~rc.2-11), herizon-development-tools (= 1.2.4.1~rc.2-11), herizon-cybersecurity-tools (= 1.2.4.1~rc.2-11), sudo, pkexec, polkitd, lightdm, polkit-1-auth-agent, python3-pyside6.qtdbus, util-linux, systemd, dbus-user-session, libx11-6, udisks2, python3-gi, gir1.2-gtk-3.0, librsvg2-common, scrot, xfce4-terminal, freerdp3-x11, firmware-iwlwifi, firmware-realtek, firmware-misc-nonfree, firmware-linux-free, firmware-intel-graphics, firmware-sof-signed, intel-microcode, wpasupplicant, iw, rfkill, ethtool, openssh-server, openssh-client, gdisk, smartmontools, efibootmgr, pipewire-audio, alsa-utils, pulseaudio-utils, rtkit, systemd-timesyncd | time-daemon, calamares (= 3.3.14-1), libc6 (>= 2.32), libgcc-s1 (>= 3.0), libkpmcore12 (>= 24.05.2), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6widgets6 (>= 6.7.2), libstdc++6 (>= 11), libreoffice-writer (>= 4:25.2.3-2+deb13u8), libreoffice-calc (>= 4:25.2.3-2+deb13u8), libreoffice-impress (>= 4:25.2.3-2+deb13u8), libreoffice-draw (>= 4:25.2.3-2+deb13u8), libreoffice-math (>= 4:25.2.3-2+deb13u8), pdfarranger (>= 1.11.1-3), keepassxc (>= 2.7.10+dfsg1-1), vlc (>= 3.0.24-0+deb13u1), qalculate-gtk (>= 5.5.1-1), deja-dup (>= 45.2-3+b1), restic (>= 0.18.0-1+b4), flatpak (>= 1.16.6-1~deb13u2), xdg-desktop-portal (>= 1.20.3+ds-1), xdg-desktop-portal-gtk (>= 1.15.3-1), xfce4-screensaver (>= 4.18.4-1), orca (>= 48.1-1+deb13u2), at-spi2-core (>= 2.56.2-1+deb13u2), speech-dispatcher (>= 0.12.0-5), espeak-ng (>= 1.52.0+dfsg-5), onboard (>= 1.4.1-10), fonts-noto-core (>= 20201225-2), fonts-noto-color-emoji (>= 2.051-0+deb13u1), fonts-opendyslexic (>= 20160623-4)
+Description: Herizon installed system integration

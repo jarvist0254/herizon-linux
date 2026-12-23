@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Herizon Mothership and Sidecar (RC1)
+Comment=Watch the five configured sidecar slots and dispatch allowlisted workloads
+Exec=/usr/local/bin/herizon-sidecar-control
+Icon=herizon-logo
+Categories=Settings;
+Terminal=false

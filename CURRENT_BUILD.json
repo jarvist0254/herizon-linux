@@ -1,65 +1,8 @@
 {
-  "schema": "herizon-current-build-v3",
-  "updated_utc": "2026-10-10T20:00:00Z",
-  "execution_state": "PAUSED",
-  "release_ready": false,
-  "source_test_suite": {
-    "status": "PASS",
-    "total_collected": 15767,
-    "passed": 15461,
-    "skipped": 306,
-    "failed": 0,
-    "errors": 0,
-    "execution_time_seconds": 578.99,
-    "timestamp_utc": "2026-10-10T19:35:06Z"
-  },
-  "vm_lab_suite": {
-    "status": "PASS",
-    "total_collected": 55,
-    "passed": 54,
-    "skipped": 1,
-    "failed": 0,
-    "errors": 0,
-    "execution_time_seconds": 4.15,
-    "timestamp_utc": "2026-10-10T19:58:09Z"
-  },
-  "python_compilation": {
-    "status": "PASS",
-    "total_files": 17146,
-    "errors": 0,
-    "timestamp_utc": "2026-10-10T19:57:15Z"
-  },
-  "unified_pytest_collection": {
-    "status": "PASS",
-    "total_collected": 15822,
-    "collection_errors": 0,
-    "timestamp_utc": "2026-10-10T19:54:48Z"
-  },
-  "tested_iso_baseline": {
-    "source_commit": "04d8608880645feae368eab6a3b9fbd4a91a7348",
-    "source_manifest_sha256": "fec58490c48dd45681674f45f979d7a1c48b7f68006e2450e9e352e6f948cf45",
-    "iso_sha256": "58ac97660c633c813fbf711498fcdc262686292b205c8b3a5eebdce649deb56a",
-    "iso_size_bytes": 7340949504,
-    "static_m11": "PASS",
-    "installed_accepted": 6,
-    "installed_required": 40,
-    "visual_accepted": 0,
-    "visual_required": 2
-  },
-  "current_committed_source": "8f56d256c864ec821f2b5a1ad56681fcd536726e",
-  "current_corrected_iso": "NOT_BUILT",
-  "prepared_source_stage": {
-    "task": "2002",
-    "manifest_sha256": "05a7729cb0f01499812b1c21f2e4c00a7cd64fbd7dcef00bcaaa9751828b2188",
-    "uuid": "bcdf3400-3074-4465-ba16-3b69fa792ae2",
-    "path": "/root/herizon-100-sprint-20261009/build-volume-90456/final-inputs-8f56-2002",
-    "predates_current_documentation_changes": true,
-    "final_freeze": false
-  },
-  "model": "Qwen3-0.6B retained; custom-model training excluded",
-  "current_status": "E:\\JE_Horizon\\herizon-linux\\docs\\HERIZON_CURRENT_STATUS.md",
-  "ledger": "E:\\JE_Horizon\\herizon-linux\\docs\\HERIZON_COMPLETION_LEDGER.json",
-  "physical_write_authorized": false,
-  "production_signed_apt": "NOT_CHECKED_FINAL_ANONYMOUS_GATE_OPEN",
-  "historical_candidate": "1.1.9 development/stable-candidate references are history, not current approved media"
+  "version": "1.2.4.1-rc.2",
+  "build": 17,
+  "revision": 11,
+  "source": "rc2/packages",
+  "iso_sha256": "cff0a6be056a2e4e97a45f822e6c99898578c074961c0ff419cae00f3fdb4834",
+  "apt_tar_sha256": "a69aaa01cf4eade76235fc6a8de3c8a22b254d61eca859ec143a602f5c6a8555"
 }

@@ -1,0 +1,78 @@
+#!/usr/bin/python3 -I
+import json
+import sys
+sys.path.insert(0,'/opt/herizon')
+from li.adaptive import MODES,CONFIG,read,save,snapshot,advice
+
+if len(sys.argv)>1:
+    if len(sys.argv)!=2:
+        sys.exit('Usage: herizon-performance [auto|eco|game|off|status]')
+    if sys.argv[1] in MODES:
+        try:
+            save('performance-mode',sys.argv[1])
+        except OSError:
+            sys.exit('Cannot save performance mode. Check your home folder permissions and free space.')
+    elif sys.argv[1]!='status':
+        sys.exit('Usage: herizon-performance [auto|eco|game|off|status]')
+    state=snapshot()
+    print(json.dumps(dict(state,advice=advice(state)),indent=2))
+    sys.exit(0)
+from PySide6.QtCore import QTimer
+from PySide6.QtWidgets import (QApplication,QWidget,QVBoxLayout,QLabel,
+                               QComboBox,QCheckBox,QPushButton)
+app=QApplication([])
+win=QWidget()
+win.setWindowTitle('Herizon Adaptive Performance')
+win.resize(510,450)
+win.setStyleSheet('QWidget{background:#112033;color:#eff7ff;font:14px sans-serif} QComboBox,QPushButton{padding:9px;background:#21405b;border-radius:6px} QPushButton{background:#64dbc8;color:#092b30;font-weight:bold}')
+layout=QVBoxLayout(win)
+layout.setContentsMargins(24,22,24,22)
+layout.setSpacing(12)
+def label(text):
+    w=QLabel(text)
+    w.setWordWrap(True)
+    layout.addWidget(w)
+    return w
+label('<b>HERIZON &nbsp; / &nbsp; ADAPTIVE PERFORMANCE</b>')
+mode=QComboBox()
+mode.addItems(['Automatic · follow hardware and power','Economy · reduce background work','Gaming · prioritize foreground use','Off · standard Herizon behavior'])
+mode.setCurrentIndex(MODES.index(snapshot()['mode']))
+layout.addWidget(mode)
+warm=QCheckBox('Warm frequent apps after login in Automatic mode')
+warm.setChecked(read(CONFIG/'warm-apps')=='on')
+layout.addWidget(warm)
+label('Uses local App Finder history to read common program files when idle. No apps are launched.')
+button=QPushButton('Apply settings')
+layout.addWidget(button)
+notice=label('Head settings refresh within seconds. Controller threads change on restart. System indexing follows hardware conditions independently.')
+status=label('')
+tips=label('')
+def refresh():
+    s=snapshot()
+    why=', '.join(s['reasons']) or 'normal conditions'
+    idle=s['idle_seconds']
+    wait=f'Release idle AI after about {idle} seconds.' if idle else 'Keep active AI workers warm.'
+    memory=s['available_mib']
+    available=f'{memory} MiB available' if memory is not None else 'Memory reading unavailable'
+    threads=s['head_threads']
+    status.setText(f"<b>{s['mode'].upper()} · {available}</b><br>{why} · {threads} AI head thread{'s' if threads!=1 else ''}<br>{wait}")
+    warnings=advice(s)
+    recurring=[msg for msg in warnings if msg in refresh.previous]
+    refresh.previous=warnings
+    tips.setText(('Still detected · ' if recurring else '')+(' '.join(warnings) or 'No resource warnings detected.'))
+refresh.previous=[]
+def apply():
+    try:
+        save('performance-mode',MODES[mode.currentIndex()])
+        save('warm-apps','on' if warm.isChecked() else 'off')
+        notice.setText('Settings saved. App warming changes take effect next login.')
+    except OSError:
+        notice.setText('Could not save all settings. Check your home folder permissions.')
+    refresh()
+button.clicked.connect(apply)
+timer=QTimer()
+timer.timeout.connect(refresh)
+timer.start(5000)
+refresh()
+win.show()
+sys.exit(app.exec())
