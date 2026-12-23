@@ -23,19 +23,20 @@ python3 -m compileall -q rc2
 Start with the authenticated Herizon-RC2-build17-APT.tar matching the hash above. On Debian, from the repository root, use a fresh working directory and run
 
 ```sh
-work=$(mktemp -d)
+export work=$(mktemp -d)
 tar -xf Herizon-RC2-build17-APT.tar -C "$work"
 (cd "$work/repo" && sha256sum -c ../SHA256SUMS)
 dpkg-deb -R "$work"/repo/pool/main/h/herizon/herizon-runtime_1.2.4.1~rc.2-11_all.deb "$work/runtime"
-cp -a rc2/packages/herizon-runtime/. "$work/runtime/"
+(cd rc2/packages/herizon-runtime && find . -type f -exec sh -ec 'for f do cat "$f" > "$work/runtime/$f"; done' sh {} +)
 (cd "$work/runtime" && find . -type f ! -path './DEBIAN/*' -printf '%P\0' | LC_ALL=C sort -z | xargs -0 md5sum > DEBIAN/md5sums)
 dpkg-deb --root-owner-group --build "$work/runtime" "$work/runtime-local.deb"
 ```
 
-This produces an unsigned local package. Use a Linux checkout to retain file modes.
+This produces an unsigned local package. This copies edits to existing files while preserving the package file modes, including on Windows-mounted checkouts.
 
 ## Coverage and licensing
 
 The 535 package files here were compared byte for byte against the four packages in the RC2 update archive. Herizon-owned code uses the [MIT license](../LICENSE). Third-party components retain their own terms.
 
 This snapshot excludes model weights, third-party binary payloads, cached packages, signing material and some assets. The original build scripts refer to a prior revision 9 package repository, an earlier ISO workspace and local staging paths. A clean ISO build requires those additional inputs. This repository does not contain the complete corresponding source for every bundled distribution component.
+
