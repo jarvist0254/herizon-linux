@@ -1,3 +1,23 @@
+<!-- jeh-hero -->
+<div align="center">
+
+# 🐧 Herizon Linux
+
+**Debian 13 Desktop Operating System with Toggleable CPU-Local Offline AI, `Shift+Tab` Terminal Suggestions & GPG-Signed Updates**
+
+[![Download RC3](https://img.shields.io/badge/Download-RC3_(1.2.4.1--rc.3)-0ea5e9?style=for-the-badge&logo=linux&logoColor=white)](https://jehorizon.com/herizon-linux/download/)
+[![SourceForge](https://img.shields.io/badge/SourceForge-1%2C239%2B_File_Downloads-f97316?style=for-the-badge&logo=sourceforge&logoColor=white)](https://sourceforge.net/projects/herizon-linux/files/)
+[![Releases & Checksums](https://img.shields.io/badge/GitHub_Releases-GPG_%26_SHA256-10b981?style=for-the-badge&logo=github)](https://github.com/jarvist0254/herizon-linux/releases/latest)
+[![License: MIT](https://img.shields.io/badge/First--Party_Source-MIT_License-0f172a?style=for-the-badge)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-JE_Horizon-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PtuHZDv5ju)
+
+[**Download ISO**](https://jehorizon.com/herizon-linux/download/) · [**Manual**](https://jehorizon.com/herizon-linux/manual/) · [**Release Notes**](https://jehorizon.com/herizon-linux/release-notes/) · [**RC3 Source (`rc3/`)**](rc3/) · [**RC2 Source (`rc2/`)**](rc2/) · [**Issues**](https://github.com/jarvist0254/herizon-linux/issues)
+
+</div>
+
+---
+<!-- /jeh-hero -->
+
 # Herizon Linux
 
 **A free, open source, Debian-based Linux distribution with private AI that runs on your own PC, fully offline.**
@@ -73,3 +93,20 @@ Herizon-owned source in this repository is licensed under the **MIT License** (s
 - Website: <https://jehorizon.com/herizon-linux/>
 
 Herizon Linux is made by J.E. Herizon LLC, North Carolina, USA.
+
+
+<!-- jeh-ecosystem-nav -->
+---
+
+<div align="center">
+
+### 🧭 Explore the JE Horizon Ecosystem
+
+| 🖥️ Multi-GPU & OS | 🪟 Microsoft Store Apps | 🔬 Local-AI Research & Models |
+|---|---|---|
+| [**Pool Forge** (Multi-GPU VRAM Pooling)](https://github.com/jarvist0254/poolforge) | [**Qovaryx** (`9PM4GV91FGFC`)](https://apps.microsoft.com/detail/9PM4GV91FGFC) · [**PyRe GPU**](https://github.com/jarvist0254/pyre-gpu) | [**JE Horizon Research Hub**](https://github.com/jarvist0254/research) |
+| [**Herizon Linux** (Debian 13 + Offline AI)](https://github.com/jarvist0254/herizon-linux) | [**OmniHorizon CRM**](https://github.com/jarvist0254/omnihorizon-crm) · [**ContractorDesk**](https://github.com/jarvist0254/contractordesk) | [**Hugging Face (`tjarvis91`)**](https://huggingface.co/tjarvis91) |
+| [**The Harness & J-Link** (4-Bay GPU Fabric)](https://github.com/jarvist0254/the-harness) | [**FilePerch**](https://github.com/jarvist0254/fileperch) · [**CutoverCheck**](https://github.com/jarvist0254/cutovercheck) · [**RevLatch**](https://github.com/jarvist0254/revlatch) · [**ScopeStamp**](https://github.com/jarvist0254/scopestamp) · [**Wittlet**](https://github.com/jarvist0254/wittlet) | [**Qovaryx Archive (`Qovaryx`)**](https://huggingface.co/Qovaryx) · [**Portfolio**](https://jarvist0254.github.io) |
+
+</div>
+<!-- /jeh-ecosystem-nav -->
