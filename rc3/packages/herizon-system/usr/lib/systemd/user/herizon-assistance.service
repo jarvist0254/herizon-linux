@@ -1,0 +1,21 @@
+[Unit]
+Description=Herizon local assistance for the signed-in session
+PartOf=graphical-session.target
+After=graphical-session.target
+BindsTo=graphical-session.target
+StartLimitIntervalSec=30
+StartLimitBurst=3
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 -m li.os_assistance_service
+WorkingDirectory=/opt/herizon
+Environment=PYTHONPATH=/opt/herizon
+UMask=0077
+Restart=on-failure
+RestartSec=2
+TimeoutStopSec=10
+KillMode=control-group
+
+[Install]
+WantedBy=graphical-session.target

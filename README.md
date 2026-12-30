@@ -4,7 +4,7 @@
 
 Herizon Linux is a Debian 13 desktop with an AI assistant built into the operating system. The assistant can run locally on your CPU without a GPU or internet connection. Network roles and online services use the network.
 
-**[RC2 source](rc2/) · 1.2.4.1-rc.2 · build 17, revision 11**
+**[RC3 source](rc3/) Â· 1.2.4.1-rc.3 Â· package revision 16** Â· [RC2 source](rc2/)
 
 This release candidate includes terminal suggestions, local file search and reviewed form filling. Test in a VM or on spare hardware. Back up your data before installing.
 
@@ -34,7 +34,7 @@ This release candidate includes terminal suggestions, local file search and revi
 
 ## Install
 
-1. Find the exact RC2 ISO and its matching signed checksums on [SourceForge](https://sourceforge.net/projects/herizon-linux/files/). Older GitHub releases contain different builds.
+1. Find the exact RC3 ISO and its matching signed checksums on the [download page](https://jehorizon.com/herizon-linux/download/) or [SourceForge](https://sourceforge.net/projects/herizon-linux/files/). Older GitHub releases contain different builds.
 2. Verify it (see below).
 3. Confirm the target USB stick can be erased. Write the ISO to it with `dd`, balenaEtcher or Ventoy.
 4. Boot from the USB stick, launch **Install Herizon** and choose the **Desktop** role.
@@ -65,7 +65,7 @@ Require an `OK` line for the exact ISO filename you downloaded. A match for anot
 
 ## Source and license
 
-Herizon-owned source in this repository is licensed under the **MIT License** (see [LICENSE](LICENSE)). Third-party components in the image keep their own licenses. See [RC2 source coverage](rc2/) for build dependencies and exclusions.
+Herizon-owned source in this repository is licensed under the **MIT License** (see [LICENSE](LICENSE)). Third-party components in the image keep their own licenses. See [RC3 source coverage](rc3/) and [RC2 source coverage](rc2/) for build dependencies and exclusions.
 
 ## Support
 

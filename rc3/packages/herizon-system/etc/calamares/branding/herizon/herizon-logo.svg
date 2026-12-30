@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffc14d"/>
+      <stop offset="0.55" stop-color="#ff7a1a"/>
+      <stop offset="1" stop-color="#e63d00"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12395b"/>
+      <stop offset="1" stop-color="#05080f"/>
+    </linearGradient>
+    <clipPath id="disc"><circle cx="256" cy="256" r="216"/></clipPath>
+  </defs>
+  <circle cx="256" cy="256" r="216" fill="#0a0e1a"/>
+  <g clip-path="url(#disc)">
+    <rect x="40" y="256" width="432" height="216" fill="url(#sea)"/>
+    <circle cx="256" cy="256" r="120" fill="url(#sun)"/>
+    <!-- H uprights rise through the sun -->
+    <rect x="176" y="120" width="44" height="272" fill="#0a0e1a"/>
+    <rect x="292" y="120" width="44" height="272" fill="#0a0e1a"/>
+    <!-- H crossbar sits on the horizon line -->
+    <rect x="176" y="234" width="160" height="44" fill="#0a0e1a"/>
+    <!-- horizon line + reflection -->
+    <rect x="40" y="252" width="432" height="8" fill="#ffd9a0"/>
+    <rect x="216" y="300" width="80" height="10" rx="5" fill="#ff7a1a" opacity="0.85"/>
+    <rect x="236" y="322" width="40" height="8" rx="4" fill="#ff7a1a" opacity="0.5"/>
+    <rect x="248" y="340" width="16" height="6" rx="3" fill="#ff7a1a" opacity="0.3"/>
+  </g>
+  <circle cx="256" cy="256" r="216" fill="none" stroke="#39d0ff" stroke-width="10" opacity="0.9"/>
+  <circle cx="256" cy="256" r="232" fill="none" stroke="#39d0ff" stroke-width="3" opacity="0.35"/>
+</svg>

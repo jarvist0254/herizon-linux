@@ -1,0 +1,14 @@
+[Unit]
+Description=Herizon owner settings peer verification socket
+
+[Socket]
+ListenStream=/run/herizon-owner-check.sock
+Accept=yes
+SocketUser=root
+SocketGroup=root
+SocketMode=0600
+RemoveOnStop=yes
+MaxConnections=8
+
+[Install]
+WantedBy=sockets.target

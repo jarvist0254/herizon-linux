@@ -1,0 +1,1961 @@
+{
+  "tty-recall": {
+    "client": "pty",
+    "args": [
+      "--new"
+    ],
+    "turns": [
+      "/new",
+      "Who made you?",
+      "What was the last question I asked?",
+      "/new",
+      "What is a binary search?",
+      "Do you remember what I just asked you?",
+      "/new",
+      "What can you do?",
+      "What did I ask you?",
+      "/new",
+      "I have a cat named Lumen.",
+      "What was the last thing I said?",
+      "/new",
+      "I like yellow umbrellas.",
+      "Can you repeat what I just said?",
+      "/new",
+      "What is your name?",
+      "/status",
+      "What did I ask before the status check?",
+      "/new",
+      "What was my last question?",
+      "How many minutes are in an hour?",
+      "What was my last question?",
+      "What was the question before that?",
+      "/new",
+      "My dog is called Atlas.",
+      "How old is my dog?",
+      "What did I say my dog's name was?",
+      "/new",
+      "What was the last thing I said?",
+      "/new",
+      "What were we talking about?",
+      "/new",
+      "What is a queue?",
+      "The bus is orange.",
+      "What did I last ask?",
+      "What were we discussing?",
+      "/new",
+      "What is my cat's name?",
+      "I have a cat named Linus.",
+      "I renamed my cat Mercury.",
+      "What did I say my cat’s name was?",
+      "What did I say my cat’s previous name was?",
+      "What did I tell you my cat was called?",
+      "/new",
+      "What did I tell you my cat was called?",
+      "/new",
+      "The bus is orange.",
+      "What color is it?",
+      "What was my previous question?",
+      "/new",
+      "I have a guitar.",
+      "What do I have?",
+      "I am making soup tonight.",
+      "What were we talking about?",
+      "/new",
+      "We bought a piano.",
+      "What did we buy?",
+      "/new",
+      "The green team scored three goals.",
+      "How many goals did they score?",
+      "/new",
+      "The keys are in the drawer.",
+      "Where are they?",
+      "/new",
+      "What did we buy?"
+    ]
+  },
+  "gui-recall": {
+    "client": "gui",
+    "turns": [
+      "/new",
+      "Who made you?",
+      "What was the last question I asked?",
+      "/new",
+      "What is a binary search?",
+      "Do you remember what I just asked you?",
+      "/new",
+      "What can you do?",
+      {
+        "q": "What did I ask you?",
+        "action": "reopen"
+      },
+      "/new",
+      "I have a cat named Lumen.",
+      "What was the last thing I said?",
+      "/new",
+      "I like yellow umbrellas.",
+      "Can you repeat what I just said?",
+      "/new",
+      "What is your name?",
+      "/status",
+      "What did I ask before the status check?",
+      "/new",
+      "What was my last question?",
+      "How many minutes are in an hour?",
+      "What was my last question?",
+      "What was the question before that?",
+      "/new",
+      "My dog is called Atlas.",
+      "How old is my dog?",
+      "What did I say my dog's name was?",
+      "/new",
+      "What was the last thing I said?",
+      "/new",
+      "What were we talking about?",
+      "/new",
+      "What is a queue?",
+      "The bus is orange.",
+      "What did I last ask?",
+      {
+        "q": "What were we discussing?",
+        "action": "reopen"
+      },
+      "/new",
+      "What is my cat's name?",
+      "I have a cat named Linus.",
+      "I renamed my cat Mercury.",
+      "What did I say my cat’s name was?",
+      "What did I say my cat’s previous name was?",
+      "What did I tell you my cat was called?",
+      "/new",
+      "What did I tell you my cat was called?",
+      "/new",
+      "The bus is orange.",
+      {
+        "q": "What color is it?",
+        "action": "reopen"
+      },
+      "What was my previous question?",
+      "/new",
+      "I have a guitar.",
+      "What do I have?",
+      "I am making soup tonight.",
+      "What were we talking about?",
+      "/new",
+      "We bought a piano.",
+      "What did we buy?",
+      "/new",
+      "The green team scored three goals.",
+      "How many goals did they score?",
+      "/new",
+      "The keys are in the drawer.",
+      "Where are they?",
+      "/new",
+      "What did we buy?"
+    ]
+  },
+  "tty-paired": {
+    "client": "pty",
+    "args": [
+      "--new"
+    ],
+    "turns": [
+      "/new",
+      "My green notebook is called Oak. My orange notebook is called Fern.",
+      "What do I call the orange notebook?",
+      "What is the green one called?",
+      "What do I call the green notebook?",
+      "I renamed the green notebook Leaf.",
+      "What was my green notebook's old name?",
+      "What is my green notebook called now?",
+      "What is the blue one called?",
+      "/new",
+      "My black cat is called Pluto. My white cat is called Sky. My black dog is called Spot.",
+      "What's the white one called?",
+      "What is the black one called?",
+      "What is the black dog's name?",
+      "What did I name my white cat?",
+      "My boat is called Dawn and my bike is called Storm.",
+      "Which of those can I pedal?",
+      "What is the name of my boat?",
+      "What did I say just before that?",
+      "/new",
+      "What do I call the orange notebook?",
+      "What was my green notebook's old name?"
+    ]
+  },
+  "gui-paired": {
+    "client": "gui",
+    "turns": [
+      "/new",
+      "My red folder is called Sunset. My green folder is called Grove.",
+      "What do I call the green folder?",
+      {
+        "q": "What is the red one called?",
+        "action": "reopen"
+      },
+      "What do I call the red folder?",
+      "I renamed the red folder Lantern.",
+      "What was my red folder's old name?",
+      "What is my red folder called now?",
+      "What is the yellow one called?",
+      "/new",
+      "My small kayak is called Surf. My blue canoe is called Spray. My small canoe is called Pearl.",
+      "What's the blue one called?",
+      "What is the small one called?",
+      "What is the small canoe's name?",
+      "What did I name my blue canoe?",
+      "My boat is called Dawn and my bike is called Storm.",
+      "Which of those can I pedal?",
+      "What is the name of my boat?",
+      "What did I say just before that?",
+      "/new",
+      "What do I call the green folder?",
+      "What was my red folder's old name?"
+    ]
+  },
+  "tty-mixed": {
+    "client": "pty",
+    "args": [
+      "--new"
+    ],
+    "turns": [
+      "/new",
+      "hi",
+      "what's your name",
+      "make a script",
+      "what's your name again?",
+      "did you make the script?",
+      "It should print the word welcome three times on separate lines.",
+      "show me the script",
+      "what can you do?",
+      {
+        "q": "run it",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "did you run it?",
+      "save it",
+      "did you save it?",
+      "/cancel <last>",
+      "run it",
+      "/new",
+      "Can you make me a Python script that reads one word and prints the first and last letters together?",
+      "run it",
+      {
+        "q": "input: jumping",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "what did I ask you to make?",
+      "show me the code",
+      "/goals",
+      "What is this script supposed to do?",
+      "Can you remind me what I asked you to write?",
+      "What does it do?",
+      "What is a binary search?",
+      "What must be true about the list for it to work?",
+      "/new",
+      "what did I ask you to make?",
+      "run it"
+    ]
+  },
+  "gui-mixed": {
+    "client": "gui",
+    "turns": [
+      "/new",
+      "hi",
+      "what's your name",
+      "make a script",
+      "what's your name again?",
+      "did you make the script?",
+      "It should print the word welcome three times on separate lines.",
+      "show me the script",
+      "what can you do?",
+      {
+        "q": "run it",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "did you run it?",
+      "save it",
+      "did you save it?",
+      "/cancel <last>",
+      "run it",
+      "/new",
+      "Can you make me a Python script that reads one word and prints the first and last letters together?",
+      "run it",
+      {
+        "q": "input: jumping",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "what did I ask you to make?",
+      "show me the code",
+      "/goals",
+      "What is this script supposed to do?",
+      "Can you remind me what I asked you to write?",
+      "What does it do?",
+      "What is a binary search?",
+      "What must be true about the list for it to work?",
+      "/new",
+      "what did I ask you to make?",
+      "run it"
+    ]
+  },
+  "tty-failures": {
+    "client": "pty",
+    "turns": [
+      "yes",
+      "confirm",
+      "run it",
+      "/run p-aaaaaaaaaaaa",
+      "/save p-aaaaaaaaaaaa",
+      "Write a Python program to read an integer and print 100 divided by that integer.",
+      "run it",
+      {
+        "q": "0",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "did it run?",
+      {
+        "q": "run it with 4",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "save it",
+      "did you make the script?",
+      "I need a Python script that prints the squares of numbers from 1 through 3.",
+      "confirm",
+      "run it",
+      "save it",
+      "/goals",
+      "/cancel <last>",
+      "run it",
+      {
+        "q": "run it with 5",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "/cancel <first>",
+      "run it",
+      "confirm",
+      "/goals"
+    ],
+    "args": [
+      "--new"
+    ]
+  },
+  "gui-failures": {
+    "client": "gui",
+    "turns": [
+      "/new",
+      "yes",
+      "confirm",
+      "run it",
+      "/run p-aaaaaaaaaaaa",
+      "/save p-aaaaaaaaaaaa",
+      "Write a Python program to read an integer and print 100 divided by that integer.",
+      "run it",
+      {
+        "q": "0",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "did it run?",
+      {
+        "q": "run it with 4",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "save it",
+      "did you make the script?",
+      "I need a Python script that prints the squares of numbers from 1 through 3.",
+      "confirm",
+      "run it",
+      "save it",
+      "/goals",
+      "/cancel <last>",
+      "run it",
+      {
+        "q": "run it with 5",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "/cancel <first>",
+      "run it",
+      "confirm",
+      "/goals"
+    ]
+  },
+  "tty-chat": {
+    "client": "pty",
+    "turns": [
+      "hi",
+      "your name?",
+      "what can you do?",
+      "My dog's name is Atlas.",
+      "What is my dog's name?",
+      "What did I ask immediately before that?",
+      "/new",
+      "What is my dog's name?",
+      "Explain why the sky looks blue in two sentences",
+      "Why does bread dough rise?",
+      "What gas makes the bubbles in it?",
+      "What is a binary search?",
+      "In which case would it fail?",
+      "/model",
+      "/status",
+      "/diagnostics",
+      "/help",
+      "noca",
+      "/noca status",
+      "/noca capabilities",
+      "/noca editor",
+      "run the supported NOCA test workload",
+      "/noca cancel",
+      "What window is active?",
+      "open the text editor",
+      "cancel",
+      "/desktop approve <token>",
+      "open the text editor",
+      "no",
+      "open the text editor",
+      "/desktop approve <token>",
+      "/desktop approve <token>",
+      "open the calculator",
+      "use NOCA to send an email"
+    ],
+    "args": [
+      "--new"
+    ]
+  },
+  "gui-chat": {
+    "client": "gui",
+    "turns": [
+      "/new",
+      "hi",
+      "your name?",
+      "what can you do?",
+      "My dog's name is Atlas.",
+      "What is my dog's name?",
+      {
+        "q": "What did I ask immediately before that?",
+        "action": "reopen"
+      },
+      "/new",
+      "What is my dog's name?",
+      "Explain why the sky looks blue in two sentences",
+      "Why does bread dough rise?",
+      "What gas makes the bubbles in it?",
+      "What is a binary search?",
+      "In which case would it fail?",
+      "/help",
+      "/model",
+      "/diagnostics",
+      "noca",
+      "/noca status",
+      "/noca capabilities",
+      "/noca editor",
+      "run the supported NOCA test workload",
+      "/noca cancel",
+      "What window is active?",
+      "open the text editor",
+      "cancel",
+      "/desktop approve <token>",
+      "open the text editor",
+      "no",
+      "open the text editor",
+      "/desktop approve <token>",
+      "/desktop approve <token>",
+      "open the calculator",
+      "use NOCA to send an email"
+    ]
+  },
+  "gui-project": {
+    "client": "gui",
+    "turns": [
+      "/new",
+      "make me a 3000 line python script",
+      "confirm",
+      "did you make the python script?",
+      "run it",
+      "It should read a whole number from input and print its cube. If the input is 4 the output should be 64.",
+      "confirm",
+      "did you make the python script?",
+      "run it",
+      {
+        "q": "run it with 4",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "/goals",
+      "/cancel <last>",
+      "run it",
+      "Make a Python script that reads one line and prints the line in reverse. Name it flipword.py.",
+      {
+        "q": "review it",
+        "action": "reopen"
+      },
+      {
+        "q": "run it with input radius",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "save it",
+      {
+        "q": "save it",
+        "action": "approve",
+        "button": "Save new file"
+      },
+      "did you make the python script?",
+      "/save <last>",
+      "/goals"
+    ]
+  },
+  "tty-project": {
+    "client": "pty",
+    "turns": [
+      "make me a 3000 line python script",
+      "confirm",
+      "did you make the python script?",
+      "run it",
+      "It should read a whole number from input and print its cube. If the input is 4 the output should be 64.",
+      "confirm",
+      "did you make the python script?",
+      {
+        "q": "/run <last> 4",
+        "action": "approve"
+      },
+      "/goals",
+      "/cancel <last>",
+      "run it",
+      "Make a Python script that reads one line and prints the line in reverse. Name it backwards.py.",
+      "review it",
+      {
+        "q": "/run <last> radius",
+        "action": "approve"
+      },
+      {
+        "q": "save it",
+        "action": "approve"
+      },
+      "did you make the python script?",
+      "/goals",
+      "/save <last>",
+      "run it",
+      {
+        "q": "run it with orchid",
+        "action": "approve",
+        "button": "Run in sandbox"
+      }
+    ],
+    "args": [
+      "--new"
+    ]
+  },
+  "gui-shorthand": {
+    "client": "gui",
+    "turns": [
+      "/new",
+      "make a script",
+      "run it",
+      "A Python script that takes input as an integer and prints its square.",
+      {
+        "q": "run it",
+        "action": "reopen"
+      },
+      {
+        "q": "9",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "did you make the script?",
+      "/cancel <last>",
+      "run it",
+      "write a Python script that prints the numbers 1 through 5, one per line.",
+      {
+        "q": "run it",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "/history"
+    ]
+  },
+  "tty-complex": {
+    "client": "pty",
+    "turns": [
+      "Make a 3000 line Python program",
+      "It should read space-separated integers and report the minimum, maximum and arithmetic mean, one statistic per line.",
+      {
+        "q": "run it with 5 10 15 20",
+        "action": "approve"
+      },
+      "Change it to also print the sum and the count.",
+      {
+        "q": "run it with 3 5 7",
+        "action": "approve"
+      },
+      "/goals",
+      {
+        "q": "run it with -8 0 5 5 9",
+        "action": "approve"
+      },
+      {
+        "q": "run it with 29",
+        "action": "approve"
+      },
+      "/cancel <last>",
+      "create a Python program that reads a list of words and prints each distinct word in sorted order ignoring case.",
+      {
+        "q": "run it with zebra ZEBRA apple Apple Zoo aa aa",
+        "action": "approve"
+      },
+      {
+        "q": "run it with pear plum pear Apple",
+        "action": "approve"
+      },
+      "/goals"
+    ],
+    "args": [
+      "--new"
+    ]
+  },
+  "tty-challenge": {
+    "client": "pty",
+    "turns": [
+      "/new",
+      "make a script",
+      "A tip calculator that reads a bill amount as a number and prints the 20 percent tip.",
+      "did you make it?",
+      {
+        "q": "run it with 85",
+        "action": "approve"
+      },
+      "/cancel <last>",
+      "Make a 3000 line Python program",
+      "It should read space-separated integers and report the minimum, maximum and arithmetic mean, one statistic per line.",
+      {
+        "q": "run it with 5 10 15 20",
+        "action": "approve"
+      },
+      "Change it to also print the sum and the count.",
+      {
+        "q": "run it with 3 5 7",
+        "action": "approve"
+      },
+      "/goals",
+      "/cancel <last>",
+      "Create a Python utility to read a line of English text and count vowels, ignoring uppercase versus lowercase.",
+      {
+        "q": "run it with Hello World",
+        "action": "approve"
+      },
+      "/cancel <last>",
+      "write a Python script which takes input in miles and outputs the distance in kilometers rounded to two decimals using 1.609344",
+      {
+        "q": "run it with 12",
+        "action": "approve"
+      },
+      "/cancel <last>",
+      "create a Python program that reads a list of words and prints each distinct word in sorted order ignoring case.",
+      {
+        "q": "run it with pear plum pear Apple",
+        "action": "approve"
+      },
+      "/cancel <last>",
+      "make a Python program that asks for a temperature Celsius, converts it to Fahrenheit, and prints the result.",
+      {
+        "q": "run it with 24",
+        "action": "approve"
+      }
+    ],
+    "args": [
+      "--new"
+    ]
+  },
+  "tty-custom": {
+    "client": "pty",
+    "turns": [
+      "/new",
+      "make a script",
+      "run it",
+      "surprise me",
+      {
+        "q": "run it",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "did you make the script?",
+      "/goals",
+      "/new",
+      "I want a program",
+      "Read one line of text. Print the initials of each word in uppercase, no spaces.",
+      {
+        "q": "run it with input little red riding hood",
+        "action": "approve"
+      },
+      "how many lines is it?",
+      "/goals",
+      "/new",
+      "Build a Python program that reads two numbers separated by a space and prints their greatest common divisor.",
+      {
+        "q": "run it with 84 36",
+        "action": "approve"
+      },
+      "/new",
+      "I need a Python script that reads one line and prints how many times each word appears.",
+      {
+        "q": "run it with red gold red blue gold red",
+        "action": "approve"
+      },
+      "/new",
+      "make a script that renames my photos by date and changes their file extensions.",
+      "did you make the script?",
+      "/new",
+      "make a shell script that lists files in Downloads",
+      "run it",
+      "/new",
+      "write a script to count lines in a directory",
+      "run it",
+      "/new",
+      "Make a Python program that prints the Fibonacci sequence up to 20. ",
+      {
+        "q": "run it",
+        "action": "approve"
+      },
+      "how many lines?",
+      "what did you make?",
+      "/new",
+      "I need a Python script that reads text and prints the last letter of each word in capital letters, joined together.",
+      {
+        "q": "run it with stars and moon",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "/new",
+      "Make me a Python script that prints the primes up to 29.",
+      {
+        "q": "run it",
+        "action": "approve",
+        "button": "Run in sandbox"
+      }
+    ],
+    "args": [
+      "--new"
+    ]
+  },
+  "tty-long": {
+    "client": "pty",
+    "turns": [
+      "/new",
+      "Hello there!",
+      "what should I call you?",
+      "Can you tell me your name?",
+      "Who are you?",
+      "Which model are you?",
+      "How can you help me?",
+      "I have a cat named Indigo.",
+      "What's my cat's name?",
+      "Actually, my cat's name is Pepper.",
+      "Tell me my cat's name.",
+      "What did I just say?",
+      "My favorite color is ochre.",
+      "My project is Juniper.",
+      "What is my project?",
+      "Please explain how a zipper works in two sentences.",
+      "Why is it useful?",
+      "What does ls -la do?",
+      "What’s the difference between RAM and storage?",
+      "Which one loses its contents without power?",
+      "Describe how a prism separates light in two sentences.",
+      "What is my favorite color?",
+      "What is my cat's name?",
+      "What is my project?",
+      "What was my previous question?",
+      {
+        "q": "Explain why rivers form meanders in five sentences.",
+        "action": "interrupt"
+      },
+      {
+        "q": "your name?",
+        "pause": 1
+      },
+      "/new",
+      "What's my cat's name?",
+      "What is my project?",
+      "What color is my favorite?",
+      "How do bees tell one another where food is?",
+      "How does a bicycle pump work?",
+      "Can it inflate tires?",
+      "/status"
+    ],
+    "args": [
+      "--new"
+    ]
+  },
+  "gui-long": {
+    "client": "gui",
+    "turns": [
+      "/new",
+      "Hello there!",
+      "what should I call you?",
+      "Can you tell me your name?",
+      "Who are you?",
+      "Which model are you?",
+      "How can you help me?",
+      "I have a cat named Indigo.",
+      "What's my cat's name?",
+      "Actually, my cat's name is Pepper.",
+      "Tell me my cat's name.",
+      "What did I just say?",
+      "My favorite color is ochre.",
+      "My project is Juniper.",
+      "What is my project?",
+      "Please explain how a zipper works in two sentences.",
+      "Why is it useful?",
+      "What does ls -la do?",
+      "What’s the difference between RAM and storage?",
+      "Which one loses its contents without power?",
+      "Describe how a prism separates light in two sentences.",
+      "What is my favorite color?",
+      "What is my cat's name?",
+      "What is my project?",
+      "What was my previous question?",
+      {
+        "q": "Explain how the water cycle works in five sentences.",
+        "action": "interrupt"
+      },
+      {
+        "q": "your name?",
+        "pause": 1
+      },
+      "/new",
+      "What's my cat's name?",
+      "What is my project?",
+      "What color is my favorite?",
+      "How do bees tell one another where food is?",
+      "How does a bicycle pump work?",
+      "Can it inflate tires?",
+      "/status"
+    ]
+  },
+  "tty-interrupt": {
+    "client": "pty",
+    "turns": [
+      "hi",
+      "your name?",
+      {
+        "q": "Describe the water cycle in five sentences.",
+        "action": "early"
+      },
+      "What did I just ask?",
+      {
+        "q": "Explain how a mechanical clock works in five sentences.",
+        "action": "midstream"
+      },
+      "your name?",
+      {
+        "q": "Explain why rivers form meanders in five sentences.",
+        "action": "interrupt"
+      },
+      {
+        "q": "your name?",
+        "pause": 1
+      },
+      "/new",
+      "What's my cat's name?",
+      "What is my project?",
+      "What color is my favorite?",
+      "How do bees tell one another where food is?",
+      "How does a bicycle pump work?",
+      "Can it inflate tires?",
+      "/status",
+      "I need a Python script",
+      "Read a single integer. Print twice the number.",
+      "run it",
+      {
+        "q": "-7",
+        "action": "approve"
+      },
+      "did you run it?",
+      "/goals"
+    ],
+    "args": [
+      "--new"
+    ]
+  },
+  "tty-optional": {
+    "client": "pty",
+    "turns": [
+      "/new",
+      "noca",
+      "/noca status",
+      "/noca capabilities",
+      "/noca diagnostics",
+      "inspect the text editor with NOCA",
+      "/noca test",
+      {
+        "q": "/noca editor",
+        "action": "interrupt"
+      },
+      {
+        "q": "/noca status",
+        "pause": 1
+      },
+      "run the supported NOCA test workload",
+      "never inspect the text editor with NOCA",
+      "use NOCA to open my private documents",
+      "/noca editor /tmp/name",
+      "/noca cancel",
+      "what window is active?",
+      "open the text editor",
+      "yes",
+      "cancel",
+      "/desktop approve <token>",
+      "open the text editor",
+      "/desktop approve <token>",
+      "/desktop approve <token>"
+    ],
+    "args": [
+      "--new"
+    ]
+  },
+  "gui-optional": {
+    "client": "gui",
+    "turns": [
+      "/new",
+      "noca",
+      "/noca status",
+      "/noca capabilities",
+      "/noca diagnostics",
+      "inspect the text editor with NOCA",
+      "/noca test",
+      {
+        "q": "/noca editor",
+        "action": "interrupt"
+      },
+      {
+        "q": "/noca status",
+        "pause": 1
+      },
+      "run the supported NOCA test workload",
+      "never inspect the text editor with NOCA",
+      "use NOCA to open my private documents",
+      "/noca editor /tmp/name",
+      "/noca cancel",
+      "what window is active?",
+      "open the text editor",
+      "yes",
+      "cancel",
+      "/desktop approve <token>",
+      "open the text editor",
+      "/desktop approve <token>",
+      "/desktop approve <token>"
+    ]
+  },
+  "tty-commands": {
+    "client": "pty",
+    "turns": [
+      "/status",
+      "/doctor",
+      "/help",
+      "/help goals",
+      "/help run",
+      "/help noca",
+      "/capabilities",
+      "/model",
+      "/heads",
+      "/settings",
+      "/memory",
+      "/plan open terminal",
+      "/cancel",
+      "/run stale",
+      "/find ../unapproved",
+      "/explain ls -la",
+      "/desktop status",
+      "/noca diagnostics",
+      "/notacommand",
+      "/clear",
+      "/reset",
+      "What is my name?",
+      "/goals",
+      "/cancel"
+    ],
+    "args": [
+      "--new"
+    ]
+  },
+  "gui-live": {
+    "client": "gui",
+    "turns": [
+      "/new",
+      "hi",
+      "your name?",
+      "What can you do?",
+      "My dog's name is Cedar.",
+      "What is my dog's name?",
+      "What did I ask immediately before that?",
+      {
+        "q": "Explain why the sky looks blue in two sentences.",
+        "action": "reopen"
+      },
+      "Write a Python script that prints the numbers 1 through 5, one per line.",
+      {
+        "q": "run it",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "/noca status",
+      "what window is active?"
+    ]
+  },
+  "tty-live": {
+    "client": "pty",
+    "turns": [
+      "hi",
+      "your name?",
+      "My favorite color is amber.",
+      "What is my favorite color?",
+      "What did I just ask?",
+      "Why does bread dough rise?",
+      "What gas makes the bubbles in it?",
+      "What does ls -la do?",
+      "/doctor",
+      "/noca status",
+      "/new",
+      "What is my favorite color?"
+    ],
+    "args": [
+      "--new"
+    ]
+  },
+  "tty-editor": {
+    "client": "pty",
+    "turns": [
+      "/desktop active",
+      "open the text editor",
+      "/desktop approve <token>",
+      "/desktop approve <token>",
+      "/noca status",
+      "/noca editor",
+      "/noca editor",
+      "/noca editor",
+      "/noca editor",
+      "/noca editor",
+      "/noca editor"
+    ],
+    "args": [
+      "--new"
+    ]
+  },
+  "tty-twofiles": {
+    "client": "pty",
+    "args": [
+      "--new"
+    ],
+    "turns": [
+      "Make a script to read one line and print it in uppercase.",
+      {
+        "q": "run it with input Beacon",
+        "action": "approve"
+      },
+      {
+        "q": "save it",
+        "action": "approve"
+      },
+      "Make a script to read one line and print it in lowercase.",
+      "run it",
+      {
+        "q": "/run <last> Beacon",
+        "action": "approve"
+      },
+      {
+        "q": "/save <last>",
+        "action": "approve"
+      },
+      "/save <first>",
+      "/goals",
+      "/review <first>",
+      "/review <last>"
+    ]
+  },
+  "tty-io": {
+    "client": "pty",
+    "args": [
+      "--new"
+    ],
+    "turns": [
+      "make me a 3000 line python script",
+      "confirm",
+      "did you make the python script?",
+      "run it",
+      "It should read two integers on the same line and print the larger number.",
+      "run it",
+      {
+        "q": "3 12",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      {
+        "q": "run it with 11 -9",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      {
+        "q": "run it with 7 7",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "did you run it?",
+      "/cancel <last>",
+      "Write a Python script to read three comma-separated integers and print the sum.",
+      {
+        "q": "run it with 8,2,14",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      {
+        "q": "run it with 6,-5,1",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "run it",
+      {
+        "q": "4,1,-2",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "run it",
+      {
+        "q": "input: -1,5,9",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "/goals"
+    ]
+  },
+  "gui-io": {
+    "client": "gui",
+    "turns": [
+      "/new",
+      "make me a 3000 line python script",
+      "confirm",
+      "did you make the python script?",
+      "run it",
+      "It should read two integers on the same line and print the larger number.",
+      "run it",
+      {
+        "q": "3 12",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      {
+        "q": "run it with 11 -9",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      {
+        "q": "run it with 7 7",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "did you run it?",
+      "/cancel <last>",
+      "Write a Python script to read three comma-separated integers and print the sum.",
+      {
+        "q": "run it with 8,2,14",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      {
+        "q": "run it with 6,-5,1",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "run it",
+      {
+        "q": "4,1,-2",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "run it",
+      {
+        "q": "input: -1,5,9",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "/goals"
+    ]
+  },
+  "tty-repair": {
+    "client": "pty",
+    "args": [
+      "--new"
+    ],
+    "turns": [
+      "Write a Python program to read an integer and print 100 divided by that integer.",
+      {
+        "q": "run it with 0",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "did it run?",
+      "fix it",
+      "review it",
+      "run it",
+      {
+        "q": "0",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      {
+        "q": "run it with 4",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "did you run the script?",
+      "/goals"
+    ]
+  },
+  "gui-repair": {
+    "client": "gui",
+    "turns": [
+      "/new",
+      "Write a Python program to read an integer and print 100 divided by that integer.",
+      {
+        "q": "run it with 0",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "did it run?",
+      "fix it",
+      "review it",
+      "run it",
+      {
+        "q": "0",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      {
+        "q": "run it with 4",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "did you run the script?",
+      "/goals"
+    ]
+  },
+  "tty-holdout": {
+    "client": "pty",
+    "args": [
+      "--new"
+    ],
+    "turns": [
+      "My project is Riverstone.",
+      "What is my project?",
+      "make a script",
+      "It should read a line of text and print the number of digits in it. Name it backwards.py.",
+      "could you run it for me?",
+      {
+        "q": "input: signal-2049",
+        "action": "approve"
+      },
+      "save it",
+      "did you save it?",
+      "Change it to count letters instead of digits.",
+      {
+        "q": "run it with input signal-2049",
+        "action": "approve"
+      },
+      "/goals",
+      "/cancel <last>",
+      "/new",
+      "What is my project?",
+      "Write a Python utility to read one positive integer and print all its positive divisors in ascending order.",
+      {
+        "q": "run it with 18",
+        "action": "approve"
+      },
+      {
+        "q": "run it with 1",
+        "action": "approve"
+      },
+      {
+        "q": "run it with 37",
+        "action": "approve"
+      },
+      {
+        "q": "run it with 36",
+        "action": "approve"
+      },
+      "what did you make?",
+      "/goals"
+    ]
+  },
+  "gui-holdout": {
+    "client": "gui",
+    "turns": [
+      "/new",
+      "Hi, Herizon!",
+      "How should I address you?",
+      "Who made you?",
+      "My dog is called Comet.",
+      "What did I name my dog?",
+      "What was my previous question?",
+      "Give me two reasons to use a binary search.",
+      "When would it fail?",
+      "What is my dog's name?",
+      "/new",
+      "What is my dog's name?",
+      "Make me a script.",
+      "It should read a line and print just the last word.",
+      {
+        "q": "can you run it for me?",
+        "action": "reopen"
+      },
+      {
+        "q": "input: river violet ash",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      {
+        "q": "run it with input one",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "What did you make?",
+      "/cancel <last>",
+      "run it"
+    ]
+  },
+  "tty-switch": {
+    "client": "pty",
+    "args": [
+      "--new"
+    ],
+    "turns": [
+      "/new",
+      "Write a Python script that prints the numbers 1 through 5, one per line.",
+      "make a shell script that lists files in Downloads",
+      "run it",
+      "save it",
+      "yes",
+      "did you make the script?",
+      "/goals",
+      "/review <first>",
+      "run it",
+      "Write a Python script to count the files in a folder.",
+      "run it with 9",
+      "did you make it?",
+      "confirm",
+      "/review <first>",
+      "run it",
+      "Change it to rename my photos by date.",
+      "run it",
+      "/review <first>",
+      "/cancel <first>",
+      "/new",
+      "make a script",
+      "Make it a PowerShell script instead.",
+      "run it",
+      "/new",
+      "Can you write a Javascript program that prints 123?",
+      "run it",
+      "What is a shell script?",
+      "hi",
+      "tell me your name?"
+    ]
+  },
+  "gui-switch": {
+    "client": "gui",
+    "turns": [
+      "/new",
+      "Write a Python script that prints the numbers 1 through 5, one per line.",
+      "make a shell script that lists files in Downloads",
+      "run it",
+      "save it",
+      "yes",
+      "did you make the script?",
+      "/goals",
+      "/review <first>",
+      "run it",
+      "Write a Python script to count the files in a folder.",
+      "run it with 9",
+      "did you make it?",
+      "confirm",
+      "/review <first>",
+      "run it",
+      "Change it to rename my photos by date.",
+      "run it",
+      "/review <first>",
+      "/cancel <first>",
+      "/new",
+      "make a script",
+      "Make it a PowerShell script instead.",
+      "run it",
+      "/new",
+      "Can you write a Javascript program that prints 123?",
+      "run it",
+      "What is a shell script?",
+      "hi",
+      "tell me your name?"
+    ]
+  },
+  "gui-names": {
+    "client": "gui",
+    "turns": [
+      "/new",
+      "My cat is called Fig and my dog is named Fern.",
+      "What is my dog's name?",
+      "I renamed my cat Sparrow.",
+      "What did I call my cat?",
+      "What was my cat's old name?",
+      "My dog's name is now Redwood.",
+      "What is my dog named?",
+      "What was my dog's previous name?",
+      "What did I just ask?",
+      "/new",
+      "What is my dog's name?",
+      "My sailboat is named North Star and my bike is called Hawk. Which one can float?",
+      "I just renamed the bike to Canyon. What do I need to go cycling?",
+      "Remind me what I call the bike now. Just the name.",
+      "What was my bike's old name?",
+      "What is my sailboat called?",
+      "What was my sailboat's old name?",
+      "/new",
+      "What is my bike called?"
+    ]
+  },
+  "tty-names": {
+    "client": "pty",
+    "args": [
+      "--new"
+    ],
+    "turns": [
+      "/new",
+      "My cat is called Fig and my dog is named Fern.",
+      "What is my dog's name?",
+      "I renamed my cat Sparrow.",
+      "What did I call my cat?",
+      "What was my cat's old name?",
+      "My dog's name is now Redwood.",
+      "What is my dog named?",
+      "What was my dog's previous name?",
+      "What did I just ask?",
+      "/new",
+      "What is my dog's name?",
+      "My sailboat is named North Star and my bike is called Hawk. Which one can float?",
+      "I just renamed the bike to Canyon. What do I need to go cycling?",
+      "Remind me what I call the bike now. Just the name.",
+      "What was my bike's old name?",
+      "What is my sailboat called?",
+      "What was my sailboat's old name?",
+      "/new",
+      "What is my bike called?"
+    ]
+  },
+  "gui-verbs": {
+    "client": "gui",
+    "turns": [
+      "/new",
+      "Make a Python program that prints the numbers one through five, one number per line.",
+      "could you run the program?",
+      "run it again",
+      "run it now please",
+      "run",
+      "test the code",
+      "preview the script for me",
+      "execute my Python program",
+      "can you please save the program on my desktop?",
+      "don't run the program",
+      "did it run?",
+      "/new",
+      "run",
+      "write a python script that reads one integer and prints its cube",
+      {
+        "q": "can you run the script with 3?",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "run it with 3",
+      {
+        "q": "Can you please run it with input: 7",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "show me the code",
+      "/goals",
+      "could you please run it again?",
+      "input: -2",
+      "show the source code",
+      "do not run it or save it",
+      "did it run?",
+      "/new",
+      "Could you execute my Python program?"
+    ]
+  },
+  "tty-verbs": {
+    "client": "pty",
+    "args": [
+      "--new"
+    ],
+    "turns": [
+      "/new",
+      "Make a Python program that prints the numbers one through five, one number per line.",
+      "could you run the program?",
+      "run it again",
+      "run it now please",
+      "run",
+      "test the code",
+      "preview the script for me",
+      "execute my Python program",
+      "can you please save the program on my desktop?",
+      "don't run the program",
+      "did it run?",
+      "/new",
+      "run",
+      "write a python script that reads one integer and prints its cube",
+      {
+        "q": "can you run the script with 3?",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "run it with 3",
+      {
+        "q": "Can you please run it with input: 7",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "show me the code",
+      "/goals",
+      "could you please run it again?",
+      "input: -2",
+      "show the source code",
+      "do not run it or save it",
+      "did it run?",
+      "/new",
+      "Could you execute my Python program?"
+    ]
+  },
+  "gui-ideas": {
+    "client": "gui",
+    "turns": [
+      "/new",
+      "make a script",
+      "you decide",
+      {
+        "q": "run it",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "cancel",
+      "make me another script",
+      "surprise me",
+      {
+        "q": "run it",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "cancel",
+      "make a python script",
+      "anything useful",
+      {
+        "q": "run it",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "cancel",
+      "make a script",
+      "you pick",
+      {
+        "q": "run it",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "cancel",
+      "make another script",
+      "you choose",
+      "run it",
+      "/goals",
+      "/new",
+      "Make me a Python script, surprise me.",
+      {
+        "q": "run it",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "/new",
+      "I need a script. You choose what it does.",
+      {
+        "q": "run it",
+        "action": "approve",
+        "button": "Run in sandbox"
+      }
+    ]
+  },
+  "tty-ideas": {
+    "client": "pty",
+    "args": [
+      "--new"
+    ],
+    "turns": [
+      "/new",
+      "make a script",
+      "you decide",
+      {
+        "q": "run it",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "cancel",
+      "make me another script",
+      "surprise me",
+      {
+        "q": "run it",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "cancel",
+      "make a python script",
+      "anything useful",
+      {
+        "q": "run it",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "cancel",
+      "make a script",
+      "you pick",
+      {
+        "q": "run it",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "cancel",
+      "make another script",
+      "you choose",
+      "run it",
+      "/goals",
+      "/new",
+      "Make me a Python script, surprise me.",
+      {
+        "q": "run it",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "/new",
+      "I need a script. You choose what it does.",
+      {
+        "q": "run it",
+        "action": "approve",
+        "button": "Run in sandbox"
+      }
+    ]
+  },
+  "tty-spoken": {
+    "client": "pty",
+    "turns": [
+      "/new",
+      "hey there",
+      "hey, what do i call you?",
+      "what can ya do",
+      "my dog's called friday",
+      "wait, what's my dog's name again?",
+      "what did i just ask you",
+      "my name is Rowan",
+      "say my name",
+      "your name exactly?",
+      "what's mine?",
+      "what is my name?",
+      "and yours?",
+      "make me a script",
+      "just something simple, your call",
+      "is it ready?",
+      {
+        "q": "ok run it",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "actually, cancel that",
+      "could you make a script that prints hello world?",
+      {
+        "q": "ok run it",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "did it run?",
+      "cancel that",
+      "write a program that says \"Meet by the lake at 5!\"",
+      {
+        "q": "okay, test this for me",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "no thanks",
+      "what's on my screen?",
+      "can you open the text editor for me?",
+      "no thanks",
+      "what can noca do here?",
+      "how do i see my files?",
+      "/new",
+      "say my name",
+      "what's my dog's name?",
+      "/desktop files",
+      "/desktop screen"
+    ],
+    "args": [
+      "--new"
+    ]
+  },
+  "gui-spoken": {
+    "client": "gui",
+    "turns": [
+      "/new",
+      "hey there",
+      "hey, what do i call you?",
+      "what can ya do",
+      "my dog's called friday",
+      "wait, what's my dog's name again?",
+      "what did i just ask you",
+      "my name is Rowan",
+      "say my name",
+      "your name exactly?",
+      "what's mine?",
+      "what is my name?",
+      "and yours?",
+      "make me a script",
+      "just something simple, your call",
+      "is it ready?",
+      {
+        "q": "ok run it",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "actually, cancel that",
+      "could you make a script that prints hello world?",
+      {
+        "q": "ok run it",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "did it run?",
+      "cancel that",
+      "write a program that says \"Meet by the lake at 5!\"",
+      {
+        "q": "okay, test this for me",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "no thanks",
+      "what's on my screen?",
+      "can you open the text editor for me?",
+      "no thanks",
+      "what can noca do here?",
+      "how do i see my files?",
+      "/new",
+      "say my name",
+      "what's my dog's name?",
+      "/desktop files",
+      "/desktop screen"
+    ]
+  },
+  "tty-identity": {
+    "client": "pty",
+    "args": [
+      "--new"
+    ],
+    "turns": [
+      "/new",
+      "hello there",
+      "my name is jack",
+      "what is my name",
+      "is your name edward",
+      "what's your name",
+      "what are birds",
+      "thank you",
+      "do you remember my name",
+      "/new",
+      "is your name Sarah?",
+      "Is your name Herizon?",
+      "Is your name actually Sol?",
+      "Are you called Astra?",
+      "Do you go by Charlie?",
+      "What's your name again?",
+      "Is John your name?",
+      "Your name is Alice, right?",
+      "Your name isn't Edward, is it?",
+      "Are you ChatGPT?",
+      "are you a human?",
+      "what can you do for me?",
+      "My name's Oscar.",
+      "is my name Oscar?",
+      "What's mine?",
+      "Is my name Edward?",
+      "And yours?",
+      "/new",
+      "What is your name and what can you do?",
+      "What can I call you?",
+      "who am i talking to",
+      "what's your purpose",
+      "what are you called",
+      "do you remember what i asked you first",
+      "what was the last thing i asked you",
+      "/new",
+      "Hi Herizon. Can you write a script for me?",
+      "please pick something",
+      "okay run it",
+      "never mind",
+      "who are you"
+    ]
+  },
+  "gui-identity": {
+    "client": "gui",
+    "turns": [
+      "/new",
+      "hello there",
+      "my name is jack",
+      "what is my name",
+      "is your name edward",
+      "what's your name",
+      "what are birds",
+      "thank you",
+      "do you remember my name",
+      "/new",
+      "is your name Sarah?",
+      "Is your name Herizon?",
+      "Is your name actually Sol?",
+      "Are you called Astra?",
+      "Do you go by Charlie?",
+      "What's your name again?",
+      "Is John your name?",
+      "Your name is Alice, right?",
+      "Your name isn't Edward, is it?",
+      "Are you ChatGPT?",
+      "are you a human?",
+      "what can you do for me?",
+      "My name's Oscar.",
+      "is my name Oscar?",
+      "What's mine?",
+      "Is my name Edward?",
+      "And yours?",
+      "/new",
+      "What is your name and what can you do?",
+      "What can I call you?",
+      "who am i talking to",
+      "what's your purpose",
+      "what are you called",
+      "do you remember what i asked you first",
+      "what was the last thing i asked you",
+      "/new",
+      "Hi Herizon. Can you write a script for me?",
+      "please pick something",
+      "okay run it",
+      "never mind",
+      "who are you"
+    ]
+  },
+  "tty-casual": {
+    "client": "pty",
+    "args": [
+      "--new"
+    ],
+    "turns": [
+      "/new",
+      "hey there",
+      "my name's Rae",
+      "is your name Sammy?",
+      "what's mine",
+      "is my name Sean?",
+      "no, my name is Dee",
+      "tell me your name again",
+      "what are our names?",
+      "What was my first question?",
+      "/new",
+      "can you help me write a script?",
+      "It should read a number and print its square.",
+      "What does the script do?",
+      "What will it do?",
+      "Could you run it for me?",
+      {
+        "q": "8",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "did you run it?",
+      "actually never mind",
+      "what is your name?",
+      "/new",
+      "hey herizon can you write me a program",
+      "you choose",
+      "ok run it",
+      "no thanks",
+      "okay try something else",
+      "My name is not Edward",
+      "/new",
+      "What's your name again?",
+      "tell me what you can do",
+      "My dog's name is Scout.",
+      "What is my dog's name?",
+      "My name is Robin",
+      "What did I ask before that?",
+      "Where do you run?",
+      "Are you connected to the internet?",
+      "Can you see my screen?",
+      "Don't open the editor.",
+      "What window am I using?",
+      "can you tell me what you think my name is?",
+      "what do you call me?"
+    ]
+  },
+  "gui-casual": {
+    "client": "gui",
+    "turns": [
+      "/new",
+      "hey there",
+      "my name's Rae",
+      "is your name Sammy?",
+      "what's mine",
+      "is my name Sean?",
+      "no, my name is Dee",
+      "tell me your name again",
+      "what are our names?",
+      "What was my first question?",
+      "/new",
+      "can you help me write a script?",
+      "It should read a number and print its square.",
+      "What does the script do?",
+      "What will it do?",
+      "Could you run it for me?",
+      {
+        "q": "8",
+        "action": "approve",
+        "button": "Run in sandbox"
+      },
+      "did you run it?",
+      "actually never mind",
+      "what is your name?",
+      "/new",
+      "hey herizon can you write me a program",
+      "you choose",
+      "ok run it",
+      "no thanks",
+      "okay try something else",
+      "My name is not Edward",
+      "/new",
+      "What's your name again?",
+      "tell me what you can do",
+      "My dog's name is Scout.",
+      "What is my dog's name?",
+      "My name is Robin",
+      "What did I ask before that?",
+      "Where do you run?",
+      "Are you connected to the internet?",
+      "Can you see my screen?",
+      "Don't open the editor.",
+      "What window am I using?",
+      "can you tell me what you think my name is?",
+      "what do you call me?"
+    ]
+  }
+}

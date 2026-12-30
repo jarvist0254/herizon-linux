@@ -1,0 +1,10 @@
+[Unit]
+Description=Preserve QEMU SVGA firmware framebuffer
+DefaultDependencies=no
+Before=systemd-udevd.service systemd-udev-trigger.service systemd-modules-load.service sysinit.target
+ConditionPathExists=/sys/firmware/efi
+
+[Service]
+Type=oneshot
+ExecStart=/usr/lib/herizon/qemu-svga
+RemainAfterExit=yes

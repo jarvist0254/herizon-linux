@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Herizon application cache
+Comment=Optionally warm frequent XFCE apps after login when system load is low
+OnlyShowIn=XFCE;
+Exec=/usr/bin/python3 -I -B /usr/lib/herizon/warm9.py
+Terminal=false

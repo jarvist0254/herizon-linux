@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<policyconfig>
+  <action id="org.jehorizon.herizon.update">
+    <description>Check and install signed Herizon updates</description>
+    <message>Authenticate to use Herizon Updates</message>
+    <defaults><allow_any>no</allow_any><allow_inactive>no</allow_inactive><allow_active>auth_admin</allow_active></defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/lib/herizon/update-helper</annotate>
+  </action>
+</policyconfig>

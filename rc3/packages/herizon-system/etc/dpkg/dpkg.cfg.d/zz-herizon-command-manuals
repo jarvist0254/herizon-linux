@@ -1,0 +1,11 @@
+path-include /usr/share/man/*
+path-include /usr/share/doc/herizon
+path-include /usr/share/doc/herizon/*
+path-include /usr/share/doc/herizon-core
+path-include /usr/share/doc/herizon-core/*
+path-include /usr/share/doc/herizon-system
+path-include /usr/share/doc/herizon-system/*
+path-include /usr/share/doc/herizon-development-tools
+path-include /usr/share/doc/herizon-development-tools/*
+path-include /usr/share/doc/herizon-cybersecurity-tools
+path-include /usr/share/doc/herizon-cybersecurity-tools/*

@@ -1,0 +1,113 @@
+#!/usr/bin/python3 -I
+"""Populate the empty amd64 UEFI fallback path after Calamares installs GRUB."""
+import os
+from pathlib import Path
+import re
+import stat
+import sys
+
+SIGNED = {
+    "grubx64.efi": "/usr/lib/grub/x86_64-efi-signed/grubx64.efi.signed",
+    "mmx64.efi": "/usr/lib/shim/mmx64.efi.signed",
+    "shimx64.efi": "/usr/lib/shim/shimx64.efi.signed",
+}
+
+
+def require(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+
+def mount_type(path):
+    # mountinfo fields escape whitespace and backslashes as octal.
+    matches = []
+    for line in Path("/proc/self/mountinfo").read_text().splitlines():
+        left, right = line.split(" - ", 1)
+        name = re.sub(r"\\([0-7]{3})", lambda m: chr(int(m[1], 8)), left.split()[4])
+        if name == str(path):
+            matches.append(right.split()[0])
+    require(len(matches) == 1, f"Expected one mounted target at {path}")
+    return matches[0]
+
+
+def read_payload(path, limit):
+    info = path.lstat()
+    require(stat.S_ISREG(info.st_mode) and 0 < info.st_size <= limit,
+            f"Missing or invalid installer file: {path}")
+    data = path.read_bytes()
+    require(len(data) == info.st_size, f"Short read: {path}")
+    return data
+
+
+def payload(vendor):
+    files = {}
+    for name, signed in SIGNED.items():
+        data = read_payload(vendor / name, 32 << 20)
+        # Compare against the live installer's Debian packages, outside the target.
+        require(data.startswith(b"MZ") and data == Path(signed).read_bytes(),
+                f"Unexpected EFI binary: {name}")
+        files[name] = data
+    cfg = read_payload(vendor / "grub.cfg", 16384)
+    lines = [line.strip() for line in cfg.decode("ascii").splitlines() if line.strip()]
+    require(len(lines) == 3 and
+            re.fullmatch(r"search\.fs_uuid\s+[A-Fa-f0-9]{8}-(?:[A-Fa-f0-9]{4}-){3}[A-Fa-f0-9]{12}\s+root(?:\s+hd\d+,(?:gpt|msdos)\d+)*", lines[0]) and
+            lines[1] in ("set prefix=($root)'/boot/grub'", "set prefix=($root)'/grub'") and
+            lines[2] == "configfile $prefix/grub.cfg",
+            "Unrecognized GRUB forwarding configuration")
+    # Debian GRUB searches the firmware image directory before its compiled prefix.
+    return {"grub.cfg": cfg, "grubx64.efi": files["grubx64.efi"],
+            "mmx64.efi": files["mmx64.efi"], "BOOTX64.EFI": files["shimx64.efi"]}
+
+
+def install(root):
+    if not Path("/sys/firmware/efi").is_dir():
+        return "BIOS installation, no EFI changes"
+    require(root.is_absolute() and root != Path("/") and root.resolve(strict=True) == root,
+            "Invalid target root")
+    mount_type(root)
+    esp = root / "boot/efi"
+    require(esp.resolve(strict=True) == esp and mount_type(esp) == "vfat",
+            "Expected a mounted FAT ESP")
+    efi = esp / "EFI"
+    require(not efi.is_symlink() and efi.is_dir(), "Missing EFI directory")
+    entries = list(efi.iterdir())
+    boot = efi / "BOOT"
+    vendor = None
+    for entry in entries:
+        if entry.is_symlink() or not entry.is_dir():
+            return "Existing EFI entries preserved"
+        if entry.name.casefold() == "herizon" and vendor is None:
+            vendor = entry
+        elif entry.name.casefold() == "boot" and not any(entry.iterdir()):
+            # Calamares creates this directory even when its fallback copy is off.
+            boot = entry
+        else:
+            return "Existing EFI entries preserved"
+    require(vendor is not None, "Missing Herizon EFI loader")
+    files = payload(vendor)
+    if not boot.exists():
+        boot.mkdir()
+    require(not boot.is_symlink() and not any(boot.iterdir()), "EFI fallback changed")
+    # Never truncate an existing file. Publish the boot entry last and undo
+    # only files successfully created by this invocation on a write failure.
+    created = []
+    try:
+        for name, data in files.items():
+            dest = boot / name
+            with dest.open("xb") as out:
+                created.append(dest)
+                out.write(data)
+                out.flush()
+                os.fsync(out.fileno())
+            require(dest.read_bytes() == data, f"EFI readback failed: {name}")
+    except BaseException:
+        for path in reversed(created):
+            path.unlink(missing_ok=True)
+        raise
+    return "Installed verified Herizon EFI fallback"
+
+
+if __name__ == "__main__":
+    if len(sys.argv) != 2:
+        raise SystemExit("A mounted installer target is required")
+    print(install(Path(sys.argv[1])))

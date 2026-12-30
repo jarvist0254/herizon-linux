@@ -1,0 +1,20 @@
+{
+ "release": "1.2.4.1-rc.3",
+ "package_version": "1.2.4.1~rc.3-16",
+ "published_utc": "2026-12-26",
+ "installer": {
+  "file": "Herizon-Linux-by-JE-Horizon-1.2.4.1-rc.3-amd64.iso",
+  "bytes": 6692143104,
+  "sha256": "f0b8a780648c6b84bc1b1a38cb91a20a71d09a67ac73175f2f791df9d29095f5"
+ },
+ "packages_sha256": {
+  "herizon-cybersecurity-tools_1.2.4.1~rc.3-16_amd64.deb": "c6cb8375e91746d3bf4c349a4fa6401dc4e00ec542dca105e2d4bd7e31b6b9d4",
+  "herizon-development-tools_1.2.4.1~rc.3-16_amd64.deb": "e6ca567ea68e919dd441f6dfa588a4cd36dc40d316e75d19889272f0c2cddfe3",
+  "herizon-runtime_1.2.4.1~rc.3-16_all.deb": "3ef95422107ad1813e9e78252acb5d345d32e593927a4c63c390bddd34708d67",
+  "herizon-system_1.2.4.1~rc.3-16_amd64.deb": "95145e91c9fc56f25be924c4d39935ee17a7dc0a7e268e97b45b57cd04f25420"
+ },
+ "source_commit": "9c0fd392b82bf4a9d4083e8bbf77d6c1dfcc0a74",
+ "iso_signing_key": "E7C4E1E6E2F7CB1618C5D067215F2D49752814B2",
+ "apt_signing_key": "21954B1E58B05EF3356A93D287BABE8C9E63828C",
+ "signed_inrelease_sha256": "88bdefe68ec8c01bb38c528185c82af73c8dcfe1af8ab2a038c6b2b3ff4c9642"
+}

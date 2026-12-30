@@ -1,0 +1,80 @@
+#!/usr/bin/python3 -I
+"""Refresh only Herizon's release label from its signed system package.
+
+No service, account, sudo, hostname or user data is touched. Debian's original
+identity is left alone while assembling an image; build_iso writes the initial
+Herizon identity, and subsequent native updates refresh it here.
+"""
+import os
+from pathlib import Path
+import re
+import tempfile
+
+
+def release_text(version):
+    if not isinstance(version, str) or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9.+:~_-]{0,127}', version):
+        raise ValueError('Invalid release version')
+    return (f'NAME="Herizon Linux by JE Horizon"\nPRETTY_NAME="Herizon Linux by JE Horizon {version}"\n'
+            f'ID=herizon\nID_LIKE=debian\nVERSION="{version}"\n'
+            f'VERSION_ID="{version}"\nVERSION_CODENAME="trixie"\n')
+
+
+def apply(root=Path('/')):
+    root = Path(root).resolve(strict=True)
+    etc = root / 'etc'
+    supplied = root / 'usr/share/herizon/os-release'
+    if etc.is_symlink() or not etc.is_dir():
+        raise ValueError('Unsafe release directory')
+    for parent in (supplied.parent, *supplied.parents):
+        if parent == root:
+            break
+        if parent.is_symlink():
+            raise ValueError('Unsafe packaged identity')
+    if supplied.is_symlink() or not supplied.is_file() or supplied.stat().st_size > 4096:
+        raise ValueError('Missing packaged identity')
+    text = supplied.read_text(encoding='utf-8')
+    fields = dict(line.split('=', 1) for line in text.splitlines() if '=' in line)
+    version = fields.get('VERSION_ID', '').strip('"')
+    if text != release_text(version):
+        raise ValueError('Invalid packaged identity')
+    destination = etc / 'os-release'
+    # Accept only Debian's canonical internal link; never follow a foreign link.
+    if destination.is_symlink():
+        if os.readlink(destination) != '../usr/lib/os-release':
+            raise ValueError('Unsafe existing identity')
+        resolved = root / 'usr/lib/os-release'
+        if resolved.is_symlink() or not resolved.resolve().is_relative_to(root):
+            raise ValueError('Unsafe existing identity')
+    else:
+        resolved = destination
+    if not resolved.is_file() or resolved.stat().st_size > 4096:
+        raise ValueError('Missing existing identity')
+    existing = dict(line.split('=', 1) for line in resolved.read_text(encoding='utf-8').splitlines() if '=' in line)
+    if existing.get('ID', '').strip('"\'') != 'herizon':
+        if (root / 'etc/herizon/installed').exists():
+            raise ValueError('Installed identity is not Herizon')
+        return False
+    if destination.is_file() and not destination.is_symlink() and destination.read_text(encoding='utf-8') == text:
+        return True
+    fd, temporary = tempfile.mkstemp(prefix='.herizon-release-', dir=etc)
+    try:
+        with os.fdopen(fd, 'w', encoding='utf-8', newline='\n') as stream:
+            stream.write(text)
+            stream.flush()
+            os.fsync(stream.fileno())
+        os.chmod(temporary, 0o644)
+        os.replace(temporary, destination)
+    finally:
+        if os.path.exists(temporary):
+            os.unlink(temporary)
+    return True
+
+
+if __name__ == '__main__':
+    import sys
+    if len(sys.argv) != 1 or os.geteuid() != 0:
+        raise SystemExit('Release identity requires package administrator context')
+    package_root = os.environ.get('DPKG_ROOT') or '/'
+    if not Path(package_root).is_absolute():
+        raise SystemExit('DPKG_ROOT must be absolute')
+    apply(Path(package_root))

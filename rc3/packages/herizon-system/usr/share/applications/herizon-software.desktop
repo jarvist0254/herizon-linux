@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=GitHub software
+Comment=Find public releases and review Debian packages
+Exec=/usr/bin/herizon-software
+Type=Application
+Icon=system-software-install
+Categories=System;PackageManager;
+Terminal=false

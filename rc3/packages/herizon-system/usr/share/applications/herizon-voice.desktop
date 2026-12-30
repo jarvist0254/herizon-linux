@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Herizon Voice
+Comment=Control the desktop by voice and research a topic on request
+Type=Application
+Exec=/usr/bin/herizon-voice
+TryExec=/usr/bin/herizon-voice
+Terminal=false
+Icon=audio-input-microphone
+Categories=Utility;Accessibility;
+Keywords=Herizon;voice;dictation;research;commands;microphone;
+StartupNotify=true
+

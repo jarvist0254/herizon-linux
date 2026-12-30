@@ -1,0 +1,21 @@
+[Unit]
+Description=Herizon passive signed update availability refresh
+# Tied to the signed-in graphical session, following the in-tree assistance session unit pattern.
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+# Unprivileged user-scope availability refresh only: no privilege escalation, no PolicyKit action,
+# no package download and no package operation of any kind. The private APT state, cache and list
+# directories are compile-time constants inside li.update_service, so no APT path override belongs
+# in this unit and none is read from the environment.
+Type=oneshot
+ExecStart=/usr/bin/python3 -m li.update_notifications
+WorkingDirectory=/opt/herizon
+Environment=PYTHONPATH=/opt/herizon
+UMask=0077
+TimeoutStartSec=900
+Nice=19
+
+[Install]
+WantedBy=graphical-session.target

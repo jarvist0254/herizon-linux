@@ -1,0 +1,26 @@
+{
+  "schema": "herizon.resource-policy.v1",
+  "target": {"architecture": "amd64", "virtual_cpus": 4, "memory_bytes": 8589934592},
+  "limits": {
+    "foreground_controller_max": 1,
+    "index_readers_max": 2,
+    "index_slice_seconds_max": 30,
+    "measurement_limits": {
+      "idle_rss_bytes": 2147483648,
+      "active_rss_bytes": 3221225472,
+      "idle_cpu_percent": 5,
+      "cold_start_ms": 45000,
+      "warm_start_ms": 30000,
+      "cancellation_ms": 2000
+    }
+  },
+  "calibration": {
+    "scope": "CONTAINER_COMPONENT_ONLY",
+    "date": "2026-10-06",
+    "network": "disabled",
+    "model_registry_sha256": "d487ab81e4e01d3dc5c385ebefa291cdb0a9af9dd12bba37b6e7efc5c020cee5",
+    "controller_registry_sha256": "61a71e4147dbeef2bdfb601879e39cfb5678ca4f43fb0fafae99797a1e4a0986",
+    "installed_guest_acceptance": "NOT_CHECKED",
+    "performance_claim": "These are qualification ceilings; final installed guests must be measured independently."
+  }
+}

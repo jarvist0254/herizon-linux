@@ -1,0 +1,152 @@
+.TH HERIZON 1 "December 2026" "Herizon Linux 1.2.4.1-rc.3"
+.SH NAME
+herizon \- chat with the local Herizon assistant
+.SH SYNOPSIS
+.B herizon
+.RI [ options ]
+.SH DESCRIPTION
+Run in a terminal for interactive chat. Type /help to list commands.
+Tab completes command names. Up and Down recall entries from this process.
+Paste multiple lines or end a line with a backslash to continue.
+Ctrl+C requests cancellation and keeps chat open. If an approved action
+already started, check its result before retrying. Ctrl+D at the prompt or /exit closes the client.
+Piped input is one message. Redirected answers use plain text.
+.SH OPTIONS
+.TP
+.B \-\-help, \-\-version
+Show usage or version and exit.
+.TP
+.B \-\-status, \-\-doctor
+Report local status or run diagnostics.
+.TP
+.BI \-\-prompt " text"
+Submit one message of up to 4000 characters.
+.TP
+.B \-\-json
+Print a single response object in noninteractive chat.
+.TP
+.B \-\-no\-color
+Use plain text.
+.TP
+.B \-\-new
+Start a separate conversation.
+.TP
+.BI \-\-resume " ID"
+Open a conversation listed by /history. Default is main.
+Saved transcripts follow the desktop retention preference.
+Use /clear to clear the view. Use /forget ID and confirm to delete a saved conversation.
+.TP
+.BI \-\-approval " ask|never"
+Only interactive ask mode can approve operations. Inspect a /plan preview,
+then use /run ID in the same client. Confirm the selected operation using the
+displayed challenge. Never mode and noninteractive chat reject approvals.
+.TP
+.B \-\-voice
+Enable optional local voice controls. Use :devices to list devices,
+:record to capture for up to seven seconds and Enter to finish.
+Check and edit the transcript before pressing Enter again to send.
+Use Ctrl+C to discard. Use :play for the last reply, :stop, :mute or :unmute.
+.TP
+.BI \-\-source " MIC"
+Choose a microphone by name. An explicit input is never replaced silently.
+By default, the active headset is preferred if it has one matching microphone,
+then the system input or a single connected microphone is used.
+Playback monitors are excluded. Muted inputs stay muted.
+.PP
+In desktop chat, press Mic once and wait for Listening.
+Speak while the level meter moves. Press Done or let seven seconds elapse.
+Edit the draft and press Send, or use Esc during recording to discard it.
+Use Audio controls to select a microphone. For a wired jack, check the port
+in Volume Control under Input Devices. For Bluetooth, a profile with both
+input and output may be required. Headphones alone may have no microphone.
+.TP
+.BI \-\-sink " OUTPUT"
+Choose an output by name.
+.SH CONVERSATIONS AND DIAGNOSTICS
+Use /new or /reset to start a separate conversation without deleting the old one.
+Use /history to find conversation IDs and /resume ID to switch conversations.
+Use /diagnostics or /doctor to check the runtime, model and optional controller.
+.SH PYTHON PROJECTS
+.TP
+.B /goal TASK
+Describe the program, its input and expected output.
+Herizon may ask for details or propose a partial draft.
+To let Herizon choose an example after it asks for details, say "you choose".
+It will identify the task before showing the locally generated source.
+A private draft is separate from a Desktop file.
+.TP
+.B /goals
+List projects and their draft, save and execution states.
+Use /goal status ID to inspect one project.
+After a failed request, use /review ID to select an earlier draft explicitly.
+.TP
+.B /review ID
+Read the source, size, target and execution state.
+With one active draft you can also say "show me the code".
+The command /confirm ID also opens review without approving a save or a run.
+.TP
+.B /goal refine ID CHANGE
+Describe the next change to the draft. Inspect the revised source before approval.
+.TP
+.B /goal resume ID
+Reopen a retained draft from the same conversation.
+Use the project ID here, not the conversation ID.
+Saving and running each require fresh approval.
+.TP
+.B /save ID
+Review creating a new Python file on your Desktop.
+Confirm the displayed challenge to write the file.
+Use a simple .py filename to name the file yourself. A custom draft without
+a name gets a name derived from its source checksum.
+An existing file will not be overwritten. Saving does not run the program.
+.TP
+.B /run ID [sample]
+Review one isolated test of the draft. For example, supply sample input
+after the project ID. Use only non-sensitive input. If "run it" asks
+for a sample, answer with a number or type "run it with input" followed
+by the sample. The next review shows the exact input.
+Check the source and input, then confirm the separate run challenge.
+Running the test does not save a Desktop file.
+After a failed test, "fix it" requests a revision for a single custom draft.
+Review the new source and approve a separate test.
+.TP
+.B /cancel ID
+Cancel a project. Use /cancel to stop pending work in the current client.
+.SH DESKTOP AND OPTIONAL NOCA
+.TP
+.B /desktop
+Use /desktop status or /desktop active to inspect the local X11 session.
+Use /desktop screen for the limits of window inspection and /desktop files
+for file manager and search instructions.
+Use /desktop editor to review opening Text Editor.
+Check the proposed action before entering /desktop approve CODE with the
+displayed one-time code. Use /desktop cancel to discard it.
+.TP
+.B /noca
+The optional NVIDIA controller is separate from /desktop.
+Use /noca status, /noca capabilities or /noca diagnostics to inspect availability.
+The command /noca test operates on an isolated test window.
+Use /noca editor to inspect menus in a new, isolated blank Mousepad window.
+It cannot inspect your documents or control your existing windows.
+Use /noca cancel to stop an operation.
+.TP
+.B :picker
+Choose a NOCA operation manually in interactive chat without a microphone.
+.TP
+.B :noca
+With \-\-voice, record a request for the NOCA picker.
+Try "check status", "show capabilities" or "show menu options".
+The last phrase lets you choose an inspection of an isolated blank editor.
+Review the transcript. If offered an alternative, type alternative to use it
+or press Enter to keep the original.
+Select an offered operation by typing its name.
+For either picker, review the proposed command and type send to submit it.
+Press Enter at selection or confirmation to discard.
+If recognition is uncertain, use :picker.
+.SH OTHER COMMANDS
+Existing work, status, intent, rag, ask, error, heads, autofill, analyze,
+diagnose, compatibility, test, shell, assist, search and scope subcommands
+retain their own options. Shift+Tab assistance in configured shells uses assist.
+.SH EXIT STATUS
+Chat returns 0 for success, 2 for invalid input, 3 for an unavailable service
+or failed request, 4 for denied approval and 130 for interruption.
