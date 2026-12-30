@@ -1,0 +1,10 @@
+{
+  "schema": "herizon-native-model-cohort-v1",
+  "cohort_id": "herizon-carbon-v2-l6-row-int8",
+  "qualification": "development_only",
+  "semantic_sha256": "6197ade7a119da6dba3275a38a7fe9043731854de023762cdbade6378efd85c1",
+  "grounded_sha256": "eb183035f3b2ece1df24155ce861baec60a91204563b41b8181d0e720bb3a095",
+  "route_sha256": "ccf7651523df73d90b926e0e06d151bd6c62f68be9506e170bd9224f4dc3af28",
+  "route_manifest_sha256": "011d39e6757ba72950d037ce98e724869edaba6ddf8c93ad19ea02e462ece375",
+  "registry_sha256": "4aa6691c51b32772acb17e29836d04bd6d8e979a73de24153a282f0ab2a32491"
+}

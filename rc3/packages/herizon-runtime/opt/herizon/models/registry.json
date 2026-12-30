@@ -1,0 +1,38 @@
+{
+  "schema": "herizon-os-models-v1",
+  "qualification": "development_only",
+  "cohort_id": "herizon-carbon-v2-l6-row-int8",
+  "components": {
+    "semantic": {
+      "path": "semantic",
+      "files": {
+        "config.json": "32ecba5ec16bde837821c67f6628d7c8474e919f0d5b893264d76abb57683d6f",
+        "RESULT.json": "b1127fee689fe87f6b57d9e61e3eb196180b8279371043cc54e21cbc8595abbb",
+        "model.safetensors": "6197ade7a119da6dba3275a38a7fe9043731854de023762cdbade6378efd85c1",
+        "tokenizer/tokenizer.json": "c3bbeac7c7669ec478d44bac871031a47b39935533558d252d5b7699e7d4d457",
+        "tokenizer/special_tokens_map.json": "5aa43c2f985a25296d5a5ce621c2f77376ca8091a47993c492fd5460b895b140",
+        "tokenizer/tokenizer_config.json": "22d3c9685586476700476763fc910a78dc60e0e3b10a7f97744ee561c26277e3",
+        "tokenizer/vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+        "encoder_config/config.json": "998ffa802ee6b7ff71e88016bf790cdd27aaa1ed3344a46741264a423f5f68e1"
+      },
+      "storage": "carbon-row-int8-v1"
+    },
+    "grounded": {
+      "path": "grounded",
+      "files": {
+        "config.json": "bf3679f7715bd9e567757135a6477c39eb7a3c54e3de26092cf374cd51945001",
+        "generation_config.json": "a7a9f2c6f8610e86d5ae46dea225ecc6084e8fde048418cf30e9be8bc9f653b1",
+        "merges.txt": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+        "model.safetensors": "eb183035f3b2ece1df24155ce861baec60a91204563b41b8181d0e720bb3a095",
+        "special_tokens_map.json": "56598c9f67a3e46f76d64c7ff1ea6ed21d3535dc23cf3f1ca3778c9e2a47b013",
+        "tokenizer.json": "7d27c493c729a66ecefc837280b05d948b1ed50d130eebdbf911b1b36cf38ed7",
+        "tokenizer_config.json": "3a5c8b9642dee681a85c4565ad2c771435450aa99045284f68447a4a39082bc6",
+        "vocab.json": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79"
+      },
+      "storage": "carbon-row-int8-v1"
+    }
+  },
+  "development_status": "Carbon v2 advisory CPU heads in Herizon Linux RC1",
+  "route_encoder_sha256": "6197ade7a119da6dba3275a38a7fe9043731854de023762cdbade6378efd85c1",
+  "route_weight_sha256": "ccf7651523df73d90b926e0e06d151bd6c62f68be9506e170bd9224f4dc3af28"
+}
