@@ -149,3 +149,12 @@ vm-lab/installed-system-vms/
 /herizon-hz001-014-source/docs/portfolio/COMPLIANCE_AUTOMATION_ROADMAP.md
 /herizon-hz001-014-source/docs/portfolio/HERIZON_AI_OS_RESEARCH_*.md
 /herizon-hz001-014-source/docs/portfolio/TASKS_AND_CHECKLISTS.md
+
+# Python sources distributed in the RC4 package
+!/rc4/source/src/opt/herizon/li/release/
+/rc4/source/src/opt/herizon/li/release/*
+!/rc4/source/src/opt/herizon/li/release/__init__.py
+!/rc4/source/src/opt/herizon/li/release/budget.py
+!/rc4/source/src/opt/herizon/li/release/claims.py
+!/rc4/source/src/opt/herizon/li/release/lineage.py
+!/rc4/source/src/opt/herizon/li/release/privacy.py
