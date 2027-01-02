@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Herizon update notifier session
+Comment=Start the passive signed update availability refresh for this graphical session
+# Forwarding this session environment and starting the availability timer belongs to the fixed
+# root-owned wrapper named below, which the Herizon system packager generates and ships. This entry
+# owns only the one program to run: no shell, no argument, no environment names, no unit names.
+Exec=/usr/lib/herizon/update-notifier-session
+TryExec=/usr/lib/herizon/update-notifier-session
+OnlyShowIn=XFCE;
+Terminal=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
+DBusActivatable=false

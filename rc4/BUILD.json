@@ -1,0 +1,81 @@
+{
+  "version": "1.2.4.1-rc.4",
+  "build": 18,
+  "revision": 1,
+  "source": "rc4/source",
+  "iso_sha256": "aa38e392bd07b30e7f56365ce215a6d00a14086a27872ec0b19a2bc66e0efb32",
+  "package_version": "1.2.4.1~rc.4-1",
+  "source_sha256": "0c64b0872cadf6aaea3a5ecf488a3abe6f3d7370c5b6576ffc305441a70c726b",
+  "apt_inrelease_sha256": "c2e66cba7e2dfeebafb668d99f8a4f2904003be65c395906a22f77fa802188cf",
+  "release_inventory": "rc4/BUILD.json",
+  "date": "2027-01-02",
+  "architecture": "amd64",
+  "base": "Debian 13.8",
+  "kernel": "6.12.124+deb13-amd64",
+  "iso": "Herizon-Linux-by-JE-Horizon-1.2.4.1-rc.4-amd64.iso",
+  "iso_bytes": 6799360000,
+  "iso_url": "https://jehorizon.com/herizon-linux/download/Herizon-Linux-by-JE-Horizon-1.2.4.1-rc.4-amd64.iso",
+  "sourceforge_url": "https://downloads.sourceforge.net/project/herizon-linux/1.2.4.1-rc.4-1/Herizon-Linux-by-JE-Horizon-1.2.4.1-rc.4-amd64.iso",
+  "torrent_infohash_v1": "14af1596476bc66433724a9bf16c18f41d5a219d",
+  "torrent_sha256": "448da25dc13c07cbf2efb94c539e4ee7fe78a1b46b552e03de47695fff909b65",
+  "torrent_url": "https://jehorizon.com/herizon-linux/download/Herizon-Linux-by-JE-Horizon-1.2.4.1-rc.4-amd64.iso.torrent",
+  "source_date_epoch": 1798848000,
+  "packages_sha256": {
+    "herizon-cybersecurity-tools_1.2.4.1~rc.4-1_amd64.deb": "3f2718f2f9492feb50d671480979c7b5f271b92656592a6f059a9fb3b8519258",
+    "herizon-development-tools_1.2.4.1~rc.4-1_amd64.deb": "acb38836ce9cdf00ee9aa67636c3c93d4a68c111f39e4544765f00ab959e142b",
+    "herizon-runtime_1.2.4.1~rc.4-1_all.deb": "58d2f8e2b92d591cf3dd1b950d2b8ac87877abbeabad50af1aded2d43c692fa1",
+    "herizon-system_1.2.4.1~rc.4-1_amd64.deb": "580b27b74f039fb887d398efb065679ecb62fce704dd60947846010de2504a0d"
+  },
+  "files": {
+    "COMPONENTS.json": {
+      "bytes": 846472,
+      "sha256": "341740d1aee26e1d19925188cd6329985a32b9205b82e89114557a31bb9774f6"
+    },
+    "Herizon-Linux-by-JE-Horizon-1.2.4.1-rc.4-amd64.iso": {
+      "bytes": 6799360000,
+      "sha256": "aa38e392bd07b30e7f56365ce215a6d00a14086a27872ec0b19a2bc66e0efb32"
+    },
+    "Herizon-Linux-by-JE-Horizon-1.2.4.1-rc.4-amd64.iso.torrent": {
+      "bytes": 33361,
+      "sha256": "448da25dc13c07cbf2efb94c539e4ee7fe78a1b46b552e03de47695fff909b65"
+    },
+    "Herizon-RC3-16-source.tar.xz": {
+      "bytes": 1469200,
+      "sha256": "814730f97e4821a7308e3061fdc48713835efd4d720edef1a0b7334d49b69051"
+    },
+    "Herizon-RC4-source.tar.xz": {
+      "bytes": 35903628,
+      "sha256": "0c64b0872cadf6aaea3a5ecf488a3abe6f3d7370c5b6576ffc305441a70c726b"
+    },
+    "SHA256SUMS": {
+      "bytes": 676,
+      "sha256": "324d46754dfe6422f80c2e3e8d920c8345cee09bbdd24bba22a02fcff5451e3f"
+    },
+    "SHA256SUMS.asc": {
+      "bytes": 228,
+      "sha256": "f88361df4e93a206eeb26af88d869c7fb66171b62316c1170a325ca6d32ec7c7"
+    },
+    "TESTS.md": {
+      "bytes": 10625,
+      "sha256": "854591dc9c7af6d5d8f772cb389dcf8e921e9b7469a02351515da7ae8338da9d"
+    },
+    "herizon-release-key.asc": {
+      "bytes": 437,
+      "sha256": "a620700b9bd936d013f29e33a4d33ff57839357361c4dc8c81de0a3d0b4cc092"
+    }
+  },
+  "release_key_fingerprint": "E7C4E1E6E2F7CB1618C5D067215F2D49752814B2",
+  "apt_key_fingerprint": "21954B1E58B05EF3356A93D287BABE8C9E63828C",
+  "archive_bundle_tags": {
+    "herizon-linux-1.2.4.1-rc.3-16": {
+      "commit": "105c2e9156f72885ff0e5af3d6e346d264945a45",
+      "paths": 365,
+      "member_index": "ae60a41082aa6aefd775dccfcf728956e0c4cdbd71d4a4a19a1670e1a428c86e"
+    },
+    "herizon-linux-1.2.4.1-rc.4-1": {
+      "commit": "3df3498f9015c8b08cddd0de1167aee1e89db6d7",
+      "paths": 407,
+      "member_index": "d1bd45c9b0994895c5c1d967d68c40d62abbe6236e7fcf31060accfeb9bc16fd"
+    }
+  }
+}

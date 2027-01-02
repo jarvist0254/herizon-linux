@@ -1,0 +1,19 @@
+Origin: Herizon
+Label: Herizon App Packs
+Suite: trixie-herizon
+Codename: herizon
+Date: Sat, 02 Jan 2027 00:00:00 +0000
+Architectures: amd64
+Components: development
+MD5Sum:
+ 660fd7d1d422b378d0eb3fa6099b9918 2793 development/binary-amd64/Packages
+ 5d916bbb619925da674f791d8b568d35 1212 development/binary-amd64/Packages.gz
+SHA1:
+ caaa9dbd1f0e992f2f1080301d5bf93b16c31216 2793 development/binary-amd64/Packages
+ b387d251b3e0391a96713806c01a354eabf7400f 1212 development/binary-amd64/Packages.gz
+SHA256:
+ 5aad31ba70603345a51408b5308b212afd1e1754406688a4bb53c55f2dd67545 2793 development/binary-amd64/Packages
+ f23dbef9ef4fb14cc432b7cc4939315c0adffffa8fa7b640518394a6d55a96fe 1212 development/binary-amd64/Packages.gz
+SHA512:
+ 494bd2597a3faed3bb7cda2fcfbcc4dc424089d61bb3e861f3145456743785a74b5ff69c86b4473b2343b9273c5fad26b58ae8d2bf4e6ee072438239eafde8d4 2793 development/binary-amd64/Packages
+ f603dc2790d45ceab04fbf3d10235cdd6042a8746dd82da05da72be0ef023396473ca0bea2e59827c2c091b526a2884bd625e146ef5996050d9c652184369dd8 1212 development/binary-amd64/Packages.gz

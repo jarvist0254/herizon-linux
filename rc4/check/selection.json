@@ -1,0 +1,29 @@
+{
+  "schema": "rc4-public-tests-v1",
+  "source_manifest_sha256": "d1bd45c9b0994895c5c1d967d68c40d62abbe6236e7fcf31060accfeb9bc16fd",
+  "tests": {
+    "test_build_offline.py": "1754fd5bd6bb1b20bc37cb71b46b6f842625b664ca94c2a681f1186068ec653a",
+    "test_dialogue.py": "576819bd65a918e5601ac007fa72ab94f5907521ca8324865b4d2da4d4552ad7",
+    "test_rc4_app_pack_ui.py": "4b9fa268a6d8c526b69212facef57c19ee2e8cc7ba943284b090868bf1b9c459",
+    "test_rc4_copy_destination.py": "e65fb9c97de12803f87132e396e39ddb0922d32c1960ca6432952019652c0e7a",
+    "test_rc4_document_variants.py": "67ebf94080ba02769d71f24727ab42229436916d5d79c2366c239ee6e25b503f",
+    "test_rc4_local_variants.py": "cac78d3f7567dd1692cbd24b8c08005b0b96bbc20057052191207e3dac30c5b5",
+    "test_rc_bubble_action_review.py": "d573f042b09849fe41c6b2bdca5c458468b3a05ecb348b4d7812c1f2aa74569a",
+    "test_rc_doc_actions.py": "29e43ce0e8826dc550cb6590c8b335ab89ba91796e3f96c5300e8ee629e059a8",
+    "test_rc_documents.py": "a2ee75d9c11448dfaf0f40e33ef975a8eaf5741fee7ec955b8c68e38cb3edcb2",
+    "test_rc_documents_boundary.py": "e3a8d8b7c8fe7fc969df6610d00dad89fcfd6a04b82d212b13e3f281683e1eca",
+    "test_rc_documents_excerpts.py": "25fb450842b72dd278252fb117b114bcc9648395596b5708c3dee886ce36303a",
+    "test_rc_documents_review.py": "bd12437fcebf7dfc52f40b95c652b78c0498e2f8ee8114d1a021fe97a9d12d17",
+    "test_rc_documents_review2.py": "55235ab3204a3b6c1501db63061b9fe44f25515250ba84ae0f9c08afae114a75",
+    "test_rc_local_answers.py": "84abcbb3bc03d8ee718866e239c68c410e79310dfe30656a59bb3cf9e7ee33f2",
+    "test_rc_meeting_summary.py": "3c1c7205c6d115262755bfd502a1ca0e7f873802a933a50960f17774a03b9d05",
+    "test_rc_native_arch.py": "81ec07df09adddc84caa24ffe335beb37332afdf25383aadf1134b75063c6d8a",
+    "test_rc_offline_runtime.py": "4196ec53084bb41b5b63526480cecdc02f207786ae3e004f204e2b64a51a1603",
+    "test_rc_privacy.py": "afd69faabbf290222f02a9f4bff7f3ded3d4167023b859444fe69c4759e8d13a",
+    "test_rc_privacy_manual.py": "724f96dce46ad4ac3d14f635acb6e0c354395e8d902e586976d68cdf9c3c9c60",
+    "test_rc_privacy_receipts.py": "98b7ee926af6baf524dd0737e7d617d01196dfa43544edf2b1fc78481f825039",
+    "test_rc_privacy_ui.py": "e102b5cb5d6ad1ba3628c4917df2b817aeefd049f444116479393edb499698a6",
+    "test_rc_voice_availability_ui.py": "7882c269f878e828fc9f489d9272305eead05ca8b97b3c40fff43c2fc7279624",
+    "test_rc_worker_exit.py": "218b86df65a58a529c2ee5ac5d48e41677c246df055b589f3cdd9e64bac6f047"
+  }
+}

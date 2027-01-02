@@ -1,0 +1,27 @@
+# The CPU inference worker reads its bundled model, shared libraries and CPU
+# topology. The worker has no reason to enumerate user documents or write them.
+#include <tunables/global>
+profile herizon-llama-server /opt/herizon/llama/llama-server flags=(attach_disconnected) {
+  #include <abstractions/base>
+  /opt/herizon/llama/llama-server mr,
+  /opt/herizon/ r,
+  /opt/herizon/llama/ r,
+  /opt/herizon/llama/*.so* mr,
+  /opt/herizon/controller/Qwen3-0.6B-Q8_0.gguf mr,
+  /sys/devices/system/{node,cpu}/** r,
+  /sys/devices/system/{node,cpu}/ r,
+  /sys/kernel/mm/transparent_hugepage/** r,
+  /sys/fs/cgroup/** r,
+  @{PROC}/ r,
+  @{PROC}/{cpuinfo,meminfo,stat,loadavg,version,uptime} r,
+  owner @{PROC}/@{pid}/** r,
+  /etc/{nsswitch.conf,hosts,resolv.conf,host.conf,gai.conf,services} r,
+  /dev/{null,zero,urandom,random} rw,
+  /dev/shm/ r,
+  network inet stream,
+  network inet6 stream,
+  network netlink raw,
+  signal (receive),
+  signal (send) peer=herizon-llama-server,
+  #include if exists <local/herizon-llama-server>
+}

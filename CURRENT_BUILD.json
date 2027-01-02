@@ -1,8 +1,11 @@
 {
-  "version": "1.2.4.1-rc.2",
-  "build": 17,
-  "revision": 11,
-  "source": "rc2/packages",
-  "iso_sha256": "cff0a6be056a2e4e97a45f822e6c99898578c074961c0ff419cae00f3fdb4834",
-  "apt_tar_sha256": "a69aaa01cf4eade76235fc6a8de3c8a22b254d61eca859ec143a602f5c6a8555"
+  "version": "1.2.4.1-rc.4",
+  "build": 18,
+  "revision": 1,
+  "source": "rc4/source",
+  "iso_sha256": "aa38e392bd07b30e7f56365ce215a6d00a14086a27872ec0b19a2bc66e0efb32",
+  "package_version": "1.2.4.1~rc.4-1",
+  "source_sha256": "0c64b0872cadf6aaea3a5ecf488a3abe6f3d7370c5b6576ffc305441a70c726b",
+  "apt_inrelease_sha256": "c2e66cba7e2dfeebafb668d99f8a4f2904003be65c395906a22f77fa802188cf",
+  "release_inventory": "rc4/BUILD.json"
 }

@@ -8,3 +8,4 @@
 
 /rc2/packages/** -text
 /rc2/build/** text eol=lf
+/rc4/** -text

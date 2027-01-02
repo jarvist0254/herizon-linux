@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Herizon Theme Sync
+Comment=Keep XFCE 4.20 window borders, panel, icons, GTK apps, and Herizon apps synchronized with Appearance Style
+Exec=/usr/local/bin/herizon-theme-sync --watch
+OnlyShowIn=XFCE;
+NoDisplay=true
+X-GNOME-Autostart-enabled=true

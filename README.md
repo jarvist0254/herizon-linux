@@ -1,98 +1,58 @@
-<!-- jeh-hero -->
-<div align="center">
-
-# 🐧 Herizon Linux
-
-**Debian 13 Desktop Operating System with Toggleable CPU-Local Offline AI, `Shift+Tab` Terminal Suggestions & GPG-Signed Updates**
-
-[![Download RC3](https://img.shields.io/badge/Download-RC3_(1.2.4.1--rc.3)-0ea5e9?style=for-the-badge&logo=linux&logoColor=white)](https://jehorizon.com/herizon-linux/download/)
-[![SourceForge](https://img.shields.io/badge/SourceForge-1%2C239%2B_File_Downloads-f97316?style=for-the-badge&logo=sourceforge&logoColor=white)](https://sourceforge.net/projects/herizon-linux/files/)
-[![Releases & Checksums](https://img.shields.io/badge/GitHub_Releases-GPG_%26_SHA256-10b981?style=for-the-badge&logo=github)](https://github.com/jarvist0254/herizon-linux/releases/latest)
-[![License: MIT](https://img.shields.io/badge/First--Party_Source-MIT_License-0f172a?style=for-the-badge)](LICENSE)
-[![Discord](https://img.shields.io/badge/Discord-JE_Horizon-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PtuHZDv5ju)
-
-[**Download ISO**](https://jehorizon.com/herizon-linux/download/) · [**Manual**](https://jehorizon.com/herizon-linux/manual/) · [**Release Notes**](https://jehorizon.com/herizon-linux/release-notes/) · [**RC3 Source (`rc3/`)**](rc3/) · [**RC2 Source (`rc2/`)**](rc2/) · [**Issues**](https://github.com/jarvist0254/herizon-linux/issues)
-
-</div>
-
----
-<!-- /jeh-hero -->
-
 # Herizon Linux
 
-**A free, open source, Debian-based Linux distribution with private AI that runs on your own PC, fully offline.**
+Herizon Linux is a Debian 13 desktop with an Xfce interface and a local assistant. This repository describes the `1.2.4.1-rc.4` release candidate and Debian package revision 1, `1.2.4.1~rc.4-1`.
 
-Herizon Linux is a Debian 13 desktop with an AI assistant built into the operating system. The assistant can run locally on your CPU without a GPU or internet connection. Network roles and online services use the network.
+[Website](https://jehorizon.com/herizon-linux/) · [Downloads and verification](https://jehorizon.com/herizon-linux/download/) · [Manual](https://jehorizon.com/herizon-linux/manual/) · [Release notes](https://jehorizon.com/herizon-linux/release-notes/) · [RC4 source](rc4/source/) · [RC4 test record](rc4/TESTS.md)
 
-**[RC3 source](rc3/) · 1.2.4.1-rc.3 · package revision 16** · [RC2 source](rc2/)
+## What is included
 
-This release candidate includes terminal suggestions, local file search and reviewed form filling. Test in a VM or on spare hardware. Back up your data before installing.
+- **Local assistance.** Chat can work without internet or a cloud account when its local service and model are available. Other applications, updates and optional Voice features may use the network.
+- **Answer transparency.** Free-form answers can be wrong. Desktop chat labels completed local-model replies as unverified. Older saved messages may not show the label. Other answers may come from built-in helpers, the manual or document routes. Check important information and generated code. Use `/trace` to inspect the most recently reported answer source when details are available.
+- **Document permissions.** Grant filename search and text reading separately for supported text files. Review cited excerpts and separately approve supported document actions. Native system search has its own scope.
+- **Terminal suggestions.** In a configured interactive Bash shell, `Shift+Tab` offers insertion-only suggestions. Review the inserted command before pressing Enter. Standard Tab completion remains available.
+- **App Packs.** Review Office, Creative, Development, Science and Cybersecurity selections before installation. Some packs need additional inputs or network access.
+- **Desktop and roles.** The Desktop role provides the Xfce environment. Mothership and Sidecar are preview roles that require separate network, enrollment, authorization and hardware checks.
+- **Installation and updates.** The installer offers BIOS and UEFI paths. Use signed package sources and review proposed changes before updating.
 
-![The Herizon Linux XFCE desktop](https://jehorizon.com/herizon-linux/assets/herizon-linux-r11-desktop.png)
+Voice availability depends on devices, permissions, installed components and configuration. Optional online research can send a selected query to an external service. Review the destination and query before an online action.
 
-**[Download](https://jehorizon.com/herizon-linux/download/)** · [SourceForge](https://sourceforge.net/projects/herizon-linux/files/) · [Torrent and checksums (Releases)](https://github.com/jarvist0254/herizon-linux/releases/latest) · [Website](https://jehorizon.com/herizon-linux/)
+## Install or update
 
-## Features
+Back up important files and verify the backup before installing or updating. Review the [download page](https://jehorizon.com/herizon-linux/download/) and [update guide](https://jehorizon.com/herizon-linux/download/updates/) for the exact files and supported starting version. Test on a virtual machine or spare hardware first, and check compatibility with the target machine.
 
-- **Local AI assistant.** Ask for help on your own machine. It works offline, and in Settings you control what it can read or change.
-- **Shift+Tab terminal suggestions.** Type a partial command, press Shift+Tab, and see suggested commands, each with an explanation. Nothing runs until you press Enter, and normal Tab completion still works.
-- **System-wide search.** One search service is shared by Files, the desktop, the terminal and the assistant. You can exclude any location.
-- **Clean XFCE desktop** on a Debian 13 base.
-- **Offline essentials plus expansion packs** for office, creative, development, science, cybersecurity and more.
-- **Signed, pinned updates** through the native Herizon updater.
-- **Roles.** Desktop is the everyday role. *Mothership* and *Sidecar* are **preview** roles: a Mothership coordinates other machines, and Sidecar nodes boot diskless over the network.
-- Installs on **BIOS and UEFI** PCs.
+The RC4 installation image is based on Debian 13.8. Herizon package updates do not replace an existing Debian base. In one isolated RC3 desktop update test, the base remained Debian 13.7 and the existing SSH policy remained enabled, with password authentication allowed. Fresh RC4 media disables SSH and Cockpit by default and includes an inbound firewall policy. Review active listeners, firewall rules and saved privacy settings on an updated system before connecting it to an untrusted network.
 
-## Requirements
+## Verify a download
 
-| | Minimum |
-|---|---|
-| CPU | 64-bit x86 (amd64), 2 or more cores. No GPU needed. |
-| Memory | 4 GB RAM (8 GB recommended) |
-| Disk | 32 GB |
-| Install media | 8 GB USB stick, or a virtual machine |
-
-## Install
-
-1. Find the exact RC3 ISO and its matching signed checksums on the [download page](https://jehorizon.com/herizon-linux/download/) or [SourceForge](https://sourceforge.net/projects/herizon-linux/files/). Older GitHub releases contain different builds.
-2. Verify it (see below).
-3. Confirm the target USB stick can be erased. Write the ISO to it with `dd`, balenaEtcher or Ventoy.
-4. Boot from the USB stick, launch **Install Herizon** and choose the **Desktop** role.
-5. Remove the USB stick and reboot.
-
-## Verify your download
-
-Use a clean folder containing the ISO and the matching release files: `herizon-release-key.asc`, `SHA256SUMS` and `SHA256SUMS.asc`. On Linux with GnuPG and GNU coreutils, display the key first.
+Obtain the ISO and matching `herizon-release-key.asc`, `SHA256SUMS` and `SHA256SUMS.asc` for the same release. On Linux with GnuPG and GNU coreutils, inspect the key fingerprint.
 
 ```sh
 gpg --show-keys --fingerprint herizon-release-key.asc
 ```
 
-Compare the full primary fingerprint with the [download page](https://jehorizon.com/herizon-linux/download/). Stop if it differs or you cannot confirm it. Then authenticate the checksum file.
+Compare the full primary fingerprint with the [download page](https://jehorizon.com/herizon-linux/download/). Stop if it differs or cannot be confirmed. Authenticate the checksum file and then check the ISO.
 
 ```sh
 gpg --import herizon-release-key.asc
 gpg --verify SHA256SUMS.asc SHA256SUMS
-```
-
-Continue only if GnuPG reports a good signature from the expected key. Check the ISO itself.
-
-```sh
 sha256sum --check --ignore-missing SHA256SUMS
 ```
 
-Require an `OK` line for the exact ISO filename you downloaded. A match for another file is insufficient. Stop on any error or mismatch.
+Require a good signature from the expected key and an `OK` line for the exact ISO filename. Stop on an error or mismatch. Check the release download details for current image size and suitable install media.
 
-## Source and license
+## Tests and independent review
 
-Herizon-owned source in this repository is licensed under the **MIT License** (see [LICENSE](LICENSE)). Third-party components in the image keep their own licenses. See [RC3 source coverage](rc3/) and [RC2 source coverage](rc2/) for build dependencies and exclusions.
+The [RC4 test record](rc4/TESTS.md) describes the checked build, configurations, observations and remaining limits. Hardware compatibility, upgrades, recovery, voice and sustained workloads depend on the specific system and test. Mothership and Sidecar remain previews.
 
-## Support
+The independent [Audit Engineering investigation](https://www.audit.engineering/investigations/herizon-linux-rc3?lang=en) assessed RC3. It is not an RC4 assessment or endorsement.
 
-- Issues: [GitHub Issues](https://github.com/jarvist0254/herizon-linux/issues)
-- Website: <https://jehorizon.com/herizon-linux/>
+## Source and support
 
-Herizon Linux is made by J.E. Herizon LLC, North Carolina, USA.
+Herizon-owned source is available under the [MIT License](LICENSE). Third-party components retain their own licenses. See [RC4 source](rc4/source/), [RC3 source](rc3/) and [RC2 source](rc2/) for the corresponding source and its scope. The project discloses its development use of generative AI in [AI_USAGE.md](AI_USAGE.md).
+
+Report a problem through [GitHub Issues](https://github.com/jarvist0254/herizon-linux/issues). Include the version and machine or virtual-machine configuration, and omit passwords and personal data.
+
+Herizon Linux is made by J.E. Herizon LLC in North Carolina, USA.
 
 <!-- jeh-ecosystem-nav -->
 ---

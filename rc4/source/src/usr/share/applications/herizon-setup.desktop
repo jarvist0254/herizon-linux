@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Herizon Setup
+Comment=Choose your local account password and finish setup
+Exec=/usr/local/bin/herizon-setup
+Icon=herizon-logo
+Categories=Settings;
+Terminal=false
